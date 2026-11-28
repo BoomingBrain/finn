@@ -1,5 +1,5 @@
 {
- "as_of": "2026-11-28T18:46:34.442813+05:30",
+ "as_of": "2026-11-29T02:49:17.803783+05:30",
  "events": [
   {
    "id": "8c636ecc2245e1a800f57abe7e217f1127a2d614",
@@ -8668,12 +8668,12 @@
    "price_date": "2026-10-01"
   },
   {
-   "id": "f88129a71165ac8d0c7de8775926bebf627789a6",
+   "id": "ede3c6c544d5c0503a3451ebe045eabae5c6683e",
    "symbol": "PERSISTENT",
    "company": "Persistent Systems Limited",
    "category": "investor_meetings",
    "tier": "routine",
-   "first_at": "2026-09-29T18:51:10+05:30",
+   "first_at": "2026-09-30T19:18:56+05:30",
    "last_at": "2026-09-30T19:18:56+05:30",
    "headline": "Presentation",
    "summary": null,
@@ -8682,23 +8682,13 @@
    "documents": [
     {
      "title": "Presentation",
-     "url": "https://nsearchives.nseindia.com/corporate/PERSISTENTUSER1_29092026185028_PSLOutcomeofInvestorSessionsSeptember292026sd.pdf",
-     "filed_at": "2026-09-29T18:51:10+05:30"
-    },
-    {
-     "title": "Schedule of meet",
-     "url": "https://nsearchives.nseindia.com/corporate/PERSISTENTUSER1_29092026190118_PSLIntimationUpdateSeptember292026sd.pdf",
-     "filed_at": "2026-09-29T19:01:27+05:30"
-    },
-    {
-     "title": "Presentation",
      "url": "https://nsearchives.nseindia.com/corporate/PERSISTENTUSER1_30092026191838_PSLOutcomeofInvestorSessionsSeptember302026sd.pdf",
      "filed_at": "2026-09-30T19:18:56+05:30"
     }
    ],
-   "price_change_pct": 2.3,
-   "volume_multiple": 1.4,
-   "price_date": "2026-09-30"
+   "price_change_pct": 1.7,
+   "volume_multiple": 1.2,
+   "price_date": "2026-10-01"
   },
   {
    "id": "29860612bfb074fa553f1bdfe0871e375565553e",
@@ -8752,32 +8742,27 @@
    "price_date": "2026-10-01"
   },
   {
-   "id": "887ff87396d716a0cc4d66f006576114e350af82",
+   "id": "9a149a333d862eae1436df614df5ef9c80e1dedc",
    "symbol": "SUNPHARMA",
    "company": "Sun Pharmaceutical Industries Limited",
    "category": "unclassified",
    "tier": "routine",
-   "first_at": "2026-09-29T19:22:25+05:30",
+   "first_at": "2026-09-30T17:47:10+05:30",
    "last_at": "2026-09-30T17:47:10+05:30",
-   "headline": "ESG Overview for FY 2025-26",
+   "headline": "Newspaper Publication about the opening of Special Window for transfer of physical shares",
    "summary": null,
    "results": null,
    "profile": null,
    "documents": [
-    {
-     "title": "ESG Overview for FY 2025-26",
-     "url": "https://nsearchives.nseindia.com/corporate/SUNSEC_29092026192130_ESGOVerview2025-26.pdf",
-     "filed_at": "2026-09-29T19:22:25+05:30"
-    },
     {
      "title": "Newspaper Publication about the opening of Special Window for transfer of physical shares",
      "url": "https://nsearchives.nseindia.com/corporate/SUNSEC_30092026174654_SEIntimationfor_Special_Window_30092026.pdf",
      "filed_at": "2026-09-30T17:47:10+05:30"
     }
    ],
-   "price_change_pct": -2.6,
+   "price_change_pct": -0.9,
    "volume_multiple": 1.5,
-   "price_date": "2026-09-30"
+   "price_date": "2026-10-01"
   },
   {
    "id": "b6829c7bd0a2e85b90b360f60a25754785aaab87",
@@ -8915,29 +8900,6 @@
    ],
    "price_change_pct": 0.3,
    "volume_multiple": 1.6,
-   "price_date": "2026-09-30"
-  },
-  {
-   "id": "a6b7d8cffab23d28668f41a058f8c95c9efe4ca9",
-   "symbol": "DEEPAKNTR",
-   "company": "Deepak Nitrite Limited",
-   "category": "unclassified",
-   "tier": "routine",
-   "first_at": "2026-09-29T18:47:19+05:30",
-   "last_at": "2026-09-29T18:47:19+05:30",
-   "headline": "General Updates-Disclosure under Regulation 30 of SEBI LODR Regulations, 2015",
-   "summary": null,
-   "results": null,
-   "profile": null,
-   "documents": [
-    {
-     "title": "General Updates-Disclosure under Regulation 30 of SEBI LODR Regulations, 2015",
-     "url": "https://nsearchives.nseindia.com/corporate/DEEPAKNTR_29092026184031_NSE-REGULATION_30_Disclosure-29-9-2026.pdf",
-     "filed_at": "2026-09-29T18:47:19+05:30"
-    }
-   ],
-   "price_change_pct": 0.1,
-   "volume_multiple": 0.5,
    "price_date": "2026-09-30"
   }
  ]
