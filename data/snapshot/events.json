@@ -1,6 +1,29 @@
 {
- "as_of": "2026-11-29T02:49:17.803783+05:30",
+ "as_of": "2026-11-30T00:25:28.013122+05:30",
  "events": [
+  {
+   "id": "c98e1aa71c3ff884877957e60b4e39989c4530b8",
+   "symbol": "DIXON",
+   "company": "Dixon Technologies (India) Limited",
+   "category": "investor_meetings",
+   "tier": "routine",
+   "first_at": "2026-11-29T13:27:53+05:30",
+   "last_at": "2026-11-29T13:27:53+05:30",
+   "headline": "Schedule of meet",
+   "summary": null,
+   "results": null,
+   "profile": null,
+   "documents": [
+    {
+     "title": "Schedule of meet",
+     "url": "https://nsearchives.nseindia.in/corporate/DIXON_29112026132725_InvestorMeetIntimation29112026.pdf",
+     "filed_at": "2026-11-29T13:27:53+05:30"
+    }
+   ],
+   "price_change_pct": null,
+   "volume_multiple": null,
+   "price_date": null
+  },
   {
    "id": "8c636ecc2245e1a800f57abe7e217f1127a2d614",
    "symbol": "BAJFINANCE",
@@ -8482,47 +8505,38 @@
    "price_date": "2026-10-05"
   },
   {
-   "id": "0d31eeb313b8a5a8da5eb3bb682a61c7419f0167",
+   "id": "6642b780e51515817105a6a8c6c5b0343938ccee",
    "symbol": "HDFCBANK",
    "company": "HDFC Bank Limited",
    "category": "management_change",
    "tier": "critical",
-   "first_at": "2026-09-30T18:33:10+05:30",
+   "first_at": "2026-10-01T18:23:52+05:30",
    "last_at": "2026-10-01T18:23:52+05:30",
-   "headline": "Change in Management",
+   "headline": "Change in Director(s) of the company",
    "summary": null,
    "results": null,
    "profile": {
-    "name": "Mr. V.N. Srivatsan",
-    "role": "Chief Compliance Officer",
+    "name": "Anup Bagchi",
+    "role": "Managing Director & Chief Executive Officer",
     "change": "appointed",
-    "effective_date": "January 4, 2027",
-    "background": "Mr. V.N. Srivatsan has approximately 34 years of overall professional experience, including around 25 years in the BFSI sector and close to 10 years of direct experience in Compliance and Regulatory Inspection. He currently serves as Head – Compliance: Overseas Banking and…",
+    "effective_date": "October 27, 2026",
+    "background": "Seasoned financial services leader with over three decades of experience across banking, capital markets, wealth management and insurance. A member of the ICICI Group since 1992.",
     "prior_roles": [
-     "Head – Compliance: Overseas Banking and Subsidiaries & Data Privacy Officer at ICICI Bank Limited",
-     "led Retail Banking Compliance and Regulatory Inspection for more than 8 years"
+     "CEO & MD of ICICI Securities",
+     "Executive Director of ICICI Bank",
+     "MD & CEO of ICICI Prudential Life Insurance"
     ]
    },
    "documents": [
-    {
-     "title": "Change in Management",
-     "url": "https://nsearchives.nseindia.com/corporate/HDFCBANK3_30092026183242_SE_Intimation-_CCO.pdf",
-     "filed_at": "2026-09-30T18:33:10+05:30"
-    },
-    {
-     "title": "Change in Management",
-     "url": "https://nsearchives.nseindia.com/corporate/HDFCBANK3_30092026203611_SE_intimation-_sudhir.pdf",
-     "filed_at": "2026-09-30T20:36:35+05:30"
-    },
     {
      "title": "Change in Director(s) of the company",
      "url": "https://nsearchives.nseindia.com/corporate/HDFCBANK3_01102026182319_SE_Intimation-_Anup_Bagchi.pdf",
      "filed_at": "2026-10-01T18:23:52+05:30"
     }
    ],
-   "price_change_pct": 1.8,
-   "volume_multiple": 1.3,
-   "price_date": "2026-10-01"
+   "price_change_pct": -2.3,
+   "volume_multiple": 2.2,
+   "price_date": "2026-10-05"
   },
   {
    "id": "80c6ae7b3aeed666cefd5033ed4edd451c9ac4cd",
@@ -8548,32 +8562,27 @@
    "price_date": "2026-10-05"
   },
   {
-   "id": "faacad24a127ff85ad4106482b736a2f86b7ae70",
+   "id": "7136a0b28fb4774d583cbe523c2f4fd33b6537c8",
    "symbol": "INFY",
    "company": "Infosys Limited",
    "category": "press_release",
    "tier": "notable",
-   "first_at": "2026-09-30T15:29:57+05:30",
+   "first_at": "2026-10-01T17:32:39+05:30",
    "last_at": "2026-10-01T17:32:39+05:30",
-   "headline": "Infosys and ABN Amro Extend Strategic Collaboration to Simplify IT Landscape and Accelerate AI-Driven Transformation",
-   "summary": "Infosys and ABN AMRO extend strategic collaboration to simplify IT landscape and accelerate AI-driven transformation using Infosys Topaz…",
+   "headline": "Infosys and Columbia University Launch Strategic Collaboration Across Deep Research to Drive Innovation and Unlock Business Value",
+   "summary": "Infosys and Columbia University launched the Infosys Topaz - Columbia University Enterprise AI Center in New York to advance AI-first…",
    "results": null,
    "profile": null,
    "documents": [
-    {
-     "title": "Infosys and ABN Amro Extend Strategic Collaboration to Simplify IT Landscape and Accelerate AI-Driven Transformation",
-     "url": "https://nsearchives.nseindia.com/corporate/INFY_30092026152928_PR_30092026.pdf",
-     "filed_at": "2026-09-30T15:29:57+05:30"
-    },
     {
      "title": "Infosys and Columbia University Launch Strategic Collaboration Across Deep Research to Drive Innovation and Unlock Business Value",
      "url": "https://nsearchives.nseindia.com/corporate/Infosys_01102026173153_PR_01102026.pdf",
      "filed_at": "2026-10-01T17:32:39+05:30"
     }
    ],
-   "price_change_pct": -2.1,
-   "volume_multiple": 1.5,
-   "price_date": "2026-09-30"
+   "price_change_pct": -1.4,
+   "volume_multiple": 1.3,
+   "price_date": "2026-10-05"
   },
   {
    "id": "9b6d1ebd43185b1947828a44df5680b3a329bade",
@@ -8643,264 +8652,6 @@
    "price_change_pct": -0.9,
    "volume_multiple": 1.0,
    "price_date": "2026-10-01"
-  },
-  {
-   "id": "a767f180f3d0dde8bde36709c9ad2552179b69f6",
-   "symbol": "PERSISTENT",
-   "company": "Persistent Systems Limited",
-   "category": "unclassified",
-   "tier": "routine",
-   "first_at": "2026-09-30T19:41:40+05:30",
-   "last_at": "2026-09-30T19:41:40+05:30",
-   "headline": "The Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015",
-   "summary": null,
-   "results": null,
-   "profile": null,
-   "documents": [
-    {
-     "title": "The Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015",
-     "url": "https://nsearchives.nseindia.com/corporate/PERSISTENTUSER1_30092026194107_PSL_Intimation_of_closure_of_trading_window_sd.pdf",
-     "filed_at": "2026-09-30T19:41:40+05:30"
-    }
-   ],
-   "price_change_pct": 1.7,
-   "volume_multiple": 1.2,
-   "price_date": "2026-10-01"
-  },
-  {
-   "id": "ede3c6c544d5c0503a3451ebe045eabae5c6683e",
-   "symbol": "PERSISTENT",
-   "company": "Persistent Systems Limited",
-   "category": "investor_meetings",
-   "tier": "routine",
-   "first_at": "2026-09-30T19:18:56+05:30",
-   "last_at": "2026-09-30T19:18:56+05:30",
-   "headline": "Presentation",
-   "summary": null,
-   "results": null,
-   "profile": null,
-   "documents": [
-    {
-     "title": "Presentation",
-     "url": "https://nsearchives.nseindia.com/corporate/PERSISTENTUSER1_30092026191838_PSLOutcomeofInvestorSessionsSeptember302026sd.pdf",
-     "filed_at": "2026-09-30T19:18:56+05:30"
-    }
-   ],
-   "price_change_pct": 1.7,
-   "volume_multiple": 1.2,
-   "price_date": "2026-10-01"
-  },
-  {
-   "id": "29860612bfb074fa553f1bdfe0871e375565553e",
-   "symbol": "IRCTC",
-   "company": "Indian Railway Catering And Tourism Corporation Limited",
-   "category": "agm_egm",
-   "tier": "routine",
-   "first_at": "2026-09-30T18:14:33+05:30",
-   "last_at": "2026-09-30T18:14:33+05:30",
-   "headline": "Voting results",
-   "summary": null,
-   "results": null,
-   "profile": null,
-   "documents": [
-    {
-     "title": "Voting results",
-     "url": "https://nsearchives.nseindia.com/corporate/IRCTC_30092026181409_SEfillingvotingresultsof27thAGM.pdf",
-     "filed_at": "2026-09-30T18:14:33+05:30"
-    }
-   ],
-   "price_change_pct": -0.3,
-   "volume_multiple": 2.3,
-   "price_date": "2026-10-01"
-  },
-  {
-   "id": "e04b16ba5447604c89c3f5560c2b64d73f7a3683",
-   "symbol": "IRCTC",
-   "company": "Indian Railway Catering And Tourism Corporation Limited",
-   "category": "unclassified",
-   "tier": "routine",
-   "first_at": "2026-09-30T17:59:52+05:30",
-   "last_at": "2026-09-30T18:05:46+05:30",
-   "headline": "Copy of Newspaper Publication",
-   "summary": null,
-   "results": null,
-   "profile": null,
-   "documents": [
-    {
-     "title": "Copy of Newspaper Publication",
-     "url": "https://nsearchives.nseindia.com/corporate/IRCTC_30092026175942_SEchairmanspeech27AGM.pdf",
-     "filed_at": "2026-09-30T17:59:52+05:30"
-    },
-    {
-     "title": "The Amendment to AOA/MOA of the company",
-     "url": "https://nsearchives.nseindia.com/corporate/IRCTC_30092026180539_STXintimation_AOA_Amendment.pdf",
-     "filed_at": "2026-09-30T18:05:46+05:30"
-    }
-   ],
-   "price_change_pct": -0.3,
-   "volume_multiple": 2.3,
-   "price_date": "2026-10-01"
-  },
-  {
-   "id": "9a149a333d862eae1436df614df5ef9c80e1dedc",
-   "symbol": "SUNPHARMA",
-   "company": "Sun Pharmaceutical Industries Limited",
-   "category": "unclassified",
-   "tier": "routine",
-   "first_at": "2026-09-30T17:47:10+05:30",
-   "last_at": "2026-09-30T17:47:10+05:30",
-   "headline": "Newspaper Publication about the opening of Special Window for transfer of physical shares",
-   "summary": null,
-   "results": null,
-   "profile": null,
-   "documents": [
-    {
-     "title": "Newspaper Publication about the opening of Special Window for transfer of physical shares",
-     "url": "https://nsearchives.nseindia.com/corporate/SUNSEC_30092026174654_SEIntimationfor_Special_Window_30092026.pdf",
-     "filed_at": "2026-09-30T17:47:10+05:30"
-    }
-   ],
-   "price_change_pct": -0.9,
-   "volume_multiple": 1.5,
-   "price_date": "2026-10-01"
-  },
-  {
-   "id": "b6829c7bd0a2e85b90b360f60a25754785aaab87",
-   "symbol": "DMART",
-   "company": "Avenue Supermarts Limited",
-   "category": "fund_raise",
-   "tier": "notable",
-   "first_at": "2026-09-30T17:29:51+05:30",
-   "last_at": "2026-09-30T17:29:51+05:30",
-   "headline": "Allotment of Commercial Paper of Rs. 500 crores",
-   "summary": "Avenue Supermarts allotted Rs. 500 crores of unsecured Commercial Paper with ICRA A1+ rating, maturing on 29th December 2026 at 6.12%…",
-   "results": null,
-   "profile": null,
-   "documents": [
-    {
-     "title": "Allotment of Commercial Paper of Rs. 500 crores",
-     "url": "https://nsearchives.nseindia.com/corporate/DMART_30092026172908_CPAllotmentIntimation30092026.pdf",
-     "filed_at": "2026-09-30T17:29:51+05:30"
-    }
-   ],
-   "price_change_pct": 0.3,
-   "volume_multiple": 1.5,
-   "price_date": "2026-10-01"
-  },
-  {
-   "id": "18ef0e5cb6782493588ff047a111361bfcbc0b4f",
-   "symbol": "RELIANCE",
-   "company": "Reliance Industries Limited",
-   "category": "unclassified",
-   "tier": "routine",
-   "first_at": "2026-09-30T17:19:17+05:30",
-   "last_at": "2026-09-30T17:19:17+05:30",
-   "headline": "The Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015",
-   "summary": null,
-   "results": null,
-   "profile": null,
-   "documents": [
-    {
-     "title": "The Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015",
-     "url": "https://nsearchives.nseindia.com/corporate/PVIVINMA_30092026170527_SE_TWC_300926.pdf",
-     "filed_at": "2026-09-30T17:19:17+05:30"
-    }
-   ],
-   "price_change_pct": -1.6,
-   "volume_multiple": 1.4,
-   "price_date": "2026-10-01"
-  },
-  {
-   "id": "fa24fad1e6fddcc09c78fc912e81783f7ed6c35e",
-   "symbol": "KPITTECH",
-   "company": "KPIT Technologies Limited",
-   "category": "unclassified",
-   "tier": "routine",
-   "first_at": "2026-09-30T16:06:46+05:30",
-   "last_at": "2026-09-30T16:06:46+05:30",
-   "headline": "The Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015",
-   "summary": null,
-   "results": null,
-   "profile": null,
-   "documents": [
-    {
-     "title": "The Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015",
-     "url": "https://nsearchives.nseindia.com/corporate/KPITTECH_30092026160548_TWC_September_30_2026Signed.pdf",
-     "filed_at": "2026-09-30T16:06:46+05:30"
-    }
-   ],
-   "price_change_pct": -1.4,
-   "volume_multiple": 1.3,
-   "price_date": "2026-10-01"
-  },
-  {
-   "id": "eec77a33150038355d3f18e15e276fe3d46ff4f6",
-   "symbol": "LT",
-   "company": "Larsen & Toubro Limited",
-   "category": "unclassified",
-   "tier": "routine",
-   "first_at": "2026-09-30T15:29:11+05:30",
-   "last_at": "2026-09-30T15:29:11+05:30",
-   "headline": "General Updates",
-   "summary": null,
-   "results": null,
-   "profile": null,
-   "documents": [
-    {
-     "title": "General Updates",
-     "url": "https://nsearchives.nseindia.com/corporate/PAM_30092026152845_IntimationLTMRHL30092026.pdf",
-     "filed_at": "2026-09-30T15:29:11+05:30"
-    }
-   ],
-   "price_change_pct": 0.3,
-   "volume_multiple": 1.6,
-   "price_date": "2026-09-30"
-  },
-  {
-   "id": "fd054e80ef9b7c27bf966d315a38787babc469eb",
-   "symbol": "DIXON",
-   "company": "Dixon Technologies (India) Limited",
-   "category": "M&A",
-   "tier": "critical",
-   "first_at": "2026-09-30T14:45:57+05:30",
-   "last_at": "2026-09-30T14:45:57+05:30",
-   "headline": "Execution of Intellectual Property License Agreement between Dixon Electro Appliances Private Limited, a Subsidiary / Joint Venture of Dixon Technologies (India) Limited and Aviat Networks (India) Private Limited",
-   "summary": "Dixon Electro Appliances Private Limited, a subsidiary/joint venture of Dixon Technologies, entered into an Intellectual Property License…",
-   "results": null,
-   "profile": null,
-   "documents": [
-    {
-     "title": "Execution of Intellectual Property License Agreement between Dixon Electro Appliances Private Limited, a Subsidiary / Joint Venture of Dixon Technologies (India) Limited and Aviat Networks (India) Private Limited",
-     "url": "https://nsearchives.nseindia.com/corporate/DIXON_30092026144453_AnnouncementAviat30092026.pdf",
-     "filed_at": "2026-09-30T14:45:57+05:30"
-    }
-   ],
-   "price_change_pct": -1.1,
-   "volume_multiple": 0.8,
-   "price_date": "2026-09-30"
-  },
-  {
-   "id": "6895c4ed4b5d3108ab1b471806ca157acba18853",
-   "symbol": "LT",
-   "company": "Larsen & Toubro Limited",
-   "category": "press_release",
-   "tier": "notable",
-   "first_at": "2026-09-30T12:16:57+05:30",
-   "last_at": "2026-09-30T12:16:57+05:30",
-   "headline": "Bagging/Receiving of orders/contracts",
-   "summary": "L&T Transportation Infrastructure secured twin contracts from Dubai's Roads and Transport Authority to develop the Latifa Bint Hamdan…",
-   "results": null,
-   "profile": null,
-   "documents": [
-    {
-     "title": "Bagging/Receiving of orders/contracts",
-     "url": "https://nsearchives.nseindia.com/corporate/PAM_30092026121641_PressRelease30092026.pdf",
-     "filed_at": "2026-09-30T12:16:57+05:30"
-    }
-   ],
-   "price_change_pct": 0.3,
-   "volume_multiple": 1.6,
-   "price_date": "2026-09-30"
   }
  ]
 }
