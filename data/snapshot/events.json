@@ -1,6 +1,52 @@
 {
- "as_of": "2026-12-01T17:51:43.443413+05:30",
+ "as_of": "2026-12-02T04:19:21.305195+05:30",
  "events": [
+  {
+   "id": "3d2c0114e15a9ddd36ca150d72163e945c363ce8",
+   "symbol": "INFY",
+   "company": "Infosys Limited",
+   "category": "investor_meetings",
+   "tier": "routine",
+   "first_at": "2026-12-01T20:36:01+05:30",
+   "last_at": "2026-12-01T20:36:01+05:30",
+   "headline": "Investor Conference",
+   "summary": null,
+   "results": null,
+   "profile": null,
+   "documents": [
+    {
+     "title": "Investor Conference",
+     "url": "https://nsearchives.nseindia.in/corporate/Infosys_01122026203548_SE_filing_Investor_conference_01122026.pdf",
+     "filed_at": "2026-12-01T20:36:01+05:30"
+    }
+   ],
+   "price_change_pct": null,
+   "volume_multiple": null,
+   "price_date": null
+  },
+  {
+   "id": "232340ac0a6ef90e3ff2dcd544076142164869b1",
+   "symbol": "DIXON",
+   "company": "Dixon Technologies (India) Limited",
+   "category": "investor_meetings",
+   "tier": "routine",
+   "first_at": "2026-12-01T18:20:28+05:30",
+   "last_at": "2026-12-01T18:20:28+05:30",
+   "headline": "Outcome of Analyst/ Institutional Investor Meet",
+   "summary": null,
+   "results": null,
+   "profile": null,
+   "documents": [
+    {
+     "title": "Outcome of Analyst/ Institutional Investor Meet",
+     "url": "https://nsearchives.nseindia.in/corporate/DIXON_01122026182017_InvestorMeetOutcome01122026.pdf",
+     "filed_at": "2026-12-01T18:20:28+05:30"
+    }
+   ],
+   "price_change_pct": null,
+   "volume_multiple": null,
+   "price_date": null
+  },
   {
    "id": "69e5fdbf8f0ed25acb2b9ebaf71f3d445c23ccb8",
    "symbol": "TRENT",
@@ -25,9 +71,9 @@
      "filed_at": "2026-12-01T16:34:04+05:30"
     }
    ],
-   "price_change_pct": 0.5,
-   "volume_multiple": 0.8,
-   "price_date": "2026-12-01"
+   "price_change_pct": null,
+   "volume_multiple": null,
+   "price_date": null
   },
   {
    "id": "17083bf65bd80701ca329ed7980474be6dc3bc60",
@@ -106,9 +152,9 @@
      "filed_at": "2026-12-01T13:35:40+05:30"
     }
    ],
-   "price_change_pct": -2.4,
-   "volume_multiple": 0.7,
-   "price_date": "2026-12-01"
+   "price_change_pct": null,
+   "volume_multiple": null,
+   "price_date": null
   },
   {
    "id": "9107aec9554aa3c069c8d25f010dd2d018cfb2d1",
@@ -129,9 +175,9 @@
      "filed_at": "2026-12-01T10:41:09+05:30"
     }
    ],
-   "price_change_pct": -1.6,
-   "volume_multiple": 1.2,
-   "price_date": "2026-12-01"
+   "price_change_pct": null,
+   "volume_multiple": null,
+   "price_date": null
   },
   {
    "id": "bfd7ce3371c3b044ba2ce1fe715a75aa8ce0ecdc",
@@ -152,9 +198,9 @@
      "filed_at": "2026-12-01T07:59:52+05:30"
     }
    ],
-   "price_change_pct": -0.7,
-   "volume_multiple": 0.9,
-   "price_date": "2026-12-01"
+   "price_change_pct": null,
+   "volume_multiple": null,
+   "price_date": null
   },
   {
    "id": "d0f88a2c50ffdfc89d8b19e8dd5ea12aaa458f96",
@@ -175,9 +221,9 @@
      "filed_at": "2026-11-30T22:53:10+05:30"
     }
    ],
-   "price_change_pct": -1.0,
-   "volume_multiple": 1.0,
-   "price_date": "2026-12-01"
+   "price_change_pct": null,
+   "volume_multiple": null,
+   "price_date": null
   },
   {
    "id": "f01006f800efa08046ba01d5d0e2f1ccc895e281",
@@ -205,9 +251,9 @@
      "filed_at": "2026-11-30T20:39:12+05:30"
     }
    ],
-   "price_change_pct": -0.7,
-   "volume_multiple": 0.8,
-   "price_date": "2026-12-01"
+   "price_change_pct": null,
+   "volume_multiple": null,
+   "price_date": null
   },
   {
    "id": "30df658b145fdb1a8c5ddbd957741d7519d2c281",
@@ -239,9 +285,9 @@
      "filed_at": "2026-11-30T18:17:15+05:30"
     }
    ],
-   "price_change_pct": -1.0,
-   "volume_multiple": 0.5,
-   "price_date": "2026-12-01"
+   "price_change_pct": null,
+   "volume_multiple": null,
+   "price_date": null
   },
   {
    "id": "0273ef310f7d664bb90f4d81cd0faf4f68955c47",
@@ -8683,29 +8729,6 @@
    ],
    "price_change_pct": 2.3,
    "volume_multiple": 2.0,
-   "price_date": "2026-10-05"
-  },
-  {
-   "id": "c5522075d12d2b551ff036fb58379daee95d55ed",
-   "symbol": "PERSISTENT",
-   "company": "Persistent Systems Limited",
-   "category": "unclassified",
-   "tier": "routine",
-   "first_at": "2026-10-02T23:16:35+05:30",
-   "last_at": "2026-10-02T23:16:35+05:30",
-   "headline": "Allotment of 400000 securities pursuant to ESOP/ESPS at its meeting held on October 02, 2026",
-   "summary": null,
-   "results": null,
-   "profile": null,
-   "documents": [
-    {
-     "title": "Allotment of 400000 securities pursuant to ESOP/ESPS at its meeting held on October 02, 2026",
-     "url": "https://nsearchives.nseindia.com/corporate/PERSISTENTUSER1_02102026231621_PSLIntimationofallotmentofEquityShares02102026signed.pdf",
-     "filed_at": "2026-10-02T23:16:35+05:30"
-    }
-   ],
-   "price_change_pct": 3.0,
-   "volume_multiple": 1.8,
    "price_date": "2026-10-05"
   }
  ]

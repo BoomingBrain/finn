@@ -1,6 +1,42 @@
 {
- "as_of": "2026-12-01T17:51:43.443413+05:30",
+ "as_of": "2026-12-02T04:19:21.305195+05:30",
  "announcements": [
+  {
+   "announcement": {
+    "id": "3d2c0114e15a9ddd36ca150d72163e945c363ce8",
+    "symbol": "INFY",
+    "company": "Infosys Limited",
+    "filed_at": "2026-12-01T20:36:01+05:30",
+    "subject": "Infosys Limited has informed the Exchange regarding 'Investor Conference'.",
+    "body": "",
+    "attachment_url": "https://nsearchives.nseindia.in/corporate/Infosys_01122026203548_SE_filing_Investor_conference_01122026.pdf",
+    "raw_category": "Updates",
+    "source": "nse"
+   },
+   "category": "investor_meetings",
+   "tier": "routine",
+   "summary": null,
+   "results": null,
+   "profile": null
+  },
+  {
+   "announcement": {
+    "id": "232340ac0a6ef90e3ff2dcd544076142164869b1",
+    "symbol": "DIXON",
+    "company": "Dixon Technologies (India) Limited",
+    "filed_at": "2026-12-01T18:20:28+05:30",
+    "subject": "Dixon Technologies (India) Limited has informed the Exchange about Outcome of Analyst/ Institutional Investor Meet",
+    "body": "",
+    "attachment_url": "https://nsearchives.nseindia.in/corporate/DIXON_01122026182017_InvestorMeetOutcome01122026.pdf",
+    "raw_category": "Analysts/Institutional Investor Meet/Con. Call Updates",
+    "source": "nse"
+   },
+   "category": "investor_meetings",
+   "tier": "routine",
+   "summary": null,
+   "results": null,
+   "profile": null
+  },
   {
    "announcement": {
     "id": "4a21b13ca507bceced477db46429a74b2e221e2b",
@@ -8278,24 +8314,6 @@
    "category": "press_release",
    "tier": "notable",
    "summary": "Customer franchise grew to 128.85 million and AUM reached ₹584,750 crore as of 30 September 2026, up from 110.64 million customers and…",
-   "results": null,
-   "profile": null
-  },
-  {
-   "announcement": {
-    "id": "c5522075d12d2b551ff036fb58379daee95d55ed",
-    "symbol": "PERSISTENT",
-    "company": "Persistent Systems Limited",
-    "filed_at": "2026-10-02T23:16:35+05:30",
-    "subject": "Persistent Systems Limited has informed the Exchange regarding allotment of 400000 securities pursuant to ESOP/ESPS at its meeting held on October 02, 2026",
-    "body": "",
-    "attachment_url": "https://nsearchives.nseindia.com/corporate/PERSISTENTUSER1_02102026231621_PSLIntimationofallotmentofEquityShares02102026signed.pdf",
-    "raw_category": "Allotment of Securities",
-    "source": "nse"
-   },
-   "category": "unclassified",
-   "tier": "routine",
-   "summary": null,
    "results": null,
    "profile": null
   }
