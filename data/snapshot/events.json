@@ -1,6 +1,138 @@
 {
- "as_of": "2026-12-01T09:43:06.422722+05:30",
+ "as_of": "2026-12-01T17:51:43.443413+05:30",
  "events": [
+  {
+   "id": "69e5fdbf8f0ed25acb2b9ebaf71f3d445c23ccb8",
+   "symbol": "TRENT",
+   "company": "Trent Limited",
+   "category": "investor_meetings",
+   "tier": "routine",
+   "first_at": "2026-11-30T17:36:08+05:30",
+   "last_at": "2026-12-01T16:34:04+05:30",
+   "headline": "Intimation of schedule of Analyst / Institutional Investors Meeting",
+   "summary": null,
+   "results": null,
+   "profile": null,
+   "documents": [
+    {
+     "title": "Intimation of schedule of Analyst / Institutional Investors Meeting",
+     "url": "https://nsearchives.nseindia.in/corporate/TRENT_30112026173423_InvestorAnalystMeeting30112026.pdf",
+     "filed_at": "2026-11-30T17:36:08+05:30"
+    },
+    {
+     "title": "Intimation of schedule of Analyst / Institutional Investors Meeting",
+     "url": "https://nsearchives.nseindia.in/corporate/TRENT_01122026163238_InvestorAnalystMeeting1122026.pdf",
+     "filed_at": "2026-12-01T16:34:04+05:30"
+    }
+   ],
+   "price_change_pct": 0.5,
+   "volume_multiple": 0.8,
+   "price_date": "2026-12-01"
+  },
+  {
+   "id": "17083bf65bd80701ca329ed7980474be6dc3bc60",
+   "symbol": "RELIANCE",
+   "company": "Reliance Industries Limited",
+   "category": "litigation",
+   "tier": "critical",
+   "first_at": "2026-12-01T16:23:50+05:30",
+   "last_at": "2026-12-01T16:23:50+05:30",
+   "headline": "Action(s) taken or orders passed",
+   "summary": "Reliance Industries received a Rs. 1.40 crore penalty from the Deputy Commissioner of State Tax, Jamnagar, for alleged incorrect input tax…",
+   "results": null,
+   "profile": null,
+   "documents": [
+    {
+     "title": "Action(s) taken or orders passed",
+     "url": "https://nsearchives.nseindia.in/corporate/Bparekh_01122026162251_RIL_SE_011226.pdf",
+     "filed_at": "2026-12-01T16:23:50+05:30"
+    }
+   ],
+   "price_change_pct": null,
+   "volume_multiple": null,
+   "price_date": null
+  },
+  {
+   "id": "442c322e49800501a97a9e5dc7c5601e0be30fe4",
+   "symbol": "SUNPHARMA",
+   "company": "Sun Pharmaceutical Industries Limited",
+   "category": "management_change",
+   "tier": "critical",
+   "first_at": "2026-12-01T15:46:45+05:30",
+   "last_at": "2026-12-01T15:59:26+05:30",
+   "headline": "Resignation of Senior Management Personnel",
+   "summary": null,
+   "results": null,
+   "profile": {
+    "name": "Mr. S. Damodharan",
+    "role": "CEO – API Business & Head – R&D Gx",
+    "change": "resigned",
+    "effective_date": "Close of business hours on 30 November 2026",
+    "background": "",
+    "prior_roles": []
+   },
+   "documents": [
+    {
+     "title": "Resignation of Senior Management Personnel",
+     "url": "https://nsearchives.nseindia.in/corporate/SUNSEC_01122026154550_SEIntimationforresignationofSMP.pdf",
+     "filed_at": "2026-12-01T15:46:45+05:30"
+    },
+    {
+     "title": "Resignation of Director/KMP/SMP",
+     "url": "https://nsearchives.nseindia.in/corporate/SUNPHARMA_ROID_105447_KMP_Doc.zip",
+     "filed_at": "2026-12-01T15:59:26+05:30"
+    }
+   ],
+   "price_change_pct": null,
+   "volume_multiple": null,
+   "price_date": null
+  },
+  {
+   "id": "feb4400e0ddb45cc5b060e60e776e62471fb67e3",
+   "symbol": "PERSISTENT",
+   "company": "Persistent Systems Limited",
+   "category": "press_release",
+   "tier": "notable",
+   "first_at": "2026-12-01T13:35:40+05:30",
+   "last_at": "2026-12-01T13:35:40+05:30",
+   "headline": "A press release dated December 01, 2026, titled \"Persistent Launches Forward Deployed Engineering Program Integrated with Microsoft Foundry to Accelerate Enterprise Agentic AI Adoption",
+   "summary": "Persistent launches a Forward Deployed Engineering program with Microsoft Foundry to accelerate enterprise Agentic AI adoption and…",
+   "results": null,
+   "profile": null,
+   "documents": [
+    {
+     "title": "A press release dated December 01, 2026, titled \"Persistent Launches Forward Deployed Engineering Program Integrated with Microsoft Foundry to Accelerate Enterprise Agentic AI Adoption",
+     "url": "https://nsearchives.nseindia.in/corporate/PERSISTENTUSER1_01122026133530_PSLPressReleaseDecember12026signed.pdf",
+     "filed_at": "2026-12-01T13:35:40+05:30"
+    }
+   ],
+   "price_change_pct": -2.4,
+   "volume_multiple": 0.7,
+   "price_date": "2026-12-01"
+  },
+  {
+   "id": "9107aec9554aa3c069c8d25f010dd2d018cfb2d1",
+   "symbol": "LT",
+   "company": "Larsen & Toubro Limited",
+   "category": "press_release",
+   "tier": "notable",
+   "first_at": "2026-12-01T10:41:09+05:30",
+   "last_at": "2026-12-01T10:41:09+05:30",
+   "headline": "Bagging/Receiving of orders/contracts",
+   "summary": "L&T's Precision Engineering arm secured orders from GRSE to build two Next Generation Corvettes for the Indian Navy, part of a…",
+   "results": null,
+   "profile": null,
+   "documents": [
+    {
+     "title": "Bagging/Receiving of orders/contracts",
+     "url": "https://nsearchives.nseindia.in/corporate/PAM_01122026104052_PressRelease01122026.pdf",
+     "filed_at": "2026-12-01T10:41:09+05:30"
+    }
+   ],
+   "price_change_pct": -1.6,
+   "volume_multiple": 1.2,
+   "price_date": "2026-12-01"
+  },
   {
    "id": "bfd7ce3371c3b044ba2ce1fe715a75aa8ce0ecdc",
    "symbol": "INFY",
@@ -20,9 +152,9 @@
      "filed_at": "2026-12-01T07:59:52+05:30"
     }
    ],
-   "price_change_pct": null,
-   "volume_multiple": null,
-   "price_date": null
+   "price_change_pct": -0.7,
+   "volume_multiple": 0.9,
+   "price_date": "2026-12-01"
   },
   {
    "id": "d0f88a2c50ffdfc89d8b19e8dd5ea12aaa458f96",
@@ -43,9 +175,9 @@
      "filed_at": "2026-11-30T22:53:10+05:30"
     }
    ],
-   "price_change_pct": null,
-   "volume_multiple": null,
-   "price_date": null
+   "price_change_pct": -1.0,
+   "volume_multiple": 1.0,
+   "price_date": "2026-12-01"
   },
   {
    "id": "f01006f800efa08046ba01d5d0e2f1ccc895e281",
@@ -73,9 +205,9 @@
      "filed_at": "2026-11-30T20:39:12+05:30"
     }
    ],
-   "price_change_pct": null,
-   "volume_multiple": null,
-   "price_date": null
+   "price_change_pct": -0.7,
+   "volume_multiple": 0.8,
+   "price_date": "2026-12-01"
   },
   {
    "id": "30df658b145fdb1a8c5ddbd957741d7519d2c281",
@@ -107,32 +239,9 @@
      "filed_at": "2026-11-30T18:17:15+05:30"
     }
    ],
-   "price_change_pct": null,
-   "volume_multiple": null,
-   "price_date": null
-  },
-  {
-   "id": "69e5fdbf8f0ed25acb2b9ebaf71f3d445c23ccb8",
-   "symbol": "TRENT",
-   "company": "Trent Limited",
-   "category": "investor_meetings",
-   "tier": "routine",
-   "first_at": "2026-11-30T17:36:08+05:30",
-   "last_at": "2026-11-30T17:36:08+05:30",
-   "headline": "Intimation of schedule of Analyst / Institutional Investors Meeting",
-   "summary": null,
-   "results": null,
-   "profile": null,
-   "documents": [
-    {
-     "title": "Intimation of schedule of Analyst / Institutional Investors Meeting",
-     "url": "https://nsearchives.nseindia.in/corporate/TRENT_30112026173423_InvestorAnalystMeeting30112026.pdf",
-     "filed_at": "2026-11-30T17:36:08+05:30"
-    }
-   ],
-   "price_change_pct": null,
-   "volume_multiple": null,
-   "price_date": null
+   "price_change_pct": -1.0,
+   "volume_multiple": 0.5,
+   "price_date": "2026-12-01"
   },
   {
    "id": "0273ef310f7d664bb90f4d81cd0faf4f68955c47",
@@ -8597,29 +8706,6 @@
    ],
    "price_change_pct": 3.0,
    "volume_multiple": 1.8,
-   "price_date": "2026-10-05"
-  },
-  {
-   "id": "b8542d74ecf765428d3f6370685cbc1afb5ccc00",
-   "symbol": "SUNPHARMA",
-   "company": "Sun Pharmaceutical Industries Limited",
-   "category": "postal_ballot",
-   "tier": "routine",
-   "first_at": "2026-10-02T17:15:38+05:30",
-   "last_at": "2026-10-02T17:15:38+05:30",
-   "headline": "Newspaper Publication about Postal Ballot/E-voting October 2026",
-   "summary": null,
-   "results": null,
-   "profile": null,
-   "documents": [
-    {
-     "title": "Newspaper Publication about Postal Ballot/E-voting October 2026",
-     "url": "https://nsearchives.nseindia.com/corporate/SUNSEC_02102026171502_SE_intimation_for_PB_Newspaper_Advertisement.pdf",
-     "filed_at": "2026-10-02T17:15:38+05:30"
-    }
-   ],
-   "price_change_pct": -1.2,
-   "volume_multiple": 0.8,
    "price_date": "2026-10-05"
   }
  ]
