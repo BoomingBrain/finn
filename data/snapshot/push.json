@@ -1,6 +1,42 @@
 {
- "as_of": "2026-11-30T21:12:41.298019+05:30",
+ "as_of": "2026-12-01T09:43:06.422722+05:30",
  "announcements": [
+  {
+   "announcement": {
+    "id": "bfd7ce3371c3b044ba2ce1fe715a75aa8ce0ecdc",
+    "symbol": "INFY",
+    "company": "Infosys Limited",
+    "filed_at": "2026-12-01T07:59:52+05:30",
+    "subject": "Infosys Limited has informed the Exchange regarding Allotment of 283474 Shares.",
+    "body": "",
+    "attachment_url": "https://nsearchives.nseindia.in/corporate/Infosys_01122026075915_ESOP_Allotment_Batch102.pdf",
+    "raw_category": "ESOP/ESOS/ESPS",
+    "source": "nse"
+   },
+   "category": "unclassified",
+   "tier": "routine",
+   "summary": null,
+   "results": null,
+   "profile": null
+  },
+  {
+   "announcement": {
+    "id": "d0f88a2c50ffdfc89d8b19e8dd5ea12aaa458f96",
+    "symbol": "RELIANCE",
+    "company": "Reliance Industries Limited",
+    "filed_at": "2026-11-30T22:53:10+05:30",
+    "subject": "Change in the Corporate Office address of KFin Technologies Limited, Registrar and Transfer Agent (RTA) of the Company with effect from December 1, 2026.",
+    "body": "",
+    "attachment_url": "https://nsearchives.nseindia.in/corporate/kavinavora_30112026225231_SE_30112026.pdf",
+    "raw_category": "Updates",
+    "source": "nse"
+   },
+   "category": "press_release",
+   "tier": "notable",
+   "summary": "KFin Technologies RTA shifting corporate office from Selenium Tower B, Gachibowli, Hyderabad to 6th Floor, Rajapushpa West Avenue…",
+   "results": null,
+   "profile": null
+  },
   {
    "announcement": {
     "id": "f01006f800efa08046ba01d5d0e2f1ccc895e281",
@@ -8154,78 +8190,6 @@
     "source": "nse"
    },
    "category": "postal_ballot",
-   "tier": "routine",
-   "summary": null,
-   "results": null,
-   "profile": null
-  },
-  {
-   "announcement": {
-    "id": "214760827f107d6f4de8dcac53ca157d73e9d3d4",
-    "symbol": "BAJFINANCE",
-    "company": "Bajaj Finance Limited",
-    "filed_at": "2026-10-01T23:24:08+05:30",
-    "subject": "Bajaj Finance Limited has informed the Exchange about qualified Institutional Placement",
-    "body": "",
-    "attachment_url": "https://nsearchives.nseindia.com/corporate/BAJFINANCE_01102026232348_Outcome_post_SE_Intimation_01102026_Final.pdf",
-    "raw_category": "Qualified Institutional Placement",
-    "source": "nse"
-   },
-   "category": "fund_raise",
-   "tier": "critical",
-   "summary": "Board approved QIP of equity shares up to Rs. 11,700 Crore and PI of warrants convertible into equity shares up to Rs. 5,800 Crore, with…",
-   "results": null,
-   "profile": null
-  },
-  {
-   "announcement": {
-    "id": "c489b8429130727890c308fbb457bf21b38d8375",
-    "symbol": "BAJFINANCE",
-    "company": "Bajaj Finance Limited",
-    "filed_at": "2026-10-01T23:21:29+05:30",
-    "subject": "Bajaj Finance Limited has informed the Exchange about Preferential issue",
-    "body": "",
-    "attachment_url": "https://nsearchives.nseindia.com/corporate/BAJFINANCE_01102026232111_Outcome_post_SE_Intimation_01102026_Final.pdf",
-    "raw_category": "Preferential issue",
-    "source": "nse"
-   },
-   "category": "fund_raise",
-   "tier": "critical",
-   "summary": "Board approved a preferential issue of warrants convertible into equity shares for up to Rs. 5,800 Crore, allotted to Bajaj Finserv…",
-   "results": null,
-   "profile": null
-  },
-  {
-   "announcement": {
-    "id": "d8ff2dafc9b6fbdad52995f6edb4c9e025055558",
-    "symbol": "BAJFINANCE",
-    "company": "Bajaj Finance Limited",
-    "filed_at": "2026-10-01T23:17:02+05:30",
-    "subject": "Bajaj Finance Limited has informed the Exchange regarding Outcome of Board Meeting held on October 01, 2026 - Capital raise through QIP and Preferential Issue.",
-    "body": "",
-    "attachment_url": "https://nsearchives.nseindia.com/corporate/BAJFINANCE_01102026231622_Outcome_post_SE_Intimation_01102026_Final.pdf",
-    "raw_category": "Outcome of Board Meeting",
-    "source": "nse"
-   },
-   "category": "fund_raise",
-   "tier": "critical",
-   "summary": "Board approved QIP of up to Rs. 11,700 Crore and preferential issue of warrants convertible into equity shares for up to Rs. 5,800 Crore…",
-   "results": null,
-   "profile": null
-  },
-  {
-   "announcement": {
-    "id": "1cbce01fc58071c253f5ad9337a7aa1d88a2b42a",
-    "symbol": "INFY",
-    "company": "Infosys Limited",
-    "filed_at": "2026-10-01T22:20:53+05:30",
-    "subject": "Infosys Limited has informed the Exchange about Certificate under SEBI (Depositories and Participants) Regulations, 2018",
-    "body": "",
-    "attachment_url": "https://nsearchives.nseindia.com/corporate/INFY_01102026222039_SE_filing_Reg_74_Q2FY27.pdf",
-    "raw_category": "Certificate under SEBI (Depositories and Participants) Regulations, 2018",
-    "source": "nse"
-   },
-   "category": "unclassified",
    "tier": "routine",
    "summary": null,
    "results": null,

@@ -1,6 +1,52 @@
 {
- "as_of": "2026-11-30T21:12:41.298019+05:30",
+ "as_of": "2026-12-01T09:43:06.422722+05:30",
  "events": [
+  {
+   "id": "bfd7ce3371c3b044ba2ce1fe715a75aa8ce0ecdc",
+   "symbol": "INFY",
+   "company": "Infosys Limited",
+   "category": "unclassified",
+   "tier": "routine",
+   "first_at": "2026-12-01T07:59:52+05:30",
+   "last_at": "2026-12-01T07:59:52+05:30",
+   "headline": "Allotment of 283474 Shares",
+   "summary": null,
+   "results": null,
+   "profile": null,
+   "documents": [
+    {
+     "title": "Allotment of 283474 Shares",
+     "url": "https://nsearchives.nseindia.in/corporate/Infosys_01122026075915_ESOP_Allotment_Batch102.pdf",
+     "filed_at": "2026-12-01T07:59:52+05:30"
+    }
+   ],
+   "price_change_pct": null,
+   "volume_multiple": null,
+   "price_date": null
+  },
+  {
+   "id": "d0f88a2c50ffdfc89d8b19e8dd5ea12aaa458f96",
+   "symbol": "RELIANCE",
+   "company": "Reliance Industries Limited",
+   "category": "press_release",
+   "tier": "notable",
+   "first_at": "2026-11-30T22:53:10+05:30",
+   "last_at": "2026-11-30T22:53:10+05:30",
+   "headline": "Change in the Corporate Office address of KFin Technologies Limited, Registrar and Transfer Agent (RTA) of the Company with effect from December 1, 2026",
+   "summary": "KFin Technologies RTA shifting corporate office from Selenium Tower B, Gachibowli, Hyderabad to 6th Floor, Rajapushpa West Avenue…",
+   "results": null,
+   "profile": null,
+   "documents": [
+    {
+     "title": "Change in the Corporate Office address of KFin Technologies Limited, Registrar and Transfer Agent (RTA) of the Company with effect from December 1, 2026",
+     "url": "https://nsearchives.nseindia.in/corporate/kavinavora_30112026225231_SE_30112026.pdf",
+     "filed_at": "2026-11-30T22:53:10+05:30"
+    }
+   ],
+   "price_change_pct": null,
+   "volume_multiple": null,
+   "price_date": null
+  },
   {
    "id": "f01006f800efa08046ba01d5d0e2f1ccc895e281",
    "symbol": "HDFCBANK",
@@ -8574,62 +8620,6 @@
    ],
    "price_change_pct": -1.2,
    "volume_multiple": 0.8,
-   "price_date": "2026-10-05"
-  },
-  {
-   "id": "d8ff2dafc9b6fbdad52995f6edb4c9e025055558",
-   "symbol": "BAJFINANCE",
-   "company": "Bajaj Finance Limited",
-   "category": "fund_raise",
-   "tier": "critical",
-   "first_at": "2026-10-01T23:17:02+05:30",
-   "last_at": "2026-10-01T23:24:08+05:30",
-   "headline": "Outcome of Board Meeting held on October 01, 2026 - Capital raise through QIP and Preferential Issue",
-   "summary": "Board approved QIP of up to Rs. 11,700 Crore and preferential issue of warrants convertible into equity shares for up to Rs. 5,800 Crore…",
-   "results": null,
-   "profile": null,
-   "documents": [
-    {
-     "title": "Outcome of Board Meeting held on October 01, 2026 - Capital raise through QIP and Preferential Issue",
-     "url": "https://nsearchives.nseindia.com/corporate/BAJFINANCE_01102026231622_Outcome_post_SE_Intimation_01102026_Final.pdf",
-     "filed_at": "2026-10-01T23:17:02+05:30"
-    },
-    {
-     "title": "Preferential issue",
-     "url": "https://nsearchives.nseindia.com/corporate/BAJFINANCE_01102026232111_Outcome_post_SE_Intimation_01102026_Final.pdf",
-     "filed_at": "2026-10-01T23:21:29+05:30"
-    },
-    {
-     "title": "Qualified Institutional Placement",
-     "url": "https://nsearchives.nseindia.com/corporate/BAJFINANCE_01102026232348_Outcome_post_SE_Intimation_01102026_Final.pdf",
-     "filed_at": "2026-10-01T23:24:08+05:30"
-    }
-   ],
-   "price_change_pct": 2.3,
-   "volume_multiple": 2.0,
-   "price_date": "2026-10-05"
-  },
-  {
-   "id": "1cbce01fc58071c253f5ad9337a7aa1d88a2b42a",
-   "symbol": "INFY",
-   "company": "Infosys Limited",
-   "category": "unclassified",
-   "tier": "routine",
-   "first_at": "2026-10-01T22:20:53+05:30",
-   "last_at": "2026-10-01T22:20:53+05:30",
-   "headline": "Certificate under SEBI (Depositories and Participants) Regulations, 2018",
-   "summary": null,
-   "results": null,
-   "profile": null,
-   "documents": [
-    {
-     "title": "Certificate under SEBI (Depositories and Participants) Regulations, 2018",
-     "url": "https://nsearchives.nseindia.com/corporate/INFY_01102026222039_SE_filing_Reg_74_Q2FY27.pdf",
-     "filed_at": "2026-10-01T22:20:53+05:30"
-    }
-   ],
-   "price_change_pct": -1.4,
-   "volume_multiple": 1.3,
    "price_date": "2026-10-05"
   }
  ]
