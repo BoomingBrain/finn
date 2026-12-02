@@ -1,6 +1,57 @@
 {
- "as_of": "2026-12-02T04:19:21.305195+05:30",
+ "as_of": "2026-12-02T16:30:53.569604+05:30",
  "events": [
+  {
+   "id": "89b521e7e1b82c2669543189a34f7b0e29268b03",
+   "symbol": "POLYCAB",
+   "company": "Polycab India Limited",
+   "category": "unclassified",
+   "tier": "routine",
+   "first_at": "2026-12-02T15:07:52+05:30",
+   "last_at": "2026-12-02T15:07:52+05:30",
+   "headline": "Copy of Newspaper Publication regarding notice to shareholders for transfer of equity shares of the company to Investor Education and Protection Fund (IEPF) account",
+   "summary": null,
+   "results": null,
+   "profile": null,
+   "documents": [
+    {
+     "title": "Copy of Newspaper Publication regarding notice to shareholders for transfer of equity shares of the company to Investor Education and Protection Fund (IEPF) account",
+     "url": "https://nsearchives.nseindia.in/corporate/POLYCAB_02122026150726_IntimationtoStockexchange.pdf",
+     "filed_at": "2026-12-02T15:07:52+05:30"
+    }
+   ],
+   "price_change_pct": -0.4,
+   "volume_multiple": 0.6,
+   "price_date": "2026-12-02"
+  },
+  {
+   "id": "9107aec9554aa3c069c8d25f010dd2d018cfb2d1",
+   "symbol": "LT",
+   "company": "Larsen & Toubro Limited",
+   "category": "press_release",
+   "tier": "notable",
+   "first_at": "2026-12-01T10:41:09+05:30",
+   "last_at": "2026-12-02T11:23:59+05:30",
+   "headline": "Bagging/Receiving of orders/contracts",
+   "summary": "L&T's Precision Engineering arm secured orders from GRSE to build two Next Generation Corvettes for the Indian Navy, part of a…",
+   "results": null,
+   "profile": null,
+   "documents": [
+    {
+     "title": "Bagging/Receiving of orders/contracts",
+     "url": "https://nsearchives.nseindia.in/corporate/PAM_01122026104052_PressRelease01122026.pdf",
+     "filed_at": "2026-12-01T10:41:09+05:30"
+    },
+    {
+     "title": "Bagging/Receiving of orders/contracts",
+     "url": "https://nsearchives.nseindia.in/corporate/PAM_02122026112330_PressRelease02122026-1.pdf",
+     "filed_at": "2026-12-02T11:23:59+05:30"
+    }
+   ],
+   "price_change_pct": -1.6,
+   "volume_multiple": 1.2,
+   "price_date": "2026-12-01"
+  },
   {
    "id": "3d2c0114e15a9ddd36ca150d72163e945c363ce8",
    "symbol": "INFY",
@@ -20,9 +71,9 @@
      "filed_at": "2026-12-01T20:36:01+05:30"
     }
    ],
-   "price_change_pct": null,
-   "volume_multiple": null,
-   "price_date": null
+   "price_change_pct": -1.8,
+   "volume_multiple": 0.7,
+   "price_date": "2026-12-02"
   },
   {
    "id": "232340ac0a6ef90e3ff2dcd544076142164869b1",
@@ -43,9 +94,9 @@
      "filed_at": "2026-12-01T18:20:28+05:30"
     }
    ],
-   "price_change_pct": null,
-   "volume_multiple": null,
-   "price_date": null
+   "price_change_pct": -0.8,
+   "volume_multiple": 0.4,
+   "price_date": "2026-12-02"
   },
   {
    "id": "69e5fdbf8f0ed25acb2b9ebaf71f3d445c23ccb8",
@@ -71,9 +122,9 @@
      "filed_at": "2026-12-01T16:34:04+05:30"
     }
    ],
-   "price_change_pct": null,
-   "volume_multiple": null,
-   "price_date": null
+   "price_change_pct": 0.5,
+   "volume_multiple": 0.8,
+   "price_date": "2026-12-01"
   },
   {
    "id": "17083bf65bd80701ca329ed7980474be6dc3bc60",
@@ -94,9 +145,9 @@
      "filed_at": "2026-12-01T16:23:50+05:30"
     }
    ],
-   "price_change_pct": null,
-   "volume_multiple": null,
-   "price_date": null
+   "price_change_pct": -1.5,
+   "volume_multiple": 0.8,
+   "price_date": "2026-12-02"
   },
   {
    "id": "442c322e49800501a97a9e5dc7c5601e0be30fe4",
@@ -129,9 +180,9 @@
      "filed_at": "2026-12-01T15:59:26+05:30"
     }
    ],
-   "price_change_pct": null,
-   "volume_multiple": null,
-   "price_date": null
+   "price_change_pct": -0.9,
+   "volume_multiple": 0.8,
+   "price_date": "2026-12-02"
   },
   {
    "id": "feb4400e0ddb45cc5b060e60e776e62471fb67e3",
@@ -152,32 +203,9 @@
      "filed_at": "2026-12-01T13:35:40+05:30"
     }
    ],
-   "price_change_pct": null,
-   "volume_multiple": null,
-   "price_date": null
-  },
-  {
-   "id": "9107aec9554aa3c069c8d25f010dd2d018cfb2d1",
-   "symbol": "LT",
-   "company": "Larsen & Toubro Limited",
-   "category": "press_release",
-   "tier": "notable",
-   "first_at": "2026-12-01T10:41:09+05:30",
-   "last_at": "2026-12-01T10:41:09+05:30",
-   "headline": "Bagging/Receiving of orders/contracts",
-   "summary": "L&T's Precision Engineering arm secured orders from GRSE to build two Next Generation Corvettes for the Indian Navy, part of a…",
-   "results": null,
-   "profile": null,
-   "documents": [
-    {
-     "title": "Bagging/Receiving of orders/contracts",
-     "url": "https://nsearchives.nseindia.in/corporate/PAM_01122026104052_PressRelease01122026.pdf",
-     "filed_at": "2026-12-01T10:41:09+05:30"
-    }
-   ],
-   "price_change_pct": null,
-   "volume_multiple": null,
-   "price_date": null
+   "price_change_pct": -2.4,
+   "volume_multiple": 0.7,
+   "price_date": "2026-12-01"
   },
   {
    "id": "bfd7ce3371c3b044ba2ce1fe715a75aa8ce0ecdc",
@@ -198,9 +226,9 @@
      "filed_at": "2026-12-01T07:59:52+05:30"
     }
    ],
-   "price_change_pct": null,
-   "volume_multiple": null,
-   "price_date": null
+   "price_change_pct": -0.7,
+   "volume_multiple": 0.9,
+   "price_date": "2026-12-01"
   },
   {
    "id": "d0f88a2c50ffdfc89d8b19e8dd5ea12aaa458f96",
@@ -221,9 +249,9 @@
      "filed_at": "2026-11-30T22:53:10+05:30"
     }
    ],
-   "price_change_pct": null,
-   "volume_multiple": null,
-   "price_date": null
+   "price_change_pct": -1.0,
+   "volume_multiple": 1.0,
+   "price_date": "2026-12-01"
   },
   {
    "id": "f01006f800efa08046ba01d5d0e2f1ccc895e281",
@@ -251,9 +279,9 @@
      "filed_at": "2026-11-30T20:39:12+05:30"
     }
    ],
-   "price_change_pct": null,
-   "volume_multiple": null,
-   "price_date": null
+   "price_change_pct": -0.7,
+   "volume_multiple": 0.8,
+   "price_date": "2026-12-01"
   },
   {
    "id": "30df658b145fdb1a8c5ddbd957741d7519d2c281",
@@ -285,9 +313,9 @@
      "filed_at": "2026-11-30T18:17:15+05:30"
     }
    ],
-   "price_change_pct": null,
-   "volume_multiple": null,
-   "price_date": null
+   "price_change_pct": -1.0,
+   "volume_multiple": 0.5,
+   "price_date": "2026-12-01"
   },
   {
    "id": "0273ef310f7d664bb90f4d81cd0faf4f68955c47",
@@ -8683,52 +8711,6 @@
    ],
    "price_change_pct": -2.3,
    "volume_multiple": 2.2,
-   "price_date": "2026-10-05"
-  },
-  {
-   "id": "56b438deff49e60ae6dde62e80ad7565490d22c3",
-   "symbol": "DMART",
-   "company": "Avenue Supermarts Limited",
-   "category": "results",
-   "tier": "critical",
-   "first_at": "2026-10-03T12:23:41+05:30",
-   "last_at": "2026-10-03T12:23:41+05:30",
-   "headline": "Company Update at the end of Quarter 2 (Q2) of Financial Year 2026-27",
-   "summary": null,
-   "results": null,
-   "profile": null,
-   "documents": [
-    {
-     "title": "Company Update at the end of Quarter 2 (Q2) of Financial Year 2026-27",
-     "url": "https://nsearchives.nseindia.com/corporate/DMART_03102026122118_ASLQuarterUpdateSep2026.pdf",
-     "filed_at": "2026-10-03T12:23:41+05:30"
-    }
-   ],
-   "price_change_pct": -6.5,
-   "volume_multiple": 5.5,
-   "price_date": "2026-10-05"
-  },
-  {
-   "id": "ea860a2eb6d4658df2bb983d4535e3ed137c511a",
-   "symbol": "BAJFINANCE",
-   "company": "Bajaj Finance Limited",
-   "category": "press_release",
-   "tier": "notable",
-   "first_at": "2026-10-03T11:02:00+05:30",
-   "last_at": "2026-10-03T11:02:00+05:30",
-   "headline": "Information under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulation, 2015 r/w Schedule A of Regulation 8 of SEBI (Prohibition of Insider Trading) Regulations, 2015",
-   "summary": "Customer franchise grew to 128.85 million and AUM reached ₹584,750 crore as of 30 September 2026, up from 110.64 million customers and…",
-   "results": null,
-   "profile": null,
-   "documents": [
-    {
-     "title": "Information under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulation, 2015 r/w Schedule A of Regulation 8 of SEBI (Prohibition of Insider Trading) Regulations, 2015",
-     "url": "https://nsearchives.nseindia.com/corporate/BAJFINANCE_03102026110139_BFL_Pre-results_earning_intimation_Q2FY2027.pdf",
-     "filed_at": "2026-10-03T11:02:00+05:30"
-    }
-   ],
-   "price_change_pct": 2.3,
-   "volume_multiple": 2.0,
    "price_date": "2026-10-05"
   }
  ]

@@ -1,6 +1,42 @@
 {
- "as_of": "2026-12-02T04:19:21.305195+05:30",
+ "as_of": "2026-12-02T16:30:53.569604+05:30",
  "announcements": [
+  {
+   "announcement": {
+    "id": "89b521e7e1b82c2669543189a34f7b0e29268b03",
+    "symbol": "POLYCAB",
+    "company": "Polycab India Limited",
+    "filed_at": "2026-12-02T15:07:52+05:30",
+    "subject": "Polycab India Limited has informed the Exchange about Copy of Newspaper Publication regarding notice to shareholders for transfer of equity shares of the company to Investor Education and Protection Fund (IEPF) account",
+    "body": "",
+    "attachment_url": "https://nsearchives.nseindia.in/corporate/POLYCAB_02122026150726_IntimationtoStockexchange.pdf",
+    "raw_category": "Copy of Newspaper Publication",
+    "source": "nse"
+   },
+   "category": "unclassified",
+   "tier": "routine",
+   "summary": null,
+   "results": null,
+   "profile": null
+  },
+  {
+   "announcement": {
+    "id": "868164325a7a95c55359db8a88a77047376f7a7f",
+    "symbol": "LT",
+    "company": "Larsen & Toubro Limited",
+    "filed_at": "2026-12-02T11:23:59+05:30",
+    "subject": "Larsen & Toubro Limited has informed the Exchange about Bagging/Receiving of orders/contracts",
+    "body": "",
+    "attachment_url": "https://nsearchives.nseindia.in/corporate/PAM_02122026112330_PressRelease02122026-1.pdf",
+    "raw_category": "Bagging/Receiving of orders/contracts",
+    "source": "nse"
+   },
+   "category": "press_release",
+   "tier": "notable",
+   "summary": "L&T's PAH business secured a major EPC order for Phase-II of Terminal 2 at Kempegowda International Airport, Bengaluru, valued over…",
+   "results": null,
+   "profile": null
+  },
   {
    "announcement": {
     "id": "3d2c0114e15a9ddd36ca150d72163e945c363ce8",
@@ -8278,42 +8314,6 @@
    "category": "dividend",
    "tier": "notable",
    "summary": "HDFC Bank reported 14.0% YoY growth in average advances to ₹31.87 trillion and 16.8% growth in average deposits to ₹31.67 trillion for Q2…",
-   "results": null,
-   "profile": null
-  },
-  {
-   "announcement": {
-    "id": "56b438deff49e60ae6dde62e80ad7565490d22c3",
-    "symbol": "DMART",
-    "company": "Avenue Supermarts Limited",
-    "filed_at": "2026-10-03T12:23:41+05:30",
-    "subject": "Avenue Supermarts Limited has informed the Exchange regarding 'Company Update at the end of Quarter 2 (Q2) of Financial Year 2026-27'.",
-    "body": "",
-    "attachment_url": "https://nsearchives.nseindia.com/corporate/DMART_03102026122118_ASLQuarterUpdateSep2026.pdf",
-    "raw_category": "Updates",
-    "source": "nse"
-   },
-   "category": "results",
-   "tier": "critical",
-   "summary": null,
-   "results": null,
-   "profile": null
-  },
-  {
-   "announcement": {
-    "id": "ea860a2eb6d4658df2bb983d4535e3ed137c511a",
-    "symbol": "BAJFINANCE",
-    "company": "Bajaj Finance Limited",
-    "filed_at": "2026-10-03T11:02:00+05:30",
-    "subject": "Bajaj Finance Limited has informed the Exchange about information under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulation, 2015 r/w Schedule A of Regulation 8 of SEBI (Prohibition of Insider Trading) Regulations, 2015",
-    "body": "",
-    "attachment_url": "https://nsearchives.nseindia.com/corporate/BAJFINANCE_03102026110139_BFL_Pre-results_earning_intimation_Q2FY2027.pdf",
-    "raw_category": "General Updates",
-    "source": "nse"
-   },
-   "category": "press_release",
-   "tier": "notable",
-   "summary": "Customer franchise grew to 128.85 million and AUM reached ₹584,750 crore as of 30 September 2026, up from 110.64 million customers and…",
    "results": null,
    "profile": null
   }
