@@ -1,6 +1,60 @@
 {
- "as_of": "2026-12-02T16:30:53.569604+05:30",
+ "as_of": "2026-12-02T17:29:32.039120+05:30",
  "announcements": [
+  {
+   "announcement": {
+    "id": "28de2ae7e48c3b9dac1ee9df20032b991739423f",
+    "symbol": "SUNPHARMA",
+    "company": "Sun Pharmaceutical Industries Limited",
+    "filed_at": "2026-12-02T17:17:39+05:30",
+    "subject": "Newspaper Advertisements about transfer of equity shares and unclaimed dividends to the Investor Education and Protection Fund (IEPF)",
+    "body": "",
+    "attachment_url": "https://nsearchives.nseindia.in/corporate/SUNSEC_02122026171444_SEIntimation_IEPF.pdf",
+    "raw_category": "Copy of Newspaper Publication",
+    "source": "nse"
+   },
+   "category": "unclassified",
+   "tier": "routine",
+   "summary": null,
+   "results": null,
+   "profile": null
+  },
+  {
+   "announcement": {
+    "id": "9b8399bbcb838eca6d9119504038a7e5a4868574",
+    "symbol": "PERSISTENT",
+    "company": "Persistent Systems Limited",
+    "filed_at": "2026-12-02T16:49:53+05:30",
+    "subject": "Persistent Systems Limited has informed the Exchange about General Updates",
+    "body": "",
+    "attachment_url": "https://nsearchives.nseindia.in/corporate/PERSISTENTUSER1_02122026164935_PSLESGRatingissuedbyNSESustainabilityRatingsandAnalyticsLtdSd.pdf",
+    "raw_category": "General Updates",
+    "source": "nse"
+   },
+   "category": "unclassified",
+   "tier": "routine",
+   "summary": null,
+   "results": null,
+   "profile": null
+  },
+  {
+   "announcement": {
+    "id": "b80c83cd4b0886982d2f2f0bf86ddcf789783c39",
+    "symbol": "BAJFINANCE",
+    "company": "Bajaj Finance Limited",
+    "filed_at": "2026-12-02T16:44:05+05:30",
+    "subject": "Bajaj Finance Limited has informed the Exchange about final approval received for establishment of Euro Medium Terms Note Programme (the \"MTN Programme\").",
+    "body": "",
+    "attachment_url": "https://nsearchives.nseindia.in/corporate/BAJFINANCE_02122026164338_BSENSE_Intimation_MTN_-_Final_Approval_for_program_establishment.pdf",
+    "raw_category": "General Updates",
+    "source": "nse"
+   },
+   "category": "press_release",
+   "tier": "notable",
+   "summary": "Bajaj Finance received final approval from India INX and NSE IFSC to establish a USD 5 billion Euro Medium Term Note Programme.",
+   "results": null,
+   "profile": null
+  },
   {
    "announcement": {
     "id": "89b521e7e1b82c2669543189a34f7b0e29268b03",
