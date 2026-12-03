@@ -1,11 +1,11 @@
 {
  "symbol": "DEEPAKNTR",
  "name": "Deepak Nitrite Ltd",
- "built_at": "2026-11-04T21:03:35.486426Z",
+ "built_at": "2026-12-03T17:00:05.544453Z",
  "basis": "consolidated",
  "sources": {
   "quarter": "Sep 2026",
-  "transcript": "2026-11-01",
+  "transcript": "2026-12-01",
   "annual_report": 2026
  },
  "sections": [
@@ -17,10 +17,10 @@
     "name": "Deepak Nitrite Ltd",
     "about": "Incorporated in 1970, Deepak Nitrite Ltd manufactures Basic Intermediates, Fine& Speciality Chemicals, PerformanceProducts, and Phenolics[1]",
     "basis": "consolidated",
-    "built_at": "2026-11-04T21:00:39.847999+00:00",
+    "built_at": "2026-12-03T16:56:08.222003+00:00",
     "sources": {
      "quarter": "Sep 2026",
-     "transcript": "2026-11-01",
+     "transcript": "2026-12-01",
      "annual_report": 2026
     },
     "lender": false,
@@ -94,7 +94,7 @@
    "reason": null,
    "data": {
     "transcripts": [
-     "Transcript Nov 2026",
+     "Transcript Dec 2026",
      "Transcript Aug 2026",
      "Transcript May 2026",
      "Transcript Feb 2026"
@@ -102,100 +102,16 @@
     "rows": [
      {
       "target": {
-       "metric": "ebitda_margin",
-       "raw_metric": "EBIT margin for Advanced Intermediates",
-       "comparison": "between",
-       "value": 14.0,
-       "value_high": 15.0,
-       "unit": "pct",
-       "period": "FY28",
-       "quote": "we should be targeting something along the lines of about 14% to 15% EBIT.",
-       "source_id": "T:2026-11-01:p11",
-       "said_on": "2026-11-01"
-      },
-      "actual": {
-       "value": null,
-       "quarters_in": 0,
-       "quarters_needed": 4
-      },
-      "verdict": "pending",
-      "explanation": "EBIT margin for Advanced Intermediates pending with no quarters reported."
-     },
-     {
-      "target": {
        "metric": "other",
-       "raw_metric": "incremental EBIT from new assets",
-       "comparison": "approx",
-       "value": 240.0,
-       "value_high": null,
-       "unit": "cr",
-       "period": "FY27",
-       "quote": "I would expect about another INR 240 crore is what we're seeing this year.",
-       "source_id": "T:2026-11-01:p11",
-       "said_on": "2026-11-01"
-      },
-      "actual": {
-       "value": null,
-       "quarters_in": 0,
-       "quarters_needed": 0
-      },
-      "verdict": "not_checkable",
-      "explanation": "Guided incremental EBIT from new assets ≈ ₹240 Cr for FY27; not checkable from reported financials."
-     },
-     {
-      "target": {
-       "metric": "other",
-       "raw_metric": "incremental EBIT from new assets at steady state",
-       "comparison": "between",
-       "value": 400.0,
-       "value_high": 420.0,
-       "unit": "cr",
-       "period": "FY28",
-       "quote": "And if I was to look at next year, it would be roughly in the range of about INR 400 crore, INR 420 crore.",
-       "source_id": "T:2026-11-01:p11",
-       "said_on": "2026-11-01"
-      },
-      "actual": {
-       "value": null,
-       "quarters_in": 0,
-       "quarters_needed": 0
-      },
-      "verdict": "not_checkable",
-      "explanation": "Guided incremental EBIT from new assets at steady state ₹400 Cr–₹420 Cr for FY28; not checkable from reported financials."
-     },
-     {
-      "target": {
-       "metric": "other",
-       "raw_metric": "MIBK/MIBC capacity utilization",
-       "comparison": "gte",
-       "value": 100.0,
-       "value_high": null,
-       "unit": "pct",
-       "period": "H2FY27",
-       "quote": "We've started ramping up. I think right now, we're at about 60%. We are confident about being able to reach 100% and exceeding that at short notice because the asset is extremely efficient.",
-       "source_id": "T:2026-11-01:p12",
-       "said_on": "2026-11-01"
-      },
-      "actual": {
-       "value": null,
-       "quarters_in": 0,
-       "quarters_needed": 0
-      },
-      "verdict": "not_checkable",
-      "explanation": "Guided MIBK/MIBC capacity utilization ≥ 100% for H2FY27; not checkable from reported financials."
-     },
-     {
-      "target": {
-       "metric": "other",
-       "raw_metric": "capex H2",
+       "raw_metric": "capex for H2 FY27",
        "comparison": "between",
        "value": 800.0,
        "value_high": 900.0,
        "unit": "cr",
        "period": "H2FY27",
        "quote": "So around INR 800 crore to INR 900 crore further in the second half.",
-       "source_id": "T:2026-11-01:p15",
-       "said_on": "2026-11-01"
+       "source_id": "T:2026-12-01:p15",
+       "said_on": "2026-12-01"
       },
       "actual": {
        "value": null,
@@ -203,20 +119,20 @@
        "quarters_needed": 0
       },
       "verdict": "not_checkable",
-      "explanation": "Guided capex H2 ₹800 Cr–₹900 Cr for H2FY27; not checkable from reported financials."
+      "explanation": "Guided capex for H2 FY27 ₹800 Cr–₹900 Cr for H2FY27; not checkable from reported financials."
      },
      {
       "target": {
        "metric": "other",
-       "raw_metric": "capex FY28",
+       "raw_metric": "capex for FY28",
        "comparison": "between",
        "value": 2200.0,
        "value_high": 2400.0,
        "unit": "cr",
        "period": "FY28",
        "quote": "INR 2,200 crore-INR 2,400 crore next year",
-       "source_id": "T:2026-11-01:p15",
-       "said_on": "2026-11-01"
+       "source_id": "T:2026-12-01:p15",
+       "said_on": "2026-12-01"
       },
       "actual": {
        "value": null,
@@ -224,7 +140,7 @@
        "quarters_needed": 0
       },
       "verdict": "not_checkable",
-      "explanation": "Guided capex FY28 ₹2,200 Cr–₹2,400 Cr for FY28; not checkable from reported financials."
+      "explanation": "Guided capex for FY28 ₹2,200 Cr–₹2,400 Cr for FY28; not checkable from reported financials."
      },
      {
       "target": {
@@ -419,17 +335,7 @@
    },
    "citations": [
     {
-     "source_id": "T:2026-11-01:p11",
-     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=5dfbdab4-d040-4a99-b694-bbe26f015f14.pdf",
-     "page": 11
-    },
-    {
-     "source_id": "T:2026-11-01:p12",
-     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=5dfbdab4-d040-4a99-b694-bbe26f015f14.pdf",
-     "page": 12
-    },
-    {
-     "source_id": "T:2026-11-01:p15",
+     "source_id": "T:2026-12-01:p15",
      "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=5dfbdab4-d040-4a99-b694-bbe26f015f14.pdf",
      "page": 15
     },
@@ -529,46 +435,47 @@
    "data": {
     "bull": [
      {
-      "text": "Revenue surged 56% sequentially from ₹1,975 Cr in Dec 2025 to ₹3,076 Cr in Sep 2026 while PAT nearly quadrupled from ₹100 Cr to ₹398 Cr.",
+      "text": "Quarterly revenue surged from ₹1,975 Cr in Dec 2025 to ₹3,076 Cr in Sep 2026 while PAT rose from ₹100 Cr to ₹398 Cr, showing strong sequential momentum.",
       "source_ids": [
        "SCR"
       ]
      },
      {
-      "text": "Management targets 14-15% EBIT margin, a significant improvement over the current 12.5% operating margin.",
-      "source_ids": [
-       "T:2026-11-01:p11",
-       "SCR"
-      ]
-     },
-     {
-      "text": "Debt-to-equity remains low at 0.27 with management guiding it won't exceed 1.0 despite planned capex of ₹3,200 Cr this year and ₹3,000 Cr in 2027-28.",
+      "text": "Debt-to-equity is low at 0.27 and management guides it will not cross 1.0 even after planned capex of ~₹3,200 Cr this year and ₹3,000 Cr over 2027-28.",
       "source_ids": [
        "SCR",
        "T:2026-08-01:p19",
        "T:2026-08-01:p16"
       ]
+     },
+     {
+      "text": "Management expects 95-105% utilization on nitric acid, nitration and hydrogenation assets from the current quarter, indicating efficient asset deployment.",
+      "source_ids": [
+       "T:2026-02-01:p12"
+      ]
      }
     ],
     "bear": [
      {
-      "text": "Three-year CAGR shows revenue declining -0.4% and PAT falling -13.5% with operating margin compressing from 16.2% to 12.5%.",
+      "text": "Three-year CAGRs are negative: revenue -0.4% and PAT -13.5%, with operating margin compressing from 16.2% to 12.5%.",
       "source_ids": [
        "SCR"
       ]
      },
      {
-      "text": "ROCE is only 11% while the company plans massive capex of ₹3,200 Cr in FY26 and ₹3,000 Cr more in FY27-28.",
+      "text": "ROCE is only 11% despite a broad portfolio serving agrochemicals, pharmaceuticals, construction, automotive and homecare.",
       "source_ids": [
        "SCR",
-       "T:2026-08-01:p15",
-       "T:2026-08-01:p16"
+       "AR:2026:p141"
       ]
      },
      {
-      "text": "Operating cash flow to PAT ratio over three years is just 0.99, indicating poor cash conversion.",
+      "text": "Aggressive capex plans total ~₹3,200 Cr this year, ₹2,200-2,400 Cr next year and ₹3,000 Cr for 2027-28, with peak borrowing of ₹8,000-8,500 Cr.",
       "source_ids": [
-       "SCR"
+       "T:2026-08-01:p15",
+       "T:2026-08-01:p16",
+       "T:2026-12-01:p15",
+       "T:2026-08-01:p19"
       ]
      }
     ]
@@ -578,11 +485,6 @@
      "source_id": "SCR",
      "url": "https://www.screener.in/company/DEEPAKNTR/consolidated/",
      "page": null
-    },
-    {
-     "source_id": "T:2026-11-01:p11",
-     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=5dfbdab4-d040-4a99-b694-bbe26f015f14.pdf",
-     "page": 11
     },
     {
      "source_id": "T:2026-08-01:p19",
@@ -595,8 +497,23 @@
      "page": 16
     },
     {
+     "source_id": "T:2026-02-01:p12",
+     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=5fe2e422-45bb-44a8-a6e2-c9677c942a8d.pdf",
+     "page": 12
+    },
+    {
+     "source_id": "AR:2026:p141",
+     "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/e9576f6d-6ec3-4f36-b0e0-2af594782e65.pdf",
+     "page": 141
+    },
+    {
      "source_id": "T:2026-08-01:p15",
      "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=830edde9-d00b-4243-98bd-a0e7c77d716b.pdf",
+     "page": 15
+    },
+    {
+     "source_id": "T:2026-12-01:p15",
+     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=5dfbdab4-d040-4a99-b694-bbe26f015f14.pdf",
      "page": 15
     }
    ]
