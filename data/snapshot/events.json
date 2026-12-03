@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-03T09:28:34.870297+05:30",
+ "as_of": "2026-12-03T21:34:50.274628+05:30",
  "events": [
   {
    "id": "b65f5d459026c888b1ef4ffcd7b4ca5d6237c546",
@@ -20,9 +20,9 @@
      "filed_at": "2026-12-02T21:44:26+05:30"
     }
    ],
-   "price_change_pct": null,
-   "volume_multiple": null,
-   "price_date": null
+   "price_change_pct": 0.5,
+   "volume_multiple": 0.8,
+   "price_date": "2026-12-03"
   },
   {
    "id": "07c5ab9ca275cef4bc3d3f38b17da0a4df348b6a",
@@ -48,9 +48,9 @@
      "filed_at": "2026-12-02T21:37:20+05:30"
     }
    ],
-   "price_change_pct": null,
-   "volume_multiple": null,
-   "price_date": null
+   "price_change_pct": 2.0,
+   "volume_multiple": 2.6,
+   "price_date": "2026-12-03"
   },
   {
    "id": "ad86b0dfc48ac1ee62da70f05bb6f5c383cc1462",
@@ -71,9 +71,9 @@
      "filed_at": "2026-12-02T17:35:26+05:30"
     }
    ],
-   "price_change_pct": null,
-   "volume_multiple": null,
-   "price_date": null
+   "price_change_pct": 0.5,
+   "volume_multiple": 0.6,
+   "price_date": "2026-12-03"
   },
   {
    "id": "28de2ae7e48c3b9dac1ee9df20032b991739423f",
@@ -94,9 +94,9 @@
      "filed_at": "2026-12-02T17:17:39+05:30"
     }
    ],
-   "price_change_pct": null,
-   "volume_multiple": null,
-   "price_date": null
+   "price_change_pct": 0.3,
+   "volume_multiple": 0.6,
+   "price_date": "2026-12-03"
   },
   {
    "id": "9b8399bbcb838eca6d9119504038a7e5a4868574",
@@ -117,9 +117,9 @@
      "filed_at": "2026-12-02T16:49:53+05:30"
     }
    ],
-   "price_change_pct": null,
-   "volume_multiple": null,
-   "price_date": null
+   "price_change_pct": -0.6,
+   "volume_multiple": 0.4,
+   "price_date": "2026-12-03"
   },
   {
    "id": "b80c83cd4b0886982d2f2f0bf86ddcf789783c39",
@@ -140,9 +140,9 @@
      "filed_at": "2026-12-02T16:44:05+05:30"
     }
    ],
-   "price_change_pct": null,
-   "volume_multiple": null,
-   "price_date": null
+   "price_change_pct": 0.6,
+   "volume_multiple": 1.0,
+   "price_date": "2026-12-03"
   },
   {
    "id": "89b521e7e1b82c2669543189a34f7b0e29268b03",
@@ -323,9 +323,9 @@
      "filed_at": "2026-12-01T15:59:26+05:30"
     }
    ],
-   "price_change_pct": null,
-   "volume_multiple": null,
-   "price_date": null
+   "price_change_pct": -0.9,
+   "volume_multiple": 0.8,
+   "price_date": "2026-12-02"
   },
   {
    "id": "feb4400e0ddb45cc5b060e60e776e62471fb67e3",
