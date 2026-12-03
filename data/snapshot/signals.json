@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-02T17:29:32.039120+05:30",
+ "as_of": "2026-12-03T09:28:34.870297+05:30",
  "names": {
   "RELIANCE": "Reliance Industries",
   "HDFCBANK": "HDFC Bank",
@@ -1109,6 +1109,12 @@
   ],
   "BHARTIARTL": [
    {
+    "date": "2026-09-02",
+    "close": 1862.800048828125,
+    "change_pct": -0.77,
+    "volume_multiple": 0.56
+   },
+   {
     "date": "2026-09-03",
     "close": 1869.0,
     "change_pct": 0.33,
@@ -1461,12 +1467,6 @@
     "close": 2097.39990234375,
     "change_pct": -2.28,
     "volume_multiple": 0.86
-   },
-   {
-    "date": "2026-12-02",
-    "close": 2050.0,
-    "change_pct": -2.26,
-    "volume_multiple": 1.0
    }
   ],
   "ITC": [
@@ -2195,6 +2195,12 @@
   ],
   "SUNPHARMA": [
    {
+    "date": "2026-09-02",
+    "close": 1931.699951171875,
+    "change_pct": 0.14,
+    "volume_multiple": 0.73
+   },
+   {
     "date": "2026-09-03",
     "close": 1916.0,
     "change_pct": -0.81,
@@ -2547,12 +2553,6 @@
     "close": 1913.4000244140625,
     "change_pct": -2.87,
     "volume_multiple": 0.89
-   },
-   {
-    "date": "2026-12-02",
-    "close": 1895.5,
-    "change_pct": -0.94,
-    "volume_multiple": 0.81
    }
   ],
   "TITAN": [
@@ -3643,6 +3643,12 @@
   ],
   "DMART": [
    {
+    "date": "2026-09-02",
+    "close": 3813.39990234375,
+    "change_pct": -0.28,
+    "volume_multiple": 0.45
+   },
+   {
     "date": "2026-09-03",
     "close": 3763.0,
     "change_pct": -1.32,
@@ -3995,12 +4001,6 @@
     "close": 3583.0,
     "change_pct": -0.88,
     "volume_multiple": 0.83
-   },
-   {
-    "date": "2026-12-02",
-    "close": 3555.0,
-    "change_pct": -0.78,
-    "volume_multiple": 0.62
    }
   ],
   "POLYCAB": [
@@ -4729,6 +4729,12 @@
   ],
   "PERSISTENT": [
    {
+    "date": "2026-09-02",
+    "close": 5690.0,
+    "change_pct": -1.9,
+    "volume_multiple": 1.33
+   },
+   {
     "date": "2026-09-03",
     "close": 5657.0,
     "change_pct": -0.58,
@@ -5081,12 +5087,6 @@
     "close": 6290.0,
     "change_pct": -2.35,
     "volume_multiple": 0.69
-   },
-   {
-    "date": "2026-12-02",
-    "close": 6183.0,
-    "change_pct": -1.7,
-    "volume_multiple": 0.59
    }
   ],
   "TRENT": [

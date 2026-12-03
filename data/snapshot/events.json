@@ -1,6 +1,80 @@
 {
- "as_of": "2026-12-02T17:29:32.039120+05:30",
+ "as_of": "2026-12-03T09:28:34.870297+05:30",
  "events": [
+  {
+   "id": "b65f5d459026c888b1ef4ffcd7b4ca5d6237c546",
+   "symbol": "LT",
+   "company": "Larsen & Toubro Limited",
+   "category": "investor_meetings",
+   "tier": "routine",
+   "first_at": "2026-12-02T21:44:26+05:30",
+   "last_at": "2026-12-02T21:44:26+05:30",
+   "headline": "Schedule of meet",
+   "summary": null,
+   "results": null,
+   "profile": null,
+   "documents": [
+    {
+     "title": "Schedule of meet",
+     "url": "https://nsearchives.nseindia.in/corporate/PAM_02122026214319_Intimation02122026-1.pdf",
+     "filed_at": "2026-12-02T21:44:26+05:30"
+    }
+   ],
+   "price_change_pct": null,
+   "volume_multiple": null,
+   "price_date": null
+  },
+  {
+   "id": "07c5ab9ca275cef4bc3d3f38b17da0a4df348b6a",
+   "symbol": "DEEPAKNTR",
+   "company": "Deepak Nitrite Limited",
+   "category": "unclassified",
+   "tier": "routine",
+   "first_at": "2026-12-02T21:33:14+05:30",
+   "last_at": "2026-12-02T21:37:20+05:30",
+   "headline": "General Updates",
+   "summary": null,
+   "results": null,
+   "profile": null,
+   "documents": [
+    {
+     "title": "General Updates",
+     "url": "https://nsearchives.nseindia.in/corporate/DEEPAKNTR_02122026213226_NSEDISCLOSURE02122026.pdf",
+     "filed_at": "2026-12-02T21:33:14+05:30"
+    },
+    {
+     "title": "General Updates - Investor Presentation",
+     "url": "https://nsearchives.nseindia.in/corporate/DEEPAKNTR_02122026213702_Deepak_Nitrite_Corporate_Deck_Nov-26-F.pdf",
+     "filed_at": "2026-12-02T21:37:20+05:30"
+    }
+   ],
+   "price_change_pct": null,
+   "volume_multiple": null,
+   "price_date": null
+  },
+  {
+   "id": "ad86b0dfc48ac1ee62da70f05bb6f5c383cc1462",
+   "symbol": "DMART",
+   "company": "Avenue Supermarts Limited",
+   "category": "unclassified",
+   "tier": "routine",
+   "first_at": "2026-12-02T17:35:26+05:30",
+   "last_at": "2026-12-02T17:35:26+05:30",
+   "headline": "Allotment of 22815 Shares under Avenue Supermarts Limited ESOP Scheme 2023",
+   "summary": null,
+   "results": null,
+   "profile": null,
+   "documents": [
+    {
+     "title": "Allotment of 22815 Shares under Avenue Supermarts Limited ESOP Scheme 2023",
+     "url": "https://nsearchives.nseindia.in/corporate/DMART_02122026173250_ASLESOPAllotment02122026.pdf",
+     "filed_at": "2026-12-02T17:35:26+05:30"
+    }
+   ],
+   "price_change_pct": null,
+   "volume_multiple": null,
+   "price_date": null
+  },
   {
    "id": "28de2ae7e48c3b9dac1ee9df20032b991739423f",
    "symbol": "SUNPHARMA",
@@ -249,9 +323,9 @@
      "filed_at": "2026-12-01T15:59:26+05:30"
     }
    ],
-   "price_change_pct": -0.9,
-   "volume_multiple": 0.8,
-   "price_date": "2026-12-02"
+   "price_change_pct": null,
+   "volume_multiple": null,
+   "price_date": null
   },
   {
    "id": "feb4400e0ddb45cc5b060e60e776e62471fb67e3",

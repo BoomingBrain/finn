@@ -1,6 +1,78 @@
 {
- "as_of": "2026-12-02T17:29:32.039120+05:30",
+ "as_of": "2026-12-03T09:28:34.870297+05:30",
  "announcements": [
+  {
+   "announcement": {
+    "id": "b65f5d459026c888b1ef4ffcd7b4ca5d6237c546",
+    "symbol": "LT",
+    "company": "Larsen & Toubro Limited",
+    "filed_at": "2026-12-02T21:44:26+05:30",
+    "subject": "Larsen & Toubro Limited has informed the Exchange about Schedule of meet",
+    "body": "",
+    "attachment_url": "https://nsearchives.nseindia.in/corporate/PAM_02122026214319_Intimation02122026-1.pdf",
+    "raw_category": "Analysts/Institutional Investor Meet/Con. Call Updates",
+    "source": "nse"
+   },
+   "category": "investor_meetings",
+   "tier": "routine",
+   "summary": null,
+   "results": null,
+   "profile": null
+  },
+  {
+   "announcement": {
+    "id": "14d2c6aaee3fcfe2da5bea219d300895564fdda3",
+    "symbol": "DEEPAKNTR",
+    "company": "Deepak Nitrite Limited",
+    "filed_at": "2026-12-02T21:37:20+05:30",
+    "subject": "Deepak Nitrite Limited has informed the Exchange about General Updates - Investor Presentation",
+    "body": "",
+    "attachment_url": "https://nsearchives.nseindia.in/corporate/DEEPAKNTR_02122026213702_Deepak_Nitrite_Corporate_Deck_Nov-26-F.pdf",
+    "raw_category": "General Updates",
+    "source": "nse"
+   },
+   "category": "unclassified",
+   "tier": "routine",
+   "summary": null,
+   "results": null,
+   "profile": null
+  },
+  {
+   "announcement": {
+    "id": "07c5ab9ca275cef4bc3d3f38b17da0a4df348b6a",
+    "symbol": "DEEPAKNTR",
+    "company": "Deepak Nitrite Limited",
+    "filed_at": "2026-12-02T21:33:14+05:30",
+    "subject": "Deepak Nitrite Limited has informed the Exchange about General Updates",
+    "body": "",
+    "attachment_url": "https://nsearchives.nseindia.in/corporate/DEEPAKNTR_02122026213226_NSEDISCLOSURE02122026.pdf",
+    "raw_category": "General Updates",
+    "source": "nse"
+   },
+   "category": "unclassified",
+   "tier": "routine",
+   "summary": null,
+   "results": null,
+   "profile": null
+  },
+  {
+   "announcement": {
+    "id": "ad86b0dfc48ac1ee62da70f05bb6f5c383cc1462",
+    "symbol": "DMART",
+    "company": "Avenue Supermarts Limited",
+    "filed_at": "2026-12-02T17:35:26+05:30",
+    "subject": "Avenue Supermarts Limited has informed the Exchange regarding Allotment of 22815 Shares under Avenue Supermarts Limited ESOP Scheme 2023.",
+    "body": "",
+    "attachment_url": "https://nsearchives.nseindia.in/corporate/DMART_02122026173250_ASLESOPAllotment02122026.pdf",
+    "raw_category": "ESOP/ESOS/ESPS",
+    "source": "nse"
+   },
+   "category": "unclassified",
+   "tier": "routine",
+   "summary": null,
+   "results": null,
+   "profile": null
+  },
   {
    "announcement": {
     "id": "28de2ae7e48c3b9dac1ee9df20032b991739423f",
