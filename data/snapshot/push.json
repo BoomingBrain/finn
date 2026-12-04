@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-04T10:51:08.208368+05:30",
+ "as_of": "2026-12-04T13:56:03.339428+05:30",
  "announcements": [
   {
    "announcement": {
@@ -8530,24 +8530,6 @@
    "category": "unclassified",
    "tier": "routine",
    "summary": null,
-   "results": null,
-   "profile": null
-  },
-  {
-   "announcement": {
-    "id": "fcc4ab6378b5931b29720292f48b0836ee4494db",
-    "symbol": "BHARTIARTL",
-    "company": "Bharti Airtel Limited",
-    "filed_at": "2026-10-05T12:04:28+05:30",
-    "subject": "Bharti Airtel Limited has informed the Exchange regarding a press release dated October 05, 2026, titled \"Airtel Business launches IQ Gateway India s first business communications platform with telco-grade network intelligence for safe enterprise messaging\".",
-    "body": "",
-    "attachment_url": "https://nsearchives.nseindia.com/corporate/BHARTIARTL_05102026120416_BhartiAirtelSTXIntimation.pdf",
-    "raw_category": "Press Release",
-    "source": "nse"
-   },
-   "category": "press_release",
-   "tier": "notable",
-   "summary": "Airtel Business launched IQ Gateway, a DPDP-compliant unified platform combining SMS, WhatsApp, RCS and voice on a single control plane…",
    "results": null,
    "profile": null
   }
