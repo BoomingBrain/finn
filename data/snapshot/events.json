@@ -1,6 +1,103 @@
 {
- "as_of": "2026-12-04T13:56:03.339428+05:30",
+ "as_of": "2026-12-04T20:32:39.261916+05:30",
  "events": [
+  {
+   "id": "a42531393010771563c6366a7a5ba99bbfa6a4d0",
+   "symbol": "PERSISTENT",
+   "company": "Persistent Systems Limited",
+   "category": "unclassified",
+   "tier": "routine",
+   "first_at": "2026-12-04T17:14:56+05:30",
+   "last_at": "2026-12-04T19:57:30+05:30",
+   "headline": "Intimation of proposed Secondary Market Purchase of Persistent Shares by ESOP Trust of the Company in a scheduled manner",
+   "summary": null,
+   "results": null,
+   "profile": null,
+   "documents": [
+    {
+     "title": "Intimation of proposed Secondary Market Purchase of Persistent Shares by ESOP Trust of the Company in a scheduled manner",
+     "url": "https://nsearchives.nseindia.in/corporate/PERSISTENTUSER1_04122026171412_IntimationofscheduledpurchasefromthesecondarymarketDec42026-Signed.pdf",
+     "filed_at": "2026-12-04T17:14:56+05:30"
+    },
+    {
+     "title": "Copy of Newspaper Publication",
+     "url": "https://nsearchives.nseindia.in/corporate/PERSISTENTUSER1_04122026195716_PSLNewspaperPublicationIEPFsd.pdf",
+     "filed_at": "2026-12-04T19:57:30+05:30"
+    }
+   ],
+   "price_change_pct": null,
+   "volume_multiple": null,
+   "price_date": null
+  },
+  {
+   "id": "522c0d617e35d6f9127d5416c0387f334635c280",
+   "symbol": "IRCTC",
+   "company": "Indian Railway Catering And Tourism Corporation Limited",
+   "category": "press_release",
+   "tier": "notable",
+   "first_at": "2026-12-04T19:02:52+05:30",
+   "last_at": "2026-12-04T19:02:52+05:30",
+   "headline": "Broad Guidelines for Management of Onboard catering services in Vande Bharat Trainson Trial basis",
+   "summary": "IRCTC informed the Exchange that Railway Board issued broad guidelines for onboard catering services on a trial basis for 2 years in 39…",
+   "results": null,
+   "profile": null,
+   "documents": [
+    {
+     "title": "Broad Guidelines for Management of Onboard catering services in Vande Bharat Trainson Trial basis",
+     "url": "https://nsearchives.nseindia.in/corporate/IRCTC_04122026190235_SEintimationCC20041226.pdf",
+     "filed_at": "2026-12-04T19:02:52+05:30"
+    }
+   ],
+   "price_change_pct": null,
+   "volume_multiple": null,
+   "price_date": null
+  },
+  {
+   "id": "4fa2db9abbf81e750428d38c5642971ab96e700e",
+   "symbol": "DIXON",
+   "company": "Dixon Technologies (India) Limited",
+   "category": "investor_meetings",
+   "tier": "routine",
+   "first_at": "2026-12-04T18:09:47+05:30",
+   "last_at": "2026-12-04T18:09:47+05:30",
+   "headline": "Analyst/Institutional Investor Meet Outcome",
+   "summary": null,
+   "results": null,
+   "profile": null,
+   "documents": [
+    {
+     "title": "Analyst/Institutional Investor Meet Outcome",
+     "url": "https://nsearchives.nseindia.in/corporate/DIXON_04122026180903_InvestorMeetOutcome04122026.pdf",
+     "filed_at": "2026-12-04T18:09:47+05:30"
+    }
+   ],
+   "price_change_pct": null,
+   "volume_multiple": null,
+   "price_date": null
+  },
+  {
+   "id": "9e420a929af6cbdac73eda6211347a2df24e7e8e",
+   "symbol": "DEEPAKNTR",
+   "company": "Deepak Nitrite Limited",
+   "category": "unclassified",
+   "tier": "routine",
+   "first_at": "2026-12-04T16:27:55+05:30",
+   "last_at": "2026-12-04T16:27:55+05:30",
+   "headline": "General Updates - Disclosure under Regulation 30 of SEBI LODR Regulations, 2015",
+   "summary": null,
+   "results": null,
+   "profile": null,
+   "documents": [
+    {
+     "title": "General Updates - Disclosure under Regulation 30 of SEBI LODR Regulations, 2015",
+     "url": "https://nsearchives.nseindia.in/corporate/DEEPAKNTR_04122026162720_NSEInvestmentDisclosureLetter.pdf",
+     "filed_at": "2026-12-04T16:27:55+05:30"
+    }
+   ],
+   "price_change_pct": null,
+   "volume_multiple": null,
+   "price_date": null
+  },
   {
    "id": "483fcd707e720043a64dad4d254034acc2af1aab",
    "symbol": "PERSISTENT",
@@ -20,9 +117,9 @@
      "filed_at": "2026-12-03T17:56:29+05:30"
     }
    ],
-   "price_change_pct": null,
-   "volume_multiple": null,
-   "price_date": null
+   "price_change_pct": 0.2,
+   "volume_multiple": 0.5,
+   "price_date": "2026-12-04"
   },
   {
    "id": "8f0382bd4642c75e3c94994b469f4efa31dda00f",
@@ -43,9 +140,9 @@
      "filed_at": "2026-12-03T17:45:27+05:30"
     }
    ],
-   "price_change_pct": null,
-   "volume_multiple": null,
-   "price_date": null
+   "price_change_pct": 0.2,
+   "volume_multiple": 0.4,
+   "price_date": "2026-12-04"
   },
   {
    "id": "eff7680b69522649cb353efdbae6e8c0f9525650",
@@ -66,9 +163,9 @@
      "filed_at": "2026-12-03T17:43:08+05:30"
     }
    ],
-   "price_change_pct": null,
-   "volume_multiple": null,
-   "price_date": null
+   "price_change_pct": -2.6,
+   "volume_multiple": 0.9,
+   "price_date": "2026-12-04"
   },
   {
    "id": "c72485798f50ab1781170a1974b0aebdad87bacd",
@@ -89,9 +186,9 @@
      "filed_at": "2026-12-03T16:59:43+05:30"
     }
    ],
-   "price_change_pct": null,
-   "volume_multiple": null,
-   "price_date": null
+   "price_change_pct": 0.3,
+   "volume_multiple": 0.7,
+   "price_date": "2026-12-04"
   },
   {
    "id": "84dc098da6442819d6b9afb6c98b7b28ab3113d9",
@@ -112,9 +209,9 @@
      "filed_at": "2026-12-03T16:59:39+05:30"
     }
    ],
-   "price_change_pct": null,
-   "volume_multiple": null,
-   "price_date": null
+   "price_change_pct": -0.8,
+   "volume_multiple": 0.6,
+   "price_date": "2026-12-04"
   },
   {
    "id": "9c1ab90f41f59670f3044977c45a3c8baddd0aa5",
@@ -255,9 +352,9 @@
      "filed_at": "2026-12-02T17:35:26+05:30"
     }
    ],
-   "price_change_pct": null,
-   "volume_multiple": null,
-   "price_date": null
+   "price_change_pct": 0.5,
+   "volume_multiple": 0.6,
+   "price_date": "2026-12-03"
   },
   {
    "id": "28de2ae7e48c3b9dac1ee9df20032b991739423f",
@@ -8704,23 +8801,18 @@
    "price_date": "2026-10-07"
   },
   {
-   "id": "df497343632b140af7b99effd76a4da4016438f7",
+   "id": "d9329931324cc40e72b9839ea95e62c8a628d34b",
    "symbol": "PERSISTENT",
    "company": "Persistent Systems Limited",
    "category": "agm_egm",
    "tier": "routine",
-   "first_at": "2026-10-05T19:21:09+05:30",
+   "first_at": "2026-10-06T19:59:04+05:30",
    "last_at": "2026-10-06T21:36:33+05:30",
-   "headline": "Proceedings of Extraordinary General Meeting held on October 05, 2026",
+   "headline": "Persistent Systems Limited has submitted the Exchange a copy Srutinizers report of Extraordinary General Meeting held on October 05, 2026",
    "summary": null,
    "results": null,
    "profile": null,
    "documents": [
-    {
-     "title": "Proceedings of Extraordinary General Meeting held on October 05, 2026",
-     "url": "https://nsearchives.nseindia.com/corporate/PERSISTENTUSER1_05102026192055_PSLIntimationofEGMProceedingsOctober52026Signed.pdf",
-     "filed_at": "2026-10-05T19:21:09+05:30"
-    },
     {
      "title": "Persistent Systems Limited has submitted the Exchange a copy Srutinizers report of Extraordinary General Meeting held on October 05, 2026",
      "url": "https://nsearchives.nseindia.com/corporate/PERSISTENTUSER1_06102026195846_PSLSubmissionoftheScrutinisersReportEGMSigned.pdf",
@@ -8732,9 +8824,9 @@
      "filed_at": "2026-10-06T21:36:33+05:30"
     }
    ],
-   "price_change_pct": -0.2,
-   "volume_multiple": 0.6,
-   "price_date": "2026-10-06"
+   "price_change_pct": -0.3,
+   "volume_multiple": 0.7,
+   "price_date": "2026-10-07"
   },
   {
    "id": "bd02999af176d951160a98186958d8073700cf81",
@@ -8901,75 +8993,6 @@
    "price_change_pct": 4.2,
    "volume_multiple": 1.3,
    "price_date": "2026-10-06"
-  },
-  {
-   "id": "087469d4f76fab08ef13705974bd4c8d9569104b",
-   "symbol": "TRENT",
-   "company": "Trent Limited",
-   "category": "press_release",
-   "tier": "notable",
-   "first_at": "2026-10-05T18:42:52+05:30",
-   "last_at": "2026-10-05T18:42:52+05:30",
-   "headline": "Update for Q2FY27 and H1FY27",
-   "summary": "Trent reported standalone revenue of Rs 5,788 crore in Q2FY27 (up 23% YoY) and 1,342 stores across Westside, Zudio and other brands as of…",
-   "results": null,
-   "profile": null,
-   "documents": [
-    {
-     "title": "Update for Q2FY27 and H1FY27",
-     "url": "https://nsearchives.nseindia.com/corporate/TRENT_05102026183958_Press_release_Q2FY27.pdf",
-     "filed_at": "2026-10-05T18:42:52+05:30"
-    }
-   ],
-   "price_change_pct": 12.6,
-   "volume_multiple": 9.0,
-   "price_date": "2026-10-06"
-  },
-  {
-   "id": "43d0bf52f5230b9708d9ab06816d707566088486",
-   "symbol": "TRENT",
-   "company": "Trent Limited",
-   "category": "unclassified",
-   "tier": "routine",
-   "first_at": "2026-10-05T14:52:55+05:30",
-   "last_at": "2026-10-05T14:52:55+05:30",
-   "headline": "Certificate under Regulation 74(5) of the Securities Exchange Board of India (Depositories and Participants) Regulations, 2018 for the quarter ended 30th September 2026",
-   "summary": null,
-   "results": null,
-   "profile": null,
-   "documents": [
-    {
-     "title": "Certificate under Regulation 74(5) of the Securities Exchange Board of India (Depositories and Participants) Regulations, 2018 for the quarter ended 30th September 2026",
-     "url": "https://nsearchives.nseindia.com/corporate/TRENT_05102026145012_Letter_to_Stock_Exchange_-_Reg_74_5_.pdf",
-     "filed_at": "2026-10-05T14:52:55+05:30"
-    }
-   ],
-   "price_change_pct": 0.0,
-   "volume_multiple": 1.1,
-   "price_date": "2026-10-05"
-  },
-  {
-   "id": "2b502e494333d6e156d186adfe3e76f973a6f356",
-   "symbol": "ITC",
-   "company": "ITC Limited",
-   "category": "unclassified",
-   "tier": "routine",
-   "first_at": "2026-10-05T14:21:07+05:30",
-   "last_at": "2026-10-05T14:21:07+05:30",
-   "headline": "Certificate under SEBI (Depositories and Participants) Regulations, 2018",
-   "summary": null,
-   "results": null,
-   "profile": null,
-   "documents": [
-    {
-     "title": "Certificate under SEBI (Depositories and Participants) Regulations, 2018",
-     "url": "https://nsearchives.nseindia.com/corporate/ITC_05102026142025_Demat_Remat_quarterly_Sept26.pdf",
-     "filed_at": "2026-10-05T14:21:07+05:30"
-    }
-   ],
-   "price_change_pct": 5.1,
-   "volume_multiple": 4.3,
-   "price_date": "2026-10-05"
   }
  ]
 }

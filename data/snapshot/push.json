@@ -1,6 +1,96 @@
 {
- "as_of": "2026-12-04T13:56:03.339428+05:30",
+ "as_of": "2026-12-04T20:32:39.261916+05:30",
  "announcements": [
+  {
+   "announcement": {
+    "id": "ccecaf1ee6565361779b0ffcc80baee3e4dc494a",
+    "symbol": "PERSISTENT",
+    "company": "Persistent Systems Limited",
+    "filed_at": "2026-12-04T19:57:30+05:30",
+    "subject": "Persistent Systems Limited has informed the Exchange about Copy of Newspaper Publication",
+    "body": "",
+    "attachment_url": "https://nsearchives.nseindia.in/corporate/PERSISTENTUSER1_04122026195716_PSLNewspaperPublicationIEPFsd.pdf",
+    "raw_category": "Copy of Newspaper Publication",
+    "source": "nse"
+   },
+   "category": "unclassified",
+   "tier": "routine",
+   "summary": null,
+   "results": null,
+   "profile": null
+  },
+  {
+   "announcement": {
+    "id": "522c0d617e35d6f9127d5416c0387f334635c280",
+    "symbol": "IRCTC",
+    "company": "Indian Railway Catering And Tourism Corporation Limited",
+    "filed_at": "2026-12-04T19:02:52+05:30",
+    "subject": "Indian Railway Catering And Tourism Corporation Limited has informed the Exchange about Broad Guidelines for Management of Onboard catering services in Vande Bharat Trainson Trial basis.",
+    "body": "",
+    "attachment_url": "https://nsearchives.nseindia.in/corporate/IRCTC_04122026190235_SEintimationCC20041226.pdf",
+    "raw_category": "General Updates",
+    "source": "nse"
+   },
+   "category": "press_release",
+   "tier": "notable",
+   "summary": "IRCTC informed the Exchange that Railway Board issued broad guidelines for onboard catering services on a trial basis for 2 years in 39…",
+   "results": null,
+   "profile": null
+  },
+  {
+   "announcement": {
+    "id": "4fa2db9abbf81e750428d38c5642971ab96e700e",
+    "symbol": "DIXON",
+    "company": "Dixon Technologies (India) Limited",
+    "filed_at": "2026-12-04T18:09:47+05:30",
+    "subject": "Dixon Technologies (India) Limited has informed the Exchange about Analyst/Institutional Investor Meet Outcome",
+    "body": "",
+    "attachment_url": "https://nsearchives.nseindia.in/corporate/DIXON_04122026180903_InvestorMeetOutcome04122026.pdf",
+    "raw_category": "Analysts/Institutional Investor Meet/Con. Call Updates",
+    "source": "nse"
+   },
+   "category": "investor_meetings",
+   "tier": "routine",
+   "summary": null,
+   "results": null,
+   "profile": null
+  },
+  {
+   "announcement": {
+    "id": "a42531393010771563c6366a7a5ba99bbfa6a4d0",
+    "symbol": "PERSISTENT",
+    "company": "Persistent Systems Limited",
+    "filed_at": "2026-12-04T17:14:56+05:30",
+    "subject": "Persistent Systems Limited has informed the Exchange regarding 'Intimation of proposed Secondary Market Purchase of Persistent Shares by ESOP Trust of the Company in a scheduled manner'.",
+    "body": "",
+    "attachment_url": "https://nsearchives.nseindia.in/corporate/PERSISTENTUSER1_04122026171412_IntimationofscheduledpurchasefromthesecondarymarketDec42026-Signed.pdf",
+    "raw_category": "Updates",
+    "source": "nse"
+   },
+   "category": "unclassified",
+   "tier": "routine",
+   "summary": null,
+   "results": null,
+   "profile": null
+  },
+  {
+   "announcement": {
+    "id": "9e420a929af6cbdac73eda6211347a2df24e7e8e",
+    "symbol": "DEEPAKNTR",
+    "company": "Deepak Nitrite Limited",
+    "filed_at": "2026-12-04T16:27:55+05:30",
+    "subject": "Deepak Nitrite Limited has informed the Exchange about General Updates - Disclosure under Regulation 30 of SEBI LODR Regulations, 2015",
+    "body": "",
+    "attachment_url": "https://nsearchives.nseindia.in/corporate/DEEPAKNTR_04122026162720_NSEInvestmentDisclosureLetter.pdf",
+    "raw_category": "General Updates",
+    "source": "nse"
+   },
+   "category": "unclassified",
+   "tier": "routine",
+   "summary": null,
+   "results": null,
+   "profile": null
+  },
   {
    "announcement": {
     "id": "483fcd707e720043a64dad4d254034acc2af1aab",
@@ -8452,78 +8542,6 @@
     "subject": "Deepak Nitrite Limited has informed the Exchange about Certificate under SEBI (Depositories and Participants) Regulations, 2018",
     "body": "",
     "attachment_url": "https://nsearchives.nseindia.com/corporate/DEEPAKNTR_06102026142338_NSE-Regulation_74_Disclosure.pdf",
-    "raw_category": "Certificate under SEBI (Depositories and Participants) Regulations, 2018",
-    "source": "nse"
-   },
-   "category": "unclassified",
-   "tier": "routine",
-   "summary": null,
-   "results": null,
-   "profile": null
-  },
-  {
-   "announcement": {
-    "id": "df497343632b140af7b99effd76a4da4016438f7",
-    "symbol": "PERSISTENT",
-    "company": "Persistent Systems Limited",
-    "filed_at": "2026-10-05T19:21:09+05:30",
-    "subject": "Persistent Systems Limited has informed the Exchange regarding Proceedings of Extraordinary General Meeting held on October 05, 2026",
-    "body": "",
-    "attachment_url": "https://nsearchives.nseindia.com/corporate/PERSISTENTUSER1_05102026192055_PSLIntimationofEGMProceedingsOctober52026Signed.pdf",
-    "raw_category": "Shareholders meeting",
-    "source": "nse"
-   },
-   "category": "agm_egm",
-   "tier": "routine",
-   "summary": null,
-   "results": null,
-   "profile": null
-  },
-  {
-   "announcement": {
-    "id": "087469d4f76fab08ef13705974bd4c8d9569104b",
-    "symbol": "TRENT",
-    "company": "Trent Limited",
-    "filed_at": "2026-10-05T18:42:52+05:30",
-    "subject": "Trent Limited has informed the Exchange regarding Update for Q2FY27 and H1FY27.",
-    "body": "",
-    "attachment_url": "https://nsearchives.nseindia.com/corporate/TRENT_05102026183958_Press_release_Q2FY27.pdf",
-    "raw_category": "Press Release",
-    "source": "nse"
-   },
-   "category": "press_release",
-   "tier": "notable",
-   "summary": "Trent reported standalone revenue of Rs 5,788 crore in Q2FY27 (up 23% YoY) and 1,342 stores across Westside, Zudio and other brands as of…",
-   "results": null,
-   "profile": null
-  },
-  {
-   "announcement": {
-    "id": "43d0bf52f5230b9708d9ab06816d707566088486",
-    "symbol": "TRENT",
-    "company": "Trent Limited",
-    "filed_at": "2026-10-05T14:52:55+05:30",
-    "subject": "Trent Limited has informed the Exchange about Certificate under Regulation 74(5) of the Securities Exchange Board of India (Depositories and Participants) Regulations, 2018 for the quarter ended 30th September 2026",
-    "body": "",
-    "attachment_url": "https://nsearchives.nseindia.com/corporate/TRENT_05102026145012_Letter_to_Stock_Exchange_-_Reg_74_5_.pdf",
-    "raw_category": "Certificate under SEBI (Depositories and Participants) Regulations, 2018",
-    "source": "nse"
-   },
-   "category": "unclassified",
-   "tier": "routine",
-   "summary": null,
-   "results": null,
-   "profile": null
-  },
-  {
-   "announcement": {
-    "id": "2b502e494333d6e156d186adfe3e76f973a6f356",
-    "symbol": "ITC",
-    "company": "ITC Limited",
-    "filed_at": "2026-10-05T14:21:07+05:30",
-    "subject": "ITC Limited has informed the Exchange about Certificate under SEBI (Depositories and Participants) Regulations, 2018",
-    "body": "",
-    "attachment_url": "https://nsearchives.nseindia.com/corporate/ITC_05102026142025_Demat_Remat_quarterly_Sept26.pdf",
     "raw_category": "Certificate under SEBI (Depositories and Participants) Regulations, 2018",
     "source": "nse"
    },
