@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-03T21:34:50.274628+05:30",
+ "as_of": "2026-12-04T10:51:08.208368+05:30",
  "names": {
   "RELIANCE": "Reliance Industries",
   "HDFCBANK": "HDFC Bank",
@@ -3643,6 +3643,12 @@
   ],
   "DMART": [
    {
+    "date": "2026-09-03",
+    "close": 3763.0,
+    "change_pct": -1.32,
+    "volume_multiple": 0.42
+   },
+   {
     "date": "2026-09-04",
     "close": 3770.0,
     "change_pct": 0.19,
@@ -3995,12 +4001,6 @@
     "close": 3555.0,
     "change_pct": -0.78,
     "volume_multiple": 0.62
-   },
-   {
-    "date": "2026-12-03",
-    "close": 3573.0,
-    "change_pct": 0.51,
-    "volume_multiple": 0.58
    }
   ],
   "POLYCAB": [
@@ -4724,7 +4724,7 @@
     "date": "2026-12-03",
     "close": 13200.0,
     "change_pct": 0.1,
-    "volume_multiple": 0.73
+    "volume_multiple": 0.74
    }
   ],
   "PERSISTENT": [
@@ -6534,7 +6534,7 @@
     "date": "2026-12-03",
     "close": 510.0,
     "change_pct": -1.07,
-    "volume_multiple": 0.61
+    "volume_multiple": 0.62
    }
   ]
  }

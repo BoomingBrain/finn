@@ -1,6 +1,190 @@
 {
- "as_of": "2026-12-03T21:34:50.274628+05:30",
+ "as_of": "2026-12-04T10:51:08.208368+05:30",
  "events": [
+  {
+   "id": "483fcd707e720043a64dad4d254034acc2af1aab",
+   "symbol": "PERSISTENT",
+   "company": "Persistent Systems Limited",
+   "category": "investor_meetings",
+   "tier": "routine",
+   "first_at": "2026-12-03T17:56:29+05:30",
+   "last_at": "2026-12-03T17:56:29+05:30",
+   "headline": "Schedule of meet",
+   "summary": null,
+   "results": null,
+   "profile": null,
+   "documents": [
+    {
+     "title": "Schedule of meet",
+     "url": "https://nsearchives.nseindia.in/corporate/PERSISTENTUSER1_03122026175503_PSLIntimationofInvestorSessionsDecember32026sd.pdf",
+     "filed_at": "2026-12-03T17:56:29+05:30"
+    }
+   ],
+   "price_change_pct": null,
+   "volume_multiple": null,
+   "price_date": null
+  },
+  {
+   "id": "8f0382bd4642c75e3c94994b469f4efa31dda00f",
+   "symbol": "DMART",
+   "company": "Avenue Supermarts Limited",
+   "category": "press_release",
+   "tier": "notable",
+   "first_at": "2026-12-03T17:45:27+05:30",
+   "last_at": "2026-12-03T17:45:27+05:30",
+   "headline": "Store Opening Intimation",
+   "summary": "Avenue Supermarts opened a new store in Shekhpur, Barabanki, Uttar Pradesh, taking its total store count to 522.",
+   "results": null,
+   "profile": null,
+   "documents": [
+    {
+     "title": "Store Opening Intimation",
+     "url": "https://nsearchives.nseindia.in/corporate/DMART_03122026174506_ASLInitmationStoreOpening03122026.pdf",
+     "filed_at": "2026-12-03T17:45:27+05:30"
+    }
+   ],
+   "price_change_pct": null,
+   "volume_multiple": null,
+   "price_date": null
+  },
+  {
+   "id": "eff7680b69522649cb353efdbae6e8c0f9525650",
+   "symbol": "TRENT",
+   "company": "Trent Limited",
+   "category": "investor_meetings",
+   "tier": "routine",
+   "first_at": "2026-12-03T17:43:08+05:30",
+   "last_at": "2026-12-03T17:43:08+05:30",
+   "headline": "Intimation of schedule of Analyst / Institutional Investors Meeting",
+   "summary": null,
+   "results": null,
+   "profile": null,
+   "documents": [
+    {
+     "title": "Intimation of schedule of Analyst / Institutional Investors Meeting",
+     "url": "https://nsearchives.nseindia.in/corporate/TRENT_03122026174223_InvestorAnalystMeeting03122026.pdf",
+     "filed_at": "2026-12-03T17:43:08+05:30"
+    }
+   ],
+   "price_change_pct": null,
+   "volume_multiple": null,
+   "price_date": null
+  },
+  {
+   "id": "c72485798f50ab1781170a1974b0aebdad87bacd",
+   "symbol": "KPITTECH",
+   "company": "KPIT Technologies Limited",
+   "category": "unclassified",
+   "tier": "routine",
+   "first_at": "2026-12-03T16:59:43+05:30",
+   "last_at": "2026-12-03T16:59:43+05:30",
+   "headline": "Copy of Newspaper Publication",
+   "summary": null,
+   "results": null,
+   "profile": null,
+   "documents": [
+    {
+     "title": "Copy of Newspaper Publication",
+     "url": "https://nsearchives.nseindia.in/corporate/KPITTECH_03122026165908_CovLetnewspaperDec26_S.pdf",
+     "filed_at": "2026-12-03T16:59:43+05:30"
+    }
+   ],
+   "price_change_pct": null,
+   "volume_multiple": null,
+   "price_date": null
+  },
+  {
+   "id": "84dc098da6442819d6b9afb6c98b7b28ab3113d9",
+   "symbol": "TITAN",
+   "company": "Titan Company Limited",
+   "category": "fund_raise",
+   "tier": "notable",
+   "first_at": "2026-12-03T16:59:39+05:30",
+   "last_at": "2026-12-03T16:59:39+05:30",
+   "headline": "Redemption of Commercial Paper",
+   "summary": "Titan Company fully redeemed ₹1000 crore of Commercial Paper (ISIN: INE280A14633) issued on 4th September 2026, with maturity proceeds…",
+   "results": null,
+   "profile": null,
+   "documents": [
+    {
+     "title": "Redemption of Commercial Paper",
+     "url": "https://nsearchives.nseindia.in/corporate/TITAN_03122026165929_SECPRedemption03122026.pdf",
+     "filed_at": "2026-12-03T16:59:39+05:30"
+    }
+   ],
+   "price_change_pct": null,
+   "volume_multiple": null,
+   "price_date": null
+  },
+  {
+   "id": "9c1ab90f41f59670f3044977c45a3c8baddd0aa5",
+   "symbol": "BAJFINANCE",
+   "company": "Bajaj Finance Limited",
+   "category": "unclassified",
+   "tier": "routine",
+   "first_at": "2026-12-03T15:23:43+05:30",
+   "last_at": "2026-12-03T15:23:43+05:30",
+   "headline": "Allotment of 49,00,737 Shares under Employee Stock Option Scheme, 2009",
+   "summary": null,
+   "results": null,
+   "profile": null,
+   "documents": [
+    {
+     "title": "Allotment of 49,00,737 Shares under Employee Stock Option Scheme, 2009",
+     "url": "https://nsearchives.nseindia.in/corporate/BAJFINANCE_03122026152300_SE_Allotment_of_ESOPs.pdf",
+     "filed_at": "2026-12-03T15:23:43+05:30"
+    }
+   ],
+   "price_change_pct": 0.6,
+   "volume_multiple": 1.0,
+   "price_date": "2026-12-03"
+  },
+  {
+   "id": "0e88bb96c1c0ab3ef7a8cb9dfe8a1daa5685766e",
+   "symbol": "BAJFINANCE",
+   "company": "Bajaj Finance Limited",
+   "category": "fund_raise",
+   "tier": "notable",
+   "first_at": "2026-12-03T13:13:22+05:30",
+   "last_at": "2026-12-03T13:13:22+05:30",
+   "headline": "Allotment of 115600 Non Convertible Securities at its meeting held on December 03, 2026",
+   "summary": "Bajaj Finance allotted 115,600 Secured Redeemable NCDs at Rs. 1 lakh each, aggregating Rs. 1,156 crore, with 8.70% p.a. coupon, listed on…",
+   "results": null,
+   "profile": null,
+   "documents": [
+    {
+     "title": "Allotment of 115600 Non Convertible Securities at its meeting held on December 03, 2026",
+     "url": "https://nsearchives.nseindia.in/corporate/BAJFINANCE_03122026131258_REG30Allotmentintimation_sd.pdf",
+     "filed_at": "2026-12-03T13:13:22+05:30"
+    }
+   ],
+   "price_change_pct": 0.6,
+   "volume_multiple": 1.0,
+   "price_date": "2026-12-03"
+  },
+  {
+   "id": "cbb7c5b11c8fb6f1ce52330ee4b481906dbc6957",
+   "symbol": "BHARTIARTL",
+   "company": "Bharti Airtel Limited",
+   "category": "litigation",
+   "tier": "critical",
+   "first_at": "2026-12-03T12:04:53+05:30",
+   "last_at": "2026-12-03T12:04:53+05:30",
+   "headline": "Action(s) taken or orders passed",
+   "summary": "DoT imposed a penalty of Rs. 1,01,000 on Bharti Airtel for alleged subscriber verification norm violations in the September 2026 CAF…",
+   "results": null,
+   "profile": null,
+   "documents": [
+    {
+     "title": "Action(s) taken or orders passed",
+     "url": "https://nsearchives.nseindia.in/corporate/BHARTIARTL_03122026120444_BhartiAirtelReg30disclosure.pdf",
+     "filed_at": "2026-12-03T12:04:53+05:30"
+    }
+   ],
+   "price_change_pct": 0.2,
+   "volume_multiple": 1.0,
+   "price_date": "2026-12-03"
+  },
   {
    "id": "b65f5d459026c888b1ef4ffcd7b4ca5d6237c546",
    "symbol": "LT",
@@ -71,9 +255,9 @@
      "filed_at": "2026-12-02T17:35:26+05:30"
     }
    ],
-   "price_change_pct": 0.5,
-   "volume_multiple": 0.6,
-   "price_date": "2026-12-03"
+   "price_change_pct": null,
+   "volume_multiple": null,
+   "price_date": null
   },
   {
    "id": "28de2ae7e48c3b9dac1ee9df20032b991739423f",
@@ -8808,52 +8992,6 @@
    ],
    "price_change_pct": 2.2,
    "volume_multiple": 1.3,
-   "price_date": "2026-10-05"
-  },
-  {
-   "id": "193538a7bd17d5a0b8cef3d65d8a337d1427aecb",
-   "symbol": "LT",
-   "company": "Larsen & Toubro Limited",
-   "category": "press_release",
-   "tier": "notable",
-   "first_at": "2026-10-05T09:35:26+05:30",
-   "last_at": "2026-10-05T09:35:26+05:30",
-   "headline": "Bagging/Receiving of orders/contracts",
-   "summary": "L&T's PT&D vertical secured multiple EPC orders in Saudi Arabia (380 kV transmission/substation) and UAE (132/11 kV substations), plus a…",
-   "results": null,
-   "profile": null,
-   "documents": [
-    {
-     "title": "Bagging/Receiving of orders/contracts",
-     "url": "https://nsearchives.nseindia.com/corporate/PAM_05102026093512_PressRelease05102026.pdf",
-     "filed_at": "2026-10-05T09:35:26+05:30"
-    }
-   ],
-   "price_change_pct": 1.5,
-   "volume_multiple": 1.5,
-   "price_date": "2026-10-05"
-  },
-  {
-   "id": "1c7799a2201fef587caba55d1d9c4c703c204b2a",
-   "symbol": "HDFCBANK",
-   "company": "HDFC Bank Limited",
-   "category": "dividend",
-   "tier": "notable",
-   "first_at": "2026-10-04T22:03:36+05:30",
-   "last_at": "2026-10-04T22:03:36+05:30",
-   "headline": "Intimation under SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
-   "summary": "HDFC Bank reported 14.0% YoY growth in average advances to ₹31.87 trillion and 16.8% growth in average deposits to ₹31.67 trillion for Q2…",
-   "results": null,
-   "profile": null,
-   "documents": [
-    {
-     "title": "Intimation under SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
-     "url": "https://nsearchives.nseindia.com/corporate/HDFCBANK_04102026220033_initial_Final_disclosure_Sep2026.pdf",
-     "filed_at": "2026-10-04T22:03:36+05:30"
-    }
-   ],
-   "price_change_pct": -2.3,
-   "volume_multiple": 2.2,
    "price_date": "2026-10-05"
   }
  ]
