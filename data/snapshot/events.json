@@ -1,6 +1,52 @@
 {
- "as_of": "2026-12-05T03:08:38.993902+05:30",
+ "as_of": "2026-12-05T22:48:37.674164+05:30",
  "events": [
+  {
+   "id": "ee1e0b159c75884462f8325f8cda0b2dba08504c",
+   "symbol": "ASIANPAINT",
+   "company": "Asian Paints Limited",
+   "category": "M&A",
+   "tier": "critical",
+   "first_at": "2026-12-05T19:15:12+05:30",
+   "last_at": "2026-12-05T19:15:12+05:30",
+   "headline": "Amalgamation/Merger",
+   "summary": "Regional Director sanctioned the amalgamation of Nova Surface-Care Centre Private Limited with Harind Chemicals and Pharmaceuticals…",
+   "results": null,
+   "profile": null,
+   "documents": [
+    {
+     "title": "Amalgamation/Merger",
+     "url": "https://nsearchives.nseindia.in/corporate/ASIANPAINT_05122026191456_Intimation_of_effective_date_Harind_Nova.pdf",
+     "filed_at": "2026-12-05T19:15:12+05:30"
+    }
+   ],
+   "price_change_pct": null,
+   "volume_multiple": null,
+   "price_date": null
+  },
+  {
+   "id": "245b9002cbad1356c66c46a53f54bd39c8a0896a",
+   "symbol": "POLYCAB",
+   "company": "Polycab India Limited",
+   "category": "investor_meetings",
+   "tier": "routine",
+   "first_at": "2026-12-05T18:23:57+05:30",
+   "last_at": "2026-12-05T18:23:57+05:30",
+   "headline": "Analyst(s)/Investor(s) meet",
+   "summary": null,
+   "results": null,
+   "profile": null,
+   "documents": [
+    {
+     "title": "Analyst(s)/Investor(s) meet",
+     "url": "https://nsearchives.nseindia.in/corporate/POLYCAB_05122026182043_Intimationtostockexchange.pdf",
+     "filed_at": "2026-12-05T18:23:57+05:30"
+    }
+   ],
+   "price_change_pct": null,
+   "volume_multiple": null,
+   "price_date": null
+  },
   {
    "id": "a42531393010771563c6366a7a5ba99bbfa6a4d0",
    "symbol": "PERSISTENT",
@@ -117,9 +163,9 @@
      "filed_at": "2026-12-03T17:56:29+05:30"
     }
    ],
-   "price_change_pct": null,
-   "volume_multiple": null,
-   "price_date": null
+   "price_change_pct": 0.2,
+   "volume_multiple": 0.5,
+   "price_date": "2026-12-04"
   },
   {
    "id": "8f0382bd4642c75e3c94994b469f4efa31dda00f",
@@ -140,9 +186,9 @@
      "filed_at": "2026-12-03T17:45:27+05:30"
     }
    ],
-   "price_change_pct": null,
-   "volume_multiple": null,
-   "price_date": null
+   "price_change_pct": 0.2,
+   "volume_multiple": 0.4,
+   "price_date": "2026-12-04"
   },
   {
    "id": "eff7680b69522649cb353efdbae6e8c0f9525650",
@@ -163,9 +209,9 @@
      "filed_at": "2026-12-03T17:43:08+05:30"
     }
    ],
-   "price_change_pct": null,
-   "volume_multiple": null,
-   "price_date": null
+   "price_change_pct": -2.6,
+   "volume_multiple": 0.9,
+   "price_date": "2026-12-04"
   },
   {
    "id": "c72485798f50ab1781170a1974b0aebdad87bacd",
@@ -186,9 +232,9 @@
      "filed_at": "2026-12-03T16:59:43+05:30"
     }
    ],
-   "price_change_pct": null,
-   "volume_multiple": null,
-   "price_date": null
+   "price_change_pct": 0.3,
+   "volume_multiple": 0.7,
+   "price_date": "2026-12-04"
   },
   {
    "id": "84dc098da6442819d6b9afb6c98b7b28ab3113d9",
@@ -209,9 +255,9 @@
      "filed_at": "2026-12-03T16:59:39+05:30"
     }
    ],
-   "price_change_pct": null,
-   "volume_multiple": null,
-   "price_date": null
+   "price_change_pct": -0.8,
+   "volume_multiple": 0.6,
+   "price_date": "2026-12-04"
   },
   {
    "id": "9c1ab90f41f59670f3044977c45a3c8baddd0aa5",
@@ -8776,223 +8822,6 @@
    "price_change_pct": -1.8,
    "volume_multiple": 1.0,
    "price_date": "2026-10-07"
-  },
-  {
-   "id": "857c36a554af07adfffd890fde48a5de5abc4b29",
-   "symbol": "PERSISTENT",
-   "company": "Persistent Systems Limited",
-   "category": "unclassified",
-   "tier": "routine",
-   "first_at": "2026-10-06T21:54:06+05:30",
-   "last_at": "2026-10-06T21:54:06+05:30",
-   "headline": "The Amendment to AOA/MOA of the company",
-   "summary": null,
-   "results": null,
-   "profile": null,
-   "documents": [
-    {
-     "title": "The Amendment to AOA/MOA of the company",
-     "url": "https://nsearchives.nseindia.com/corporate/PERSISTENTUSER1_06102026215352_IntimationofalterationAOASd.pdf",
-     "filed_at": "2026-10-06T21:54:06+05:30"
-    }
-   ],
-   "price_change_pct": -0.3,
-   "volume_multiple": 0.7,
-   "price_date": "2026-10-07"
-  },
-  {
-   "id": "d9329931324cc40e72b9839ea95e62c8a628d34b",
-   "symbol": "PERSISTENT",
-   "company": "Persistent Systems Limited",
-   "category": "agm_egm",
-   "tier": "routine",
-   "first_at": "2026-10-06T19:59:04+05:30",
-   "last_at": "2026-10-06T21:36:33+05:30",
-   "headline": "Persistent Systems Limited has submitted the Exchange a copy Srutinizers report of Extraordinary General Meeting held on October 05, 2026",
-   "summary": null,
-   "results": null,
-   "profile": null,
-   "documents": [
-    {
-     "title": "Persistent Systems Limited has submitted the Exchange a copy Srutinizers report of Extraordinary General Meeting held on October 05, 2026",
-     "url": "https://nsearchives.nseindia.com/corporate/PERSISTENTUSER1_06102026195846_PSLSubmissionoftheScrutinisersReportEGMSigned.pdf",
-     "filed_at": "2026-10-06T19:59:04+05:30"
-    },
-    {
-     "title": "Voting results of Extraordinary General Meeting held on October 05, 2026",
-     "url": "https://nsearchives.nseindia.com/corporate/PERSISTENTUSER1_06102026213622_PSLIntimationofvotingresultsEGM2026Sd.pdf",
-     "filed_at": "2026-10-06T21:36:33+05:30"
-    }
-   ],
-   "price_change_pct": -0.3,
-   "volume_multiple": 0.7,
-   "price_date": "2026-10-07"
-  },
-  {
-   "id": "bd02999af176d951160a98186958d8073700cf81",
-   "symbol": "ASIANPAINT",
-   "company": "Asian Paints Limited",
-   "category": "investor_meetings",
-   "tier": "routine",
-   "first_at": "2026-10-06T20:12:08+05:30",
-   "last_at": "2026-10-06T20:12:08+05:30",
-   "headline": "The Company will hold a conference with investors on 29th October 2026 at 5 p.m. IST.on the business and financial performance of the Company for the quarter and half year ended 30th September 2026",
-   "summary": null,
-   "results": null,
-   "profile": null,
-   "documents": [
-    {
-     "title": "The Company will hold a conference with investors on 29th October 2026 at 5 p.m. IST.on the business and financial performance of the Company for the quarter and half year ended 30th September 2026",
-     "url": "https://nsearchives.nseindia.com/corporate/ASIANPAINT_06102026201150_Investor_conference_Q22026-27.pdf",
-     "filed_at": "2026-10-06T20:12:08+05:30"
-    }
-   ],
-   "price_change_pct": -2.1,
-   "volume_multiple": 0.9,
-   "price_date": "2026-10-07"
-  },
-  {
-   "id": "efa59257860c69241fb003c51b535717bf8e600b",
-   "symbol": "ASIANPAINT",
-   "company": "Asian Paints Limited",
-   "category": "dividend",
-   "tier": "notable",
-   "first_at": "2026-10-06T19:10:16+05:30",
-   "last_at": "2026-10-06T19:12:54+05:30",
-   "headline": "Record date for the purpose of Dividend is 04-Nov-2026",
-   "summary": "Record date for interim dividend is 4th November 2026.",
-   "results": null,
-   "profile": null,
-   "documents": [
-    {
-     "title": "This is to inform you that a meeting of the Board of Directors of the Company will be held on Thursday, 29th October 2026, inter alia, to consider the declaration of interim dividend, if any, for the financial year ending 31st March 2027. It is further informed that the record date for payment of interim dividend, if declared, will be Wednesday, 4th November 2026",
-     "url": "https://nsearchives.nseindia.com/corporate/ASIANPAINT_06102026190837_BMintimationtoStockExchangesOct26.pdf",
-     "filed_at": "2026-10-06T19:10:16+05:30"
-    },
-    {
-     "title": "Record date for the purpose of Dividend is 04-Nov-2026",
-     "url": "https://nsearchives.nseindia.com/corporate/ASIANPAINT_06102026191216_BMintimationtoStockExchangesOct26.pdf",
-     "filed_at": "2026-10-06T19:12:54+05:30"
-    }
-   ],
-   "price_change_pct": -2.1,
-   "volume_multiple": 0.9,
-   "price_date": "2026-10-07"
-  },
-  {
-   "id": "8429ca863d629de9fc8542f68c383a7568211d43",
-   "symbol": "SUNPHARMA",
-   "company": "Sun Pharmaceutical Industries Limited",
-   "category": "press_release",
-   "tier": "notable",
-   "first_at": "2026-10-06T18:25:27+05:30",
-   "last_at": "2026-10-06T18:25:27+05:30",
-   "headline": "Sun Pharma Establishes Endowed Professorship at Mount Sinai to Advance Dermatologic Care",
-   "summary": "Sun Pharma established a $2.5 million endowed professorship in Dermatology at Mount Sinai's Icahn School of Medicine, installing Dr. Mark…",
-   "results": null,
-   "profile": null,
-   "documents": [
-    {
-     "title": "Sun Pharma Establishes Endowed Professorship at Mount Sinai to Advance Dermatologic Care",
-     "url": "https://nsearchives.nseindia.com/corporate/SUNSEC_06102026182517_SEintimationPRforMSP.pdf",
-     "filed_at": "2026-10-06T18:25:27+05:30"
-    }
-   ],
-   "price_change_pct": -1.3,
-   "volume_multiple": 0.7,
-   "price_date": "2026-10-07"
-  },
-  {
-   "id": "d3de02800dc9de5f09986c267185eee272008d56",
-   "symbol": "TITAN",
-   "company": "Titan Company Limited",
-   "category": "results",
-   "tier": "critical",
-   "first_at": "2026-10-06T18:22:46+05:30",
-   "last_at": "2026-10-06T18:22:46+05:30",
-   "headline": "Quarterly Update Q2 FY 2026-27",
-   "summary": null,
-   "results": null,
-   "profile": null,
-   "documents": [
-    {
-     "title": "Quarterly Update Q2 FY 2026-27",
-     "url": "https://nsearchives.nseindia.com/corporate/TITAN_06102026182232_Q2update202627.pdf",
-     "filed_at": "2026-10-06T18:22:46+05:30"
-    }
-   ],
-   "price_change_pct": -3.8,
-   "volume_multiple": 4.5,
-   "price_date": "2026-10-07"
-  },
-  {
-   "id": "4fd148a1cbc369ae0539949bc1b56583afdaf36b",
-   "symbol": "IRCTC",
-   "company": "Indian Railway Catering And Tourism Corporation Limited",
-   "category": "unclassified",
-   "tier": "routine",
-   "first_at": "2026-10-06T15:37:55+05:30",
-   "last_at": "2026-10-06T15:37:55+05:30",
-   "headline": "Certificate under SEBI (Depositories and Participants) Regulations, 2018",
-   "summary": null,
-   "results": null,
-   "profile": null,
-   "documents": [
-    {
-     "title": "Certificate under SEBI (Depositories and Participants) Regulations, 2018",
-     "url": "https://nsearchives.nseindia.com/corporate/IRCTC_06102026153740_STXIntimationREG74_30092026.pdf",
-     "filed_at": "2026-10-06T15:37:55+05:30"
-    }
-   ],
-   "price_change_pct": -0.3,
-   "volume_multiple": 1.0,
-   "price_date": "2026-10-07"
-  },
-  {
-   "id": "2f3f095f3019fee2dabd21057298beebbc9f0b88",
-   "symbol": "POLYCAB",
-   "company": "Polycab India Limited",
-   "category": "unclassified",
-   "tier": "routine",
-   "first_at": "2026-10-06T14:30:39+05:30",
-   "last_at": "2026-10-06T14:30:39+05:30",
-   "headline": "Allotment of 10,150 Shares",
-   "summary": null,
-   "results": null,
-   "profile": null,
-   "documents": [
-    {
-     "title": "Allotment of 10,150 Shares",
-     "url": "https://nsearchives.nseindia.com/corporate/POLYCAB_06102026143016_Intimation_of_Stock_Exchange.pdf",
-     "filed_at": "2026-10-06T14:30:39+05:30"
-    }
-   ],
-   "price_change_pct": 0.8,
-   "volume_multiple": 0.6,
-   "price_date": "2026-10-06"
-  },
-  {
-   "id": "764cbffb765bd4babc4409ecf8eee7cd500cbb85",
-   "symbol": "DEEPAKNTR",
-   "company": "Deepak Nitrite Limited",
-   "category": "unclassified",
-   "tier": "routine",
-   "first_at": "2026-10-06T14:24:19+05:30",
-   "last_at": "2026-10-06T14:24:19+05:30",
-   "headline": "Certificate under SEBI (Depositories and Participants) Regulations, 2018",
-   "summary": null,
-   "results": null,
-   "profile": null,
-   "documents": [
-    {
-     "title": "Certificate under SEBI (Depositories and Participants) Regulations, 2018",
-     "url": "https://nsearchives.nseindia.com/corporate/DEEPAKNTR_06102026142338_NSE-Regulation_74_Disclosure.pdf",
-     "filed_at": "2026-10-06T14:24:19+05:30"
-    }
-   ],
-   "price_change_pct": 4.2,
-   "volume_multiple": 1.3,
-   "price_date": "2026-10-06"
   }
  ]
 }
