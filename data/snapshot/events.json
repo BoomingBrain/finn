@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-06T19:12:02.813487+05:30",
+ "as_of": "2026-12-07T02:59:11.808536+05:30",
  "events": [
   {
    "id": "ee1e0b159c75884462f8325f8cda0b2dba08504c",
@@ -8307,27 +8307,37 @@
    "price_date": "2026-10-12"
   },
   {
-   "id": "47033d6c233018ef0f0c9fc37d101e5ab555329e",
+   "id": "d2b86eeaa2b57694796b0e25d35e1bbaf80e3ee9",
    "symbol": "POLYCAB",
    "company": "Polycab India Limited",
    "category": "litigation",
    "tier": "critical",
-   "first_at": "2026-10-09T19:45:26+05:30",
+   "first_at": "2026-10-08T19:01:27+05:30",
    "last_at": "2026-10-09T19:45:26+05:30",
    "headline": "Corporate Insolvency Resolution Process",
-   "summary": "NCLAT stayed the Ahmedabad NCLT's order admitting CIRP against Polycab India for a ₹2.79 crore operational debt from Asier Metals, pending…",
+   "summary": "NCLT admitted a CIRP petition against Polycab India for a ₹2.79 crore operational debt; the company has appealed to NCLAT with a hearing…",
    "results": null,
    "profile": null,
    "documents": [
+    {
+     "title": "Corporate Insolvency Resolution Process",
+     "url": "https://nsearchives.nseindia.com/corporate/POLYCAB_08102026190117_Intimation_to_Stock_Exchange.pdf",
+     "filed_at": "2026-10-08T19:01:27+05:30"
+    },
+    {
+     "title": "Corporate Insolvency Resolution Process",
+     "url": "https://nsearchives.nseindia.com/corporate/POLYCAB_08102026204050_StockExchangeIntimationCIRPupdate08102026F.pdf",
+     "filed_at": "2026-10-08T20:41:15+05:30"
+    },
     {
      "title": "Corporate Insolvency Resolution Process",
      "url": "https://nsearchives.nseindia.com/corporate/POLYCAB_09102026194506_StockexchangeCIRP09102026.pdf",
      "filed_at": "2026-10-09T19:45:26+05:30"
     }
    ],
-   "price_change_pct": 1.8,
-   "volume_multiple": 1.2,
-   "price_date": "2026-10-12"
+   "price_change_pct": 1.3,
+   "volume_multiple": 0.9,
+   "price_date": "2026-10-09"
   },
   {
    "id": "9af8e1453946655fba4d57c512b5f855d174f264",
@@ -8496,39 +8506,6 @@
    "price_date": "2026-10-09"
   },
   {
-   "id": "473e66ca4f144cd165ab2bafea9335ca5a40cc04",
-   "symbol": "POLYCAB",
-   "company": "Polycab India Limited",
-   "category": "litigation",
-   "tier": "critical",
-   "first_at": "2026-10-07T22:45:52+05:30",
-   "last_at": "2026-10-08T20:41:15+05:30",
-   "headline": "Intimation of NCLT order",
-   "summary": "NCLT admitted CIRP against Polycab India for a ₹2.79 crore operational debt; the company plans to appeal and states no material impact on…",
-   "results": null,
-   "profile": null,
-   "documents": [
-    {
-     "title": "Intimation of NCLT order",
-     "url": "https://nsearchives.nseindia.com/corporate/POLYCAB_07102026224543_Intimationtostockexchange.pdf",
-     "filed_at": "2026-10-07T22:45:52+05:30"
-    },
-    {
-     "title": "Corporate Insolvency Resolution Process",
-     "url": "https://nsearchives.nseindia.com/corporate/POLYCAB_08102026190117_Intimation_to_Stock_Exchange.pdf",
-     "filed_at": "2026-10-08T19:01:27+05:30"
-    },
-    {
-     "title": "Corporate Insolvency Resolution Process",
-     "url": "https://nsearchives.nseindia.com/corporate/POLYCAB_08102026204050_StockExchangeIntimationCIRPupdate08102026F.pdf",
-     "filed_at": "2026-10-08T20:41:15+05:30"
-    }
-   ],
-   "price_change_pct": -1.9,
-   "volume_multiple": 0.9,
-   "price_date": "2026-10-08"
-  },
-  {
    "id": "68d25635756e8c20330e4384c9a72452c9119621",
    "symbol": "TITAN",
    "company": "Titan Company Limited",
@@ -8552,23 +8529,18 @@
    "price_date": "2026-10-09"
   },
   {
-   "id": "5bea4009f20973516905db598ca800f79a69717f",
+   "id": "c931155fd83a869c755b808ce5376233cc531022",
    "symbol": "ASIANPAINT",
    "company": "Asian Paints Limited",
    "category": "postal_ballot",
    "tier": "routine",
-   "first_at": "2026-10-07T20:44:07+05:30",
+   "first_at": "2026-10-08T15:13:26+05:30",
    "last_at": "2026-10-08T15:13:26+05:30",
-   "headline": "Please find enclosed the Postal Ballot Notice dated 7th September 2026 together with the Explanatory Statement being sent to the members of the Company seeking their approval for appointment of Mr. Leo Puri as an Independent Director of the Company for a term of five consecutive years commencing from 7th September 2026 to 6th September 2031",
+   "headline": "Please find enclosed newspaper advertisement published on 8th October 2026 informing about the resolution proposed to be passed through Postal Ballot and details relating to e-Voting facility",
    "summary": null,
    "results": null,
    "profile": null,
    "documents": [
-    {
-     "title": "Please find enclosed the Postal Ballot Notice dated 7th September 2026 together with the Explanatory Statement being sent to the members of the Company seeking their approval for appointment of Mr. Leo Puri as an Independent Director of the Company for a term of five consecutive years commencing from 7th September 2026 to 6th September 2031",
-     "url": "https://nsearchives.nseindia.com/corporate/ASIANPAINT_07102026204250_SE_Intimation_-_Postal_ballot_Notice.pdf",
-     "filed_at": "2026-10-07T20:44:07+05:30"
-    },
     {
      "title": "Please find enclosed newspaper advertisement published on 8th October 2026 informing about the resolution proposed to be passed through Postal Ballot and details relating to e-Voting facility",
      "url": "https://nsearchives.nseindia.com/corporate/ASIANPAINT_08102026151258_SE_Intimation_Newspaper_Advertisement_signed.pdf",
@@ -8623,61 +8595,6 @@
    ],
    "price_change_pct": -0.7,
    "volume_multiple": 0.8,
-   "price_date": "2026-10-08"
-  },
-  {
-   "id": "c84cb156c02c53a68b1312bcb071ff79e963b5c5",
-   "symbol": "RELIANCE",
-   "company": "Reliance Industries Limited",
-   "category": "litigation",
-   "tier": "critical",
-   "first_at": "2026-10-07T22:36:08+05:30",
-   "last_at": "2026-10-07T22:36:08+05:30",
-   "headline": "Disclosure under Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015 is attached",
-   "summary": "Reliance Industries received a customs order levying a redemption fine and penalty of Rs. 18,74,978 for alleged incorrect classification…",
-   "results": null,
-   "profile": null,
-   "documents": [
-    {
-     "title": "Disclosure under Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015 is attached",
-     "url": "https://nsearchives.nseindia.com/corporate/PVIVINMA_07102026223504_RIL_SEletter07102026.pdf",
-     "filed_at": "2026-10-07T22:36:08+05:30"
-    }
-   ],
-   "price_change_pct": -2.5,
-   "volume_multiple": 1.1,
-   "price_date": "2026-10-08"
-  },
-  {
-   "id": "86d11a4cc624666e91f1f9b18e6b3978f18e6b02",
-   "symbol": "LT",
-   "company": "Larsen & Toubro Limited",
-   "category": "management_change",
-   "tier": "critical",
-   "first_at": "2026-10-07T21:29:23+05:30",
-   "last_at": "2026-10-07T21:29:23+05:30",
-   "headline": "Change in Management",
-   "summary": null,
-   "results": null,
-   "profile": {
-    "name": "Dr. C Jayakumar",
-    "role": "Senior Vice President & Head - Corporate Human Resources",
-    "change": "appointed",
-    "effective_date": "July 1, 2026",
-    "background": "Dr. C. Jayakumar is a distinguished HR leader with over 38 years of rich and diverse experience in strategic HRM & organizational transformation. As the CHRO of L&T Ltd., he has played a pivotal role in shaping the people agenda of one of India's top conglomerates.",
-    "prior_roles": [
-     "Senior Vice President & Head - Corporate Human Resources"
-    ]
-   },
-   "documents": [
-    {
-     "title": "Change in Management",
-     "url": "https://nsearchives.nseindia.com/corporate/PAM_07102026212904_IntimationSRMGT07102026.pdf",
-     "filed_at": "2026-10-07T21:29:23+05:30"
-    }
-   ],
-   "price_change_pct": -2.1,
-   "volume_multiple": 1.0,
    "price_date": "2026-10-08"
   }
  ]

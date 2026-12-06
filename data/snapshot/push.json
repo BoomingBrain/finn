@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-06T19:12:02.813487+05:30",
+ "as_of": "2026-12-07T02:59:11.808536+05:30",
  "announcements": [
   {
    "announcement": {
@@ -8177,87 +8177,6 @@
     "source": "nse"
    },
    "category": "investor_meetings",
-   "tier": "routine",
-   "summary": null,
-   "results": null,
-   "profile": null
-  },
-  {
-   "announcement": {
-    "id": "473e66ca4f144cd165ab2bafea9335ca5a40cc04",
-    "symbol": "POLYCAB",
-    "company": "Polycab India Limited",
-    "filed_at": "2026-10-07T22:45:52+05:30",
-    "subject": "Polycab India Limited has informed the Exchange about intimation of NCLT order",
-    "body": "",
-    "attachment_url": "https://nsearchives.nseindia.com/corporate/POLYCAB_07102026224543_Intimationtostockexchange.pdf",
-    "raw_category": "General Updates",
-    "source": "nse"
-   },
-   "category": "litigation",
-   "tier": "critical",
-   "summary": "NCLT admitted CIRP against Polycab India for a ₹2.79 crore operational debt; the company plans to appeal and states no material impact on…",
-   "results": null,
-   "profile": null
-  },
-  {
-   "announcement": {
-    "id": "c84cb156c02c53a68b1312bcb071ff79e963b5c5",
-    "symbol": "RELIANCE",
-    "company": "Reliance Industries Limited",
-    "filed_at": "2026-10-07T22:36:08+05:30",
-    "subject": "Disclosure under Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015 is attached.",
-    "body": "",
-    "attachment_url": "https://nsearchives.nseindia.com/corporate/PVIVINMA_07102026223504_RIL_SEletter07102026.pdf",
-    "raw_category": "Action(s) taken or orders passed",
-    "source": "nse"
-   },
-   "category": "litigation",
-   "tier": "critical",
-   "summary": "Reliance Industries received a customs order levying a redemption fine and penalty of Rs. 18,74,978 for alleged incorrect classification…",
-   "results": null,
-   "profile": null
-  },
-  {
-   "announcement": {
-    "id": "86d11a4cc624666e91f1f9b18e6b3978f18e6b02",
-    "symbol": "LT",
-    "company": "Larsen & Toubro Limited",
-    "filed_at": "2026-10-07T21:29:23+05:30",
-    "subject": "Larsen & Toubro Limited has informed the Exchange about change in Management",
-    "body": "",
-    "attachment_url": "https://nsearchives.nseindia.com/corporate/PAM_07102026212904_IntimationSRMGT07102026.pdf",
-    "raw_category": "Change in Management",
-    "source": "nse"
-   },
-   "category": "management_change",
-   "tier": "critical",
-   "summary": null,
-   "results": null,
-   "profile": {
-    "name": "Dr. C Jayakumar",
-    "role": "Senior Vice President & Head - Corporate Human Resources",
-    "change": "appointed",
-    "effective_date": "July 1, 2026",
-    "background": "Dr. C. Jayakumar is a distinguished HR leader with over 38 years of rich and diverse experience in strategic HRM & organizational transformation. As the CHRO of L&T Ltd., he has played a pivotal role in shaping the people agenda of one of India's top conglomerates.",
-    "prior_roles": [
-     "Senior Vice President & Head - Corporate Human Resources"
-    ]
-   }
-  },
-  {
-   "announcement": {
-    "id": "5bea4009f20973516905db598ca800f79a69717f",
-    "symbol": "ASIANPAINT",
-    "company": "Asian Paints Limited",
-    "filed_at": "2026-10-07T20:44:07+05:30",
-    "subject": "Please find enclosed the Postal Ballot Notice dated 7th September 2026 together with the Explanatory Statement being sent to the members of the Company seeking their approval for appointment of Mr. Leo Puri as an Independent Director of the Company for a term of five consecutive years commencing from 7th September 2026 to 6th September 2031.",
-    "body": "",
-    "attachment_url": "https://nsearchives.nseindia.com/corporate/ASIANPAINT_07102026204250_SE_Intimation_-_Postal_ballot_Notice.pdf",
-    "raw_category": "Shareholders meeting",
-    "source": "nse"
-   },
-   "category": "postal_ballot",
    "tier": "routine",
    "summary": null,
    "results": null,
