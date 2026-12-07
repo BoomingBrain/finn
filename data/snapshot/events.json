@@ -1,6 +1,190 @@
 {
- "as_of": "2026-12-07T02:59:11.808536+05:30",
+ "as_of": "2026-12-07T19:20:46.063487+05:30",
  "events": [
+  {
+   "id": "655ee4bf97f2b975f0793cda40bcbdeaa48cb39c",
+   "symbol": "DIXON",
+   "company": "Dixon Technologies (India) Limited",
+   "category": "investor_meetings",
+   "tier": "routine",
+   "first_at": "2026-12-07T19:01:19+05:30",
+   "last_at": "2026-12-07T19:01:19+05:30",
+   "headline": "Analyst/Institutional Investor Meet Outcome",
+   "summary": null,
+   "results": null,
+   "profile": null,
+   "documents": [
+    {
+     "title": "Analyst/Institutional Investor Meet Outcome",
+     "url": "https://nsearchives.nseindia.in/corporate/DIXON_07122026190050_InvestorMeetOutcome07122026.pdf",
+     "filed_at": "2026-12-07T19:01:19+05:30"
+    }
+   ],
+   "price_change_pct": null,
+   "volume_multiple": null,
+   "price_date": null
+  },
+  {
+   "id": "ec74e9ea3c41130d4646911dc26bc96166d0af41",
+   "symbol": "DMART",
+   "company": "Avenue Supermarts Limited",
+   "category": "fund_raise",
+   "tier": "notable",
+   "first_at": "2026-12-07T18:06:22+05:30",
+   "last_at": "2026-12-07T18:06:22+05:30",
+   "headline": "Repayment of Commercial Paper",
+   "summary": "Avenue Supermarts repaid Rs. 300 crores of Commercial Paper (ISIN INE192R14386) on 7th December 2026, with the outstanding amount now Nil.",
+   "results": null,
+   "profile": null,
+   "documents": [
+    {
+     "title": "Repayment of Commercial Paper",
+     "url": "https://nsearchives.nseindia.in/corporate/DMART_07122026180351_RedemptionofCP_07122026.pdf",
+     "filed_at": "2026-12-07T18:06:22+05:30"
+    }
+   ],
+   "price_change_pct": null,
+   "volume_multiple": null,
+   "price_date": null
+  },
+  {
+   "id": "8be6d29ed91cb0e1dc079bdc1492338dc2b3b6f6",
+   "symbol": "TITAN",
+   "company": "Titan Company Limited",
+   "category": "fund_raise",
+   "tier": "notable",
+   "first_at": "2026-12-07T17:51:31+05:30",
+   "last_at": "2026-12-07T17:51:31+05:30",
+   "headline": "Redemption of Commercial Paper",
+   "summary": "Titan Company fully redeemed ₹1,500 crore Commercial Paper (ISIN: INE280A14666) issued on 8th October 2026, with maturity proceeds paid to…",
+   "results": null,
+   "profile": null,
+   "documents": [
+    {
+     "title": "Redemption of Commercial Paper",
+     "url": "https://nsearchives.nseindia.in/corporate/TITAN_07122026175119_SECPRedemption07122026.pdf",
+     "filed_at": "2026-12-07T17:51:31+05:30"
+    }
+   ],
+   "price_change_pct": null,
+   "volume_multiple": null,
+   "price_date": null
+  },
+  {
+   "id": "149d37949304d6678dade900f91030fab592ecd6",
+   "symbol": "BHARTIARTL",
+   "company": "Bharti Airtel Limited",
+   "category": "fund_raise",
+   "tier": "critical",
+   "first_at": "2026-12-07T17:49:53+05:30",
+   "last_at": "2026-12-07T17:49:53+05:30",
+   "headline": "Update on Conversion of Partly Paid-Up Equity Shares into Fully Paid-Up Equity Shares, Upon Receipt of First and Final Call",
+   "summary": "Company approved conversion of 191,481 partly paid-up shares into fully paid-up shares after receiving INR 81.73 million in First and…",
+   "results": null,
+   "profile": null,
+   "documents": [
+    {
+     "title": "Update on Conversion of Partly Paid-Up Equity Shares into Fully Paid-Up Equity Shares, Upon Receipt of First and Final Call",
+     "url": "https://nsearchives.nseindia.in/corporate/BHARTIARTL_07122026174934_STX_Intimation.pdf",
+     "filed_at": "2026-12-07T17:49:53+05:30"
+    }
+   ],
+   "price_change_pct": null,
+   "volume_multiple": null,
+   "price_date": null
+  },
+  {
+   "id": "cec379cb0954801a5bfe0f11aafc343ab795ecc8",
+   "symbol": "TITAN",
+   "company": "Titan Company Limited",
+   "category": "investor_meetings",
+   "tier": "routine",
+   "first_at": "2026-12-07T17:49:26+05:30",
+   "last_at": "2026-12-07T17:49:26+05:30",
+   "headline": "Schedule of meet",
+   "summary": null,
+   "results": null,
+   "profile": null,
+   "documents": [
+    {
+     "title": "Schedule of meet",
+     "url": "https://nsearchives.nseindia.in/corporate/TITAN_07122026174900_SEintimation_7_Dec_26.pdf",
+     "filed_at": "2026-12-07T17:49:26+05:30"
+    }
+   ],
+   "price_change_pct": null,
+   "volume_multiple": null,
+   "price_date": null
+  },
+  {
+   "id": "2ef7574991801c79cbad766452e7aaccd419a008",
+   "symbol": "POLYCAB",
+   "company": "Polycab India Limited",
+   "category": "investor_meetings",
+   "tier": "routine",
+   "first_at": "2026-12-07T16:52:22+05:30",
+   "last_at": "2026-12-07T16:52:22+05:30",
+   "headline": "Analyst(s)/Investor(s) meet",
+   "summary": null,
+   "results": null,
+   "profile": null,
+   "documents": [
+    {
+     "title": "Analyst(s)/Investor(s) meet",
+     "url": "https://nsearchives.nseindia.in/corporate/POLYCAB_07122026165211_Intimationtostockexchange.pdf",
+     "filed_at": "2026-12-07T16:52:22+05:30"
+    }
+   ],
+   "price_change_pct": null,
+   "volume_multiple": null,
+   "price_date": null
+  },
+  {
+   "id": "d0c461ab124b84e308b5c357817c3c465b9ed7cb",
+   "symbol": "TRENT",
+   "company": "Trent Limited",
+   "category": "investor_meetings",
+   "tier": "routine",
+   "first_at": "2026-12-07T16:08:37+05:30",
+   "last_at": "2026-12-07T16:08:37+05:30",
+   "headline": "Intimation of schedule of Analyst / Institutional Investors Meeting",
+   "summary": null,
+   "results": null,
+   "profile": null,
+   "documents": [
+    {
+     "title": "Intimation of schedule of Analyst / Institutional Investors Meeting",
+     "url": "https://nsearchives.nseindia.in/corporate/TRENT_07122026155938_InvestorAnalystMeeting7122026.pdf",
+     "filed_at": "2026-12-07T16:08:37+05:30"
+    }
+   ],
+   "price_change_pct": null,
+   "volume_multiple": null,
+   "price_date": null
+  },
+  {
+   "id": "c7c9577c21ce3b2c58f631a7c877033f3b903dc0",
+   "symbol": "BAJFINANCE",
+   "company": "Bajaj Finance Limited",
+   "category": "investor_meetings",
+   "tier": "routine",
+   "first_at": "2026-12-07T12:18:20+05:30",
+   "last_at": "2026-12-07T12:18:20+05:30",
+   "headline": "Investor Presentation",
+   "summary": null,
+   "results": null,
+   "profile": null,
+   "documents": [
+    {
+     "title": "Investor Presentation",
+     "url": "https://nsearchives.nseindia.in/corporate/BAJFINANCE_07122026121800_Investor_Day_2026_-_Bajaj_Finance_signed_for_upload.pdf",
+     "filed_at": "2026-12-07T12:18:20+05:30"
+    }
+   ],
+   "price_change_pct": 2.6,
+   "volume_multiple": 0.7,
+   "price_date": "2026-12-07"
+  },
   {
    "id": "ee1e0b159c75884462f8325f8cda0b2dba08504c",
    "symbol": "ASIANPAINT",
@@ -20,9 +204,9 @@
      "filed_at": "2026-12-05T19:15:12+05:30"
     }
    ],
-   "price_change_pct": null,
-   "volume_multiple": null,
-   "price_date": null
+   "price_change_pct": -0.9,
+   "volume_multiple": 0.3,
+   "price_date": "2026-12-07"
   },
   {
    "id": "245b9002cbad1356c66c46a53f54bd39c8a0896a",
@@ -43,9 +227,9 @@
      "filed_at": "2026-12-05T18:23:57+05:30"
     }
    ],
-   "price_change_pct": null,
-   "volume_multiple": null,
-   "price_date": null
+   "price_change_pct": -0.5,
+   "volume_multiple": 0.7,
+   "price_date": "2026-12-07"
   },
   {
    "id": "a42531393010771563c6366a7a5ba99bbfa6a4d0",
@@ -71,9 +255,9 @@
      "filed_at": "2026-12-04T19:57:30+05:30"
     }
    ],
-   "price_change_pct": null,
-   "volume_multiple": null,
-   "price_date": null
+   "price_change_pct": 3.9,
+   "volume_multiple": 1.8,
+   "price_date": "2026-12-07"
   },
   {
    "id": "522c0d617e35d6f9127d5416c0387f334635c280",
@@ -94,9 +278,9 @@
      "filed_at": "2026-12-04T19:02:52+05:30"
     }
    ],
-   "price_change_pct": null,
-   "volume_multiple": null,
-   "price_date": null
+   "price_change_pct": 0.1,
+   "volume_multiple": 0.4,
+   "price_date": "2026-12-07"
   },
   {
    "id": "4fa2db9abbf81e750428d38c5642971ab96e700e",
@@ -117,9 +301,9 @@
      "filed_at": "2026-12-04T18:09:47+05:30"
     }
    ],
-   "price_change_pct": null,
-   "volume_multiple": null,
-   "price_date": null
+   "price_change_pct": 5.4,
+   "volume_multiple": 2.1,
+   "price_date": "2026-12-07"
   },
   {
    "id": "9e420a929af6cbdac73eda6211347a2df24e7e8e",
@@ -140,9 +324,9 @@
      "filed_at": "2026-12-04T16:27:55+05:30"
     }
    ],
-   "price_change_pct": null,
-   "volume_multiple": null,
-   "price_date": null
+   "price_change_pct": 1.1,
+   "volume_multiple": 0.9,
+   "price_date": "2026-12-07"
   },
   {
    "id": "483fcd707e720043a64dad4d254034acc2af1aab",
@@ -8307,23 +8491,18 @@
    "price_date": "2026-10-12"
   },
   {
-   "id": "d2b86eeaa2b57694796b0e25d35e1bbaf80e3ee9",
+   "id": "d81497b026dc59270b2a21c19a4ea6b383dfcb4d",
    "symbol": "POLYCAB",
    "company": "Polycab India Limited",
    "category": "litigation",
    "tier": "critical",
-   "first_at": "2026-10-08T19:01:27+05:30",
+   "first_at": "2026-10-08T20:41:15+05:30",
    "last_at": "2026-10-09T19:45:26+05:30",
    "headline": "Corporate Insolvency Resolution Process",
-   "summary": "NCLT admitted a CIRP petition against Polycab India for a ₹2.79 crore operational debt; the company has appealed to NCLAT with a hearing…",
+   "summary": "Polycab India filed an appeal before NCLAT on October 8, 2026, to set aside the NCLT's October 7, 2026 order admitting a CIRP petition by…",
    "results": null,
    "profile": null,
    "documents": [
-    {
-     "title": "Corporate Insolvency Resolution Process",
-     "url": "https://nsearchives.nseindia.com/corporate/POLYCAB_08102026190117_Intimation_to_Stock_Exchange.pdf",
-     "filed_at": "2026-10-08T19:01:27+05:30"
-    },
     {
      "title": "Corporate Insolvency Resolution Process",
      "url": "https://nsearchives.nseindia.com/corporate/POLYCAB_08102026204050_StockExchangeIntimationCIRPupdate08102026F.pdf",
@@ -8340,32 +8519,27 @@
    "price_date": "2026-10-09"
   },
   {
-   "id": "9af8e1453946655fba4d57c512b5f855d174f264",
+   "id": "545cb4aa4386a4ed652192f2792dad3bd0af1245",
    "symbol": "PERSISTENT",
    "company": "Persistent Systems Limited",
    "category": "unclassified",
    "tier": "routine",
-   "first_at": "2026-10-08T17:20:13+05:30",
+   "first_at": "2026-10-09T19:24:04+05:30",
    "last_at": "2026-10-09T19:24:04+05:30",
-   "headline": "Corrigendum to our earlier letter under Ref. no. NSE & BSE / 2026-27 / 143 dated September 30, 2026",
+   "headline": "General Updates",
    "summary": null,
    "results": null,
    "profile": null,
    "documents": [
-    {
-     "title": "Corrigendum to our earlier letter under Ref. no. NSE & BSE / 2026-27 / 143 dated September 30, 2026",
-     "url": "https://nsearchives.nseindia.com/corporate/PERSISTENTUSER1_08102026171702_PSLCorrigendumtotheOutcomeofInvestorsCallOct82026Sd.pdf",
-     "filed_at": "2026-10-08T17:20:13+05:30"
-    },
     {
      "title": "General Updates",
      "url": "https://nsearchives.nseindia.com/corporate/PERSISTENTUSER1_09102026192354_PSLSMPResignationIntimation9102026sd.pdf",
      "filed_at": "2026-10-09T19:24:04+05:30"
     }
    ],
-   "price_change_pct": 5.5,
-   "volume_multiple": 1.8,
-   "price_date": "2026-10-09"
+   "price_change_pct": 0.3,
+   "volume_multiple": 0.8,
+   "price_date": "2026-10-12"
   },
   {
    "id": "ce0a004b12c96e52d21723801ea77ce3b731ea2a",
@@ -8504,98 +8678,6 @@
    "price_change_pct": 2.6,
    "volume_multiple": 1.4,
    "price_date": "2026-10-09"
-  },
-  {
-   "id": "68d25635756e8c20330e4384c9a72452c9119621",
-   "symbol": "TITAN",
-   "company": "Titan Company Limited",
-   "category": "fund_raise",
-   "tier": "notable",
-   "first_at": "2026-10-08T16:12:50+05:30",
-   "last_at": "2026-10-08T16:12:50+05:30",
-   "headline": "Redemption of Commercial Paper",
-   "summary": "Titan Company fully redeemed ₹825 crore of Commercial Paper (ISIN: INE280A14583) issued on 10 July 2026, with maturity proceeds paid to…",
-   "results": null,
-   "profile": null,
-   "documents": [
-    {
-     "title": "Redemption of Commercial Paper",
-     "url": "https://nsearchives.nseindia.com/corporate/TITAN_08102026161235_SECPRedemption08102026.pdf",
-     "filed_at": "2026-10-08T16:12:50+05:30"
-    }
-   ],
-   "price_change_pct": 1.2,
-   "volume_multiple": 0.7,
-   "price_date": "2026-10-09"
-  },
-  {
-   "id": "c931155fd83a869c755b808ce5376233cc531022",
-   "symbol": "ASIANPAINT",
-   "company": "Asian Paints Limited",
-   "category": "postal_ballot",
-   "tier": "routine",
-   "first_at": "2026-10-08T15:13:26+05:30",
-   "last_at": "2026-10-08T15:13:26+05:30",
-   "headline": "Please find enclosed newspaper advertisement published on 8th October 2026 informing about the resolution proposed to be passed through Postal Ballot and details relating to e-Voting facility",
-   "summary": null,
-   "results": null,
-   "profile": null,
-   "documents": [
-    {
-     "title": "Please find enclosed newspaper advertisement published on 8th October 2026 informing about the resolution proposed to be passed through Postal Ballot and details relating to e-Voting facility",
-     "url": "https://nsearchives.nseindia.com/corporate/ASIANPAINT_08102026151258_SE_Intimation_Newspaper_Advertisement_signed.pdf",
-     "filed_at": "2026-10-08T15:13:26+05:30"
-    }
-   ],
-   "price_change_pct": -2.6,
-   "volume_multiple": 1.1,
-   "price_date": "2026-10-08"
-  },
-  {
-   "id": "b99906cce2659caec00af99412acfc317b85c034",
-   "symbol": "HDFCBANK",
-   "company": "HDFC Bank Limited",
-   "category": "unclassified",
-   "tier": "routine",
-   "first_at": "2026-10-08T12:23:50+05:30",
-   "last_at": "2026-10-08T12:23:50+05:30",
-   "headline": "General Updates",
-   "summary": null,
-   "results": null,
-   "profile": null,
-   "documents": [
-    {
-     "title": "General Updates",
-     "url": "https://nsearchives.nseindia.com/corporate/HDFCBANK3_08102026122324_SE_Intimation-_Newspaper_adv.pdf",
-     "filed_at": "2026-10-08T12:23:50+05:30"
-    }
-   ],
-   "price_change_pct": -1.5,
-   "volume_multiple": 0.8,
-   "price_date": "2026-10-08"
-  },
-  {
-   "id": "68c6b634c60a4d56135427d8a2c0349f37ed9f7c",
-   "symbol": "PERSISTENT",
-   "company": "Persistent Systems Limited",
-   "category": "investor_meetings",
-   "tier": "routine",
-   "first_at": "2026-10-08T09:52:50+05:30",
-   "last_at": "2026-10-08T09:52:50+05:30",
-   "headline": "Schedule of meet",
-   "summary": null,
-   "results": null,
-   "profile": null,
-   "documents": [
-    {
-     "title": "Schedule of meet",
-     "url": "https://nsearchives.nseindia.com/corporate/PERSISTENTUSER1_08102026095146_PSLIntimationofEarningsCallOctober152026Sd.pdf",
-     "filed_at": "2026-10-08T09:52:50+05:30"
-    }
-   ],
-   "price_change_pct": -0.7,
-   "volume_multiple": 0.8,
-   "price_date": "2026-10-08"
   }
  ]
 }

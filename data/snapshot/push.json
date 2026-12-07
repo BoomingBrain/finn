@@ -1,6 +1,150 @@
 {
- "as_of": "2026-12-07T02:59:11.808536+05:30",
+ "as_of": "2026-12-07T19:20:46.063487+05:30",
  "announcements": [
+  {
+   "announcement": {
+    "id": "655ee4bf97f2b975f0793cda40bcbdeaa48cb39c",
+    "symbol": "DIXON",
+    "company": "Dixon Technologies (India) Limited",
+    "filed_at": "2026-12-07T19:01:19+05:30",
+    "subject": "Dixon Technologies (India) Limited has informed the Exchange about Analyst/Institutional Investor Meet Outcome",
+    "body": "",
+    "attachment_url": "https://nsearchives.nseindia.in/corporate/DIXON_07122026190050_InvestorMeetOutcome07122026.pdf",
+    "raw_category": "Analysts/Institutional Investor Meet/Con. Call Updates",
+    "source": "nse"
+   },
+   "category": "investor_meetings",
+   "tier": "routine",
+   "summary": null,
+   "results": null,
+   "profile": null
+  },
+  {
+   "announcement": {
+    "id": "ec74e9ea3c41130d4646911dc26bc96166d0af41",
+    "symbol": "DMART",
+    "company": "Avenue Supermarts Limited",
+    "filed_at": "2026-12-07T18:06:22+05:30",
+    "subject": "Avenue Supermarts Limited has informed the Exchange about Repayment of Commercial Paper",
+    "body": "",
+    "attachment_url": "https://nsearchives.nseindia.in/corporate/DMART_07122026180351_RedemptionofCP_07122026.pdf",
+    "raw_category": "General Updates",
+    "source": "nse"
+   },
+   "category": "fund_raise",
+   "tier": "notable",
+   "summary": "Avenue Supermarts repaid Rs. 300 crores of Commercial Paper (ISIN INE192R14386) on 7th December 2026, with the outstanding amount now Nil.",
+   "results": null,
+   "profile": null
+  },
+  {
+   "announcement": {
+    "id": "8be6d29ed91cb0e1dc079bdc1492338dc2b3b6f6",
+    "symbol": "TITAN",
+    "company": "Titan Company Limited",
+    "filed_at": "2026-12-07T17:51:31+05:30",
+    "subject": "Titan Company Limited has informed the Exchange about Redemption of Commercial Paper",
+    "body": "",
+    "attachment_url": "https://nsearchives.nseindia.in/corporate/TITAN_07122026175119_SECPRedemption07122026.pdf",
+    "raw_category": "General Updates",
+    "source": "nse"
+   },
+   "category": "fund_raise",
+   "tier": "notable",
+   "summary": "Titan Company fully redeemed ₹1,500 crore Commercial Paper (ISIN: INE280A14666) issued on 8th October 2026, with maturity proceeds paid to…",
+   "results": null,
+   "profile": null
+  },
+  {
+   "announcement": {
+    "id": "149d37949304d6678dade900f91030fab592ecd6",
+    "symbol": "BHARTIARTL",
+    "company": "Bharti Airtel Limited",
+    "filed_at": "2026-12-07T17:49:53+05:30",
+    "subject": "Bharti Airtel Limited has informed the Exchange regarding 'Update on Conversion of Partly Paid-Up Equity Shares into Fully Paid-Up Equity Shares, Upon Receipt of First and Final Call.'.",
+    "body": "",
+    "attachment_url": "https://nsearchives.nseindia.in/corporate/BHARTIARTL_07122026174934_STX_Intimation.pdf",
+    "raw_category": "Updates",
+    "source": "nse"
+   },
+   "category": "fund_raise",
+   "tier": "critical",
+   "summary": "Company approved conversion of 191,481 partly paid-up shares into fully paid-up shares after receiving INR 81.73 million in First and…",
+   "results": null,
+   "profile": null
+  },
+  {
+   "announcement": {
+    "id": "cec379cb0954801a5bfe0f11aafc343ab795ecc8",
+    "symbol": "TITAN",
+    "company": "Titan Company Limited",
+    "filed_at": "2026-12-07T17:49:26+05:30",
+    "subject": "Titan Company Limited has informed the Exchange about Schedule of meet",
+    "body": "",
+    "attachment_url": "https://nsearchives.nseindia.in/corporate/TITAN_07122026174900_SEintimation_7_Dec_26.pdf",
+    "raw_category": "Analysts/Institutional Investor Meet/Con. Call Updates",
+    "source": "nse"
+   },
+   "category": "investor_meetings",
+   "tier": "routine",
+   "summary": null,
+   "results": null,
+   "profile": null
+  },
+  {
+   "announcement": {
+    "id": "2ef7574991801c79cbad766452e7aaccd419a008",
+    "symbol": "POLYCAB",
+    "company": "Polycab India Limited",
+    "filed_at": "2026-12-07T16:52:22+05:30",
+    "subject": "Polycab India Limited has informed the Exchange about Analyst(s)/Investor(s) meet.",
+    "body": "",
+    "attachment_url": "https://nsearchives.nseindia.in/corporate/POLYCAB_07122026165211_Intimationtostockexchange.pdf",
+    "raw_category": "General Updates",
+    "source": "nse"
+   },
+   "category": "investor_meetings",
+   "tier": "routine",
+   "summary": null,
+   "results": null,
+   "profile": null
+  },
+  {
+   "announcement": {
+    "id": "d0c461ab124b84e308b5c357817c3c465b9ed7cb",
+    "symbol": "TRENT",
+    "company": "Trent Limited",
+    "filed_at": "2026-12-07T16:08:37+05:30",
+    "subject": "Trent Limited has informed the Exchange about Intimation of schedule of Analyst / Institutional Investors Meeting",
+    "body": "",
+    "attachment_url": "https://nsearchives.nseindia.in/corporate/TRENT_07122026155938_InvestorAnalystMeeting7122026.pdf",
+    "raw_category": "Analysts/Institutional Investor Meet/Con. Call Updates",
+    "source": "nse"
+   },
+   "category": "investor_meetings",
+   "tier": "routine",
+   "summary": null,
+   "results": null,
+   "profile": null
+  },
+  {
+   "announcement": {
+    "id": "c7c9577c21ce3b2c58f631a7c877033f3b903dc0",
+    "symbol": "BAJFINANCE",
+    "company": "Bajaj Finance Limited",
+    "filed_at": "2026-12-07T12:18:20+05:30",
+    "subject": "Bajaj Finance Limited has informed the Exchange about Investor Presentation",
+    "body": "",
+    "attachment_url": "https://nsearchives.nseindia.in/corporate/BAJFINANCE_07122026121800_Investor_Day_2026_-_Bajaj_Finance_signed_for_upload.pdf",
+    "raw_category": "Investor Presentation",
+    "source": "nse"
+   },
+   "category": "investor_meetings",
+   "tier": "routine",
+   "summary": null,
+   "results": null,
+   "profile": null
+  },
   {
    "announcement": {
     "id": "ee1e0b159c75884462f8325f8cda0b2dba08504c",
@@ -8071,114 +8215,6 @@
    "category": "litigation",
    "tier": "critical",
    "summary": "Polycab India filed an appeal before NCLAT on October 8, 2026, to set aside the NCLT's October 7, 2026 order admitting a CIRP petition by…",
-   "results": null,
-   "profile": null
-  },
-  {
-   "announcement": {
-    "id": "d2b86eeaa2b57694796b0e25d35e1bbaf80e3ee9",
-    "symbol": "POLYCAB",
-    "company": "Polycab India Limited",
-    "filed_at": "2026-10-08T19:01:27+05:30",
-    "subject": "Polycab India Limited has informed the Exchange about Corporate Insolvency Resolution Process",
-    "body": "",
-    "attachment_url": "https://nsearchives.nseindia.com/corporate/POLYCAB_08102026190117_Intimation_to_Stock_Exchange.pdf",
-    "raw_category": "Corporate Insolvency Resolution Process",
-    "source": "nse"
-   },
-   "category": "litigation",
-   "tier": "critical",
-   "summary": "NCLT admitted a CIRP petition against Polycab India for a ₹2.79 crore operational debt; the company has appealed to NCLAT with a hearing…",
-   "results": null,
-   "profile": null
-  },
-  {
-   "announcement": {
-    "id": "9af8e1453946655fba4d57c512b5f855d174f264",
-    "symbol": "PERSISTENT",
-    "company": "Persistent Systems Limited",
-    "filed_at": "2026-10-08T17:20:13+05:30",
-    "subject": "Corrigendum to our earlier letter under Ref. no. NSE & BSE / 2026-27 / 143 dated September 30, 2026",
-    "body": "",
-    "attachment_url": "https://nsearchives.nseindia.com/corporate/PERSISTENTUSER1_08102026171702_PSLCorrigendumtotheOutcomeofInvestorsCallOct82026Sd.pdf",
-    "raw_category": "Corrigendum",
-    "source": "nse"
-   },
-   "category": "unclassified",
-   "tier": "routine",
-   "summary": null,
-   "results": null,
-   "profile": null
-  },
-  {
-   "announcement": {
-    "id": "68d25635756e8c20330e4384c9a72452c9119621",
-    "symbol": "TITAN",
-    "company": "Titan Company Limited",
-    "filed_at": "2026-10-08T16:12:50+05:30",
-    "subject": "Titan Company Limited has informed the Exchange regarding 'Redemption of Commercial Paper'.",
-    "body": "",
-    "attachment_url": "https://nsearchives.nseindia.com/corporate/TITAN_08102026161235_SECPRedemption08102026.pdf",
-    "raw_category": "Updates",
-    "source": "nse"
-   },
-   "category": "fund_raise",
-   "tier": "notable",
-   "summary": "Titan Company fully redeemed ₹825 crore of Commercial Paper (ISIN: INE280A14583) issued on 10 July 2026, with maturity proceeds paid to…",
-   "results": null,
-   "profile": null
-  },
-  {
-   "announcement": {
-    "id": "c931155fd83a869c755b808ce5376233cc531022",
-    "symbol": "ASIANPAINT",
-    "company": "Asian Paints Limited",
-    "filed_at": "2026-10-08T15:13:26+05:30",
-    "subject": "Please find enclosed newspaper advertisement published on 8th October 2026 informing about the resolution proposed to be passed through Postal Ballot and details relating to e-Voting facility.",
-    "body": "",
-    "attachment_url": "https://nsearchives.nseindia.com/corporate/ASIANPAINT_08102026151258_SE_Intimation_Newspaper_Advertisement_signed.pdf",
-    "raw_category": "Copy of Newspaper Publication",
-    "source": "nse"
-   },
-   "category": "postal_ballot",
-   "tier": "routine",
-   "summary": null,
-   "results": null,
-   "profile": null
-  },
-  {
-   "announcement": {
-    "id": "b99906cce2659caec00af99412acfc317b85c034",
-    "symbol": "HDFCBANK",
-    "company": "HDFC Bank Limited",
-    "filed_at": "2026-10-08T12:23:50+05:30",
-    "subject": "HDFC Bank Limited has informed the Exchange about General Updates",
-    "body": "",
-    "attachment_url": "https://nsearchives.nseindia.com/corporate/HDFCBANK3_08102026122324_SE_Intimation-_Newspaper_adv.pdf",
-    "raw_category": "General Updates",
-    "source": "nse"
-   },
-   "category": "unclassified",
-   "tier": "routine",
-   "summary": null,
-   "results": null,
-   "profile": null
-  },
-  {
-   "announcement": {
-    "id": "68c6b634c60a4d56135427d8a2c0349f37ed9f7c",
-    "symbol": "PERSISTENT",
-    "company": "Persistent Systems Limited",
-    "filed_at": "2026-10-08T09:52:50+05:30",
-    "subject": "Persistent Systems Limited has informed the Exchange about Schedule of meet",
-    "body": "",
-    "attachment_url": "https://nsearchives.nseindia.com/corporate/PERSISTENTUSER1_08102026095146_PSLIntimationofEarningsCallOctober152026Sd.pdf",
-    "raw_category": "Analysts/Institutional Investor Meet/Con. Call Updates",
-    "source": "nse"
-   },
-   "category": "investor_meetings",
-   "tier": "routine",
-   "summary": null,
    "results": null,
    "profile": null
   }
