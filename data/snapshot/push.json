@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-07T19:20:46.063487+05:30",
+ "as_of": "2026-12-07T21:11:46.014903+05:30",
  "announcements": [
   {
    "announcement": {
@@ -8197,24 +8197,6 @@
    "category": "unclassified",
    "tier": "routine",
    "summary": null,
-   "results": null,
-   "profile": null
-  },
-  {
-   "announcement": {
-    "id": "d81497b026dc59270b2a21c19a4ea6b383dfcb4d",
-    "symbol": "POLYCAB",
-    "company": "Polycab India Limited",
-    "filed_at": "2026-10-08T20:41:15+05:30",
-    "subject": "Polycab India Limited has informed the Exchange about Corporate Insolvency Resolution Process",
-    "body": "",
-    "attachment_url": "https://nsearchives.nseindia.com/corporate/POLYCAB_08102026204050_StockExchangeIntimationCIRPupdate08102026F.pdf",
-    "raw_category": "Corporate Insolvency Resolution Process",
-    "source": "nse"
-   },
-   "category": "litigation",
-   "tier": "critical",
-   "summary": "Polycab India filed an appeal before NCLAT on October 8, 2026, to set aside the NCLT's October 7, 2026 order admitting a CIRP petition by…",
    "results": null,
    "profile": null
   }

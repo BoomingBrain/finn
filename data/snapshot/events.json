@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-07T19:20:46.063487+05:30",
+ "as_of": "2026-12-07T21:11:46.014903+05:30",
  "events": [
   {
    "id": "655ee4bf97f2b975f0793cda40bcbdeaa48cb39c",
@@ -8491,32 +8491,27 @@
    "price_date": "2026-10-12"
   },
   {
-   "id": "d81497b026dc59270b2a21c19a4ea6b383dfcb4d",
+   "id": "47033d6c233018ef0f0c9fc37d101e5ab555329e",
    "symbol": "POLYCAB",
    "company": "Polycab India Limited",
    "category": "litigation",
    "tier": "critical",
-   "first_at": "2026-10-08T20:41:15+05:30",
+   "first_at": "2026-10-09T19:45:26+05:30",
    "last_at": "2026-10-09T19:45:26+05:30",
    "headline": "Corporate Insolvency Resolution Process",
-   "summary": "Polycab India filed an appeal before NCLAT on October 8, 2026, to set aside the NCLT's October 7, 2026 order admitting a CIRP petition by…",
+   "summary": "NCLAT stayed the Ahmedabad NCLT's order admitting CIRP against Polycab India for a ₹2.79 crore operational debt from Asier Metals, pending…",
    "results": null,
    "profile": null,
    "documents": [
-    {
-     "title": "Corporate Insolvency Resolution Process",
-     "url": "https://nsearchives.nseindia.com/corporate/POLYCAB_08102026204050_StockExchangeIntimationCIRPupdate08102026F.pdf",
-     "filed_at": "2026-10-08T20:41:15+05:30"
-    },
     {
      "title": "Corporate Insolvency Resolution Process",
      "url": "https://nsearchives.nseindia.com/corporate/POLYCAB_09102026194506_StockexchangeCIRP09102026.pdf",
      "filed_at": "2026-10-09T19:45:26+05:30"
     }
    ],
-   "price_change_pct": 1.3,
-   "volume_multiple": 0.9,
-   "price_date": "2026-10-09"
+   "price_change_pct": 1.8,
+   "volume_multiple": 1.2,
+   "price_date": "2026-10-12"
   },
   {
    "id": "545cb4aa4386a4ed652192f2792dad3bd0af1245",
