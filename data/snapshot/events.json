@@ -1,6 +1,154 @@
 {
- "as_of": "2026-12-08T08:40:22.831881+05:30",
+ "as_of": "2026-12-08T21:10:11.989060+05:30",
  "events": [
+  {
+   "id": "d61c0017fc5f86b474a8958401f1069cd8ac6a6b",
+   "symbol": "PERSISTENT",
+   "company": "Persistent Systems Limited",
+   "category": "investor_meetings",
+   "tier": "routine",
+   "first_at": "2026-12-08T19:20:02+05:30",
+   "last_at": "2026-12-08T19:20:02+05:30",
+   "headline": "Presentation",
+   "summary": null,
+   "results": null,
+   "profile": null,
+   "documents": [
+    {
+     "title": "Presentation",
+     "url": "https://nsearchives.nseindia.in/corporate/PERSISTENTUSER1_08122026191954_PSLOutcomeofInvestorAnalystSessionDecember82026sd.pdf",
+     "filed_at": "2026-12-08T19:20:02+05:30"
+    }
+   ],
+   "price_change_pct": null,
+   "volume_multiple": null,
+   "price_date": null
+  },
+  {
+   "id": "2ef7574991801c79cbad766452e7aaccd419a008",
+   "symbol": "POLYCAB",
+   "company": "Polycab India Limited",
+   "category": "investor_meetings",
+   "tier": "routine",
+   "first_at": "2026-12-07T16:52:22+05:30",
+   "last_at": "2026-12-08T18:34:45+05:30",
+   "headline": "Analyst(s)/Investor(s) meet",
+   "summary": null,
+   "results": null,
+   "profile": null,
+   "documents": [
+    {
+     "title": "Analyst(s)/Investor(s) meet",
+     "url": "https://nsearchives.nseindia.in/corporate/POLYCAB_07122026165211_Intimationtostockexchange.pdf",
+     "filed_at": "2026-12-07T16:52:22+05:30"
+    },
+    {
+     "title": "Analyst(s)/Investor(s) meet",
+     "url": "https://nsearchives.nseindia.in/corporate/POLYCAB_08122026183429_Intimationtostockexchange.pdf",
+     "filed_at": "2026-12-08T18:34:45+05:30"
+    }
+   ],
+   "price_change_pct": 4.6,
+   "volume_multiple": 1.3,
+   "price_date": "2026-12-08"
+  },
+  {
+   "id": "cb9a18b0cbe2d02ffb4a34320353c51b681d2e9d",
+   "symbol": "INFY",
+   "company": "Infosys Limited",
+   "category": "press_release",
+   "tier": "notable",
+   "first_at": "2026-12-08T15:27:54+05:30",
+   "last_at": "2026-12-08T15:27:54+05:30",
+   "headline": "Infosys and TITAN Group Enter Strategic Collaboration to Drive AI-Led Digital Transformation",
+   "summary": "Infosys and TITAN Group announced a long-term collaboration to accelerate TITAN's digital transformation using Infosys Topaz AI, targeting…",
+   "results": null,
+   "profile": null,
+   "documents": [
+    {
+     "title": "Infosys and TITAN Group Enter Strategic Collaboration to Drive AI-Led Digital Transformation",
+     "url": "https://nsearchives.nseindia.in/corporate/Infosys_08122026152740_PR_08122026.pdf",
+     "filed_at": "2026-12-08T15:27:54+05:30"
+    }
+   ],
+   "price_change_pct": 0.6,
+   "volume_multiple": 2.1,
+   "price_date": "2026-12-08"
+  },
+  {
+   "id": "346e99919e41aff00acdfda65bc3bae231eece33",
+   "symbol": "DIXON",
+   "company": "Dixon Technologies (India) Limited",
+   "category": "postal_ballot",
+   "tier": "routine",
+   "first_at": "2026-12-07T22:24:36+05:30",
+   "last_at": "2026-12-08T15:01:45+05:30",
+   "headline": "Notice of Postal Ballot",
+   "summary": null,
+   "results": null,
+   "profile": null,
+   "documents": [
+    {
+     "title": "Notice of Postal Ballot",
+     "url": "https://nsearchives.nseindia.in/corporate/DIXON_07122026222328_Initmation_of_Postal_Ballot.pdf",
+     "filed_at": "2026-12-07T22:24:36+05:30"
+    },
+    {
+     "title": "Copy of Newspaper Publication regarding the completion of dispatch of Postal Ballot Notice and intimation of remote e-voting facility",
+     "url": "https://nsearchives.nseindia.in/corporate/DIXON_08122026145809_PostalBallotNewspaperAdvertisement08122026.pdf",
+     "filed_at": "2026-12-08T15:01:45+05:30"
+    }
+   ],
+   "price_change_pct": 1.4,
+   "volume_multiple": 1.3,
+   "price_date": "2026-12-08"
+  },
+  {
+   "id": "71486d689a2030e6ad1b298d646822f7a7cceca7",
+   "symbol": "LT",
+   "company": "Larsen & Toubro Limited",
+   "category": "M&A",
+   "tier": "critical",
+   "first_at": "2026-12-08T13:29:28+05:30",
+   "last_at": "2026-12-08T13:29:28+05:30",
+   "headline": "Execution of Joint Venture Agreement between L&T Energy Green Tech Limited and Panipat Green Hydrogen Private Limited, its subsidiary, with Torrent Power Limited",
+   "summary": "L&T Energy Green Tech and Torrent Power formed a JV to build a 10 KTPA Green Hydrogen plant at Panipat, with Torrent investing ₹129.72…",
+   "results": null,
+   "profile": null,
+   "documents": [
+    {
+     "title": "Execution of Joint Venture Agreement between L&T Energy Green Tech Limited and Panipat Green Hydrogen Private Limited, its subsidiary, with Torrent Power Limited",
+     "url": "https://nsearchives.nseindia.in/corporate/AB_08122026132917_SE_JV_Torrent_08122026.pdf",
+     "filed_at": "2026-12-08T13:29:28+05:30"
+    }
+   ],
+   "price_change_pct": 0.2,
+   "volume_multiple": 1.3,
+   "price_date": "2026-12-08"
+  },
+  {
+   "id": "8d67ad7ddf7c1e4def006cdb6b5474eb272633fa",
+   "symbol": "LT",
+   "company": "Larsen & Toubro Limited",
+   "category": "press_release",
+   "tier": "notable",
+   "first_at": "2026-12-08T09:41:35+05:30",
+   "last_at": "2026-12-08T09:41:35+05:30",
+   "headline": "Bagging/Receiving of orders/contracts",
+   "summary": "L&T's RCF vertical won two residential construction orders: 8 towers (2B+GF+39-41F) in Thane and 2 towers (GF+47F) in Mumbai's eastern…",
+   "results": null,
+   "profile": null,
+   "documents": [
+    {
+     "title": "Bagging/Receiving of orders/contracts",
+     "url": "https://nsearchives.nseindia.in/corporate/AB_08122026094112_SE_PressRelease_08122026.pdf",
+     "filed_at": "2026-12-08T09:41:35+05:30"
+    }
+   ],
+   "price_change_pct": 0.2,
+   "volume_multiple": 1.3,
+   "price_date": "2026-12-08"
+  },
   {
    "id": "7e997c2570e8aeb73128cf95b42838c727fb390d",
    "symbol": "HDFCBANK",
@@ -27,9 +175,9 @@
      "filed_at": "2026-12-07T23:22:07+05:30"
     }
    ],
-   "price_change_pct": null,
-   "volume_multiple": null,
-   "price_date": null
+   "price_change_pct": 0.2,
+   "volume_multiple": 0.8,
+   "price_date": "2026-12-08"
   },
   {
    "id": "fa1c8ae6f2c2d5fff76473610e44a8882e1f311c",
@@ -50,9 +198,9 @@
      "filed_at": "2026-12-07T23:15:40+05:30"
     }
    ],
-   "price_change_pct": null,
-   "volume_multiple": null,
-   "price_date": null
+   "price_change_pct": -1.0,
+   "volume_multiple": 1.0,
+   "price_date": "2026-12-08"
   },
   {
    "id": "58b556936762ff3dc2795737beda46ae3dd35a59",
@@ -73,32 +221,9 @@
      "filed_at": "2026-12-07T22:25:20+05:30"
     }
    ],
-   "price_change_pct": null,
-   "volume_multiple": null,
-   "price_date": null
-  },
-  {
-   "id": "346e99919e41aff00acdfda65bc3bae231eece33",
-   "symbol": "DIXON",
-   "company": "Dixon Technologies (India) Limited",
-   "category": "postal_ballot",
-   "tier": "routine",
-   "first_at": "2026-12-07T22:24:36+05:30",
-   "last_at": "2026-12-07T22:24:36+05:30",
-   "headline": "Notice of Postal Ballot",
-   "summary": null,
-   "results": null,
-   "profile": null,
-   "documents": [
-    {
-     "title": "Notice of Postal Ballot",
-     "url": "https://nsearchives.nseindia.in/corporate/DIXON_07122026222328_Initmation_of_Postal_Ballot.pdf",
-     "filed_at": "2026-12-07T22:24:36+05:30"
-    }
-   ],
-   "price_change_pct": null,
-   "volume_multiple": null,
-   "price_date": null
+   "price_change_pct": -0.7,
+   "volume_multiple": 1.1,
+   "price_date": "2026-12-08"
   },
   {
    "id": "655ee4bf97f2b975f0793cda40bcbdeaa48cb39c",
@@ -119,9 +244,9 @@
      "filed_at": "2026-12-07T19:01:19+05:30"
     }
    ],
-   "price_change_pct": null,
-   "volume_multiple": null,
-   "price_date": null
+   "price_change_pct": 1.4,
+   "volume_multiple": 1.3,
+   "price_date": "2026-12-08"
   },
   {
    "id": "ec74e9ea3c41130d4646911dc26bc96166d0af41",
@@ -142,9 +267,9 @@
      "filed_at": "2026-12-07T18:06:22+05:30"
     }
    ],
-   "price_change_pct": null,
-   "volume_multiple": null,
-   "price_date": null
+   "price_change_pct": -0.5,
+   "volume_multiple": 0.7,
+   "price_date": "2026-12-08"
   },
   {
    "id": "8be6d29ed91cb0e1dc079bdc1492338dc2b3b6f6",
@@ -165,9 +290,9 @@
      "filed_at": "2026-12-07T17:51:31+05:30"
     }
    ],
-   "price_change_pct": null,
-   "volume_multiple": null,
-   "price_date": null
+   "price_change_pct": 3.4,
+   "volume_multiple": 1.7,
+   "price_date": "2026-12-08"
   },
   {
    "id": "149d37949304d6678dade900f91030fab592ecd6",
@@ -188,9 +313,9 @@
      "filed_at": "2026-12-07T17:49:53+05:30"
     }
    ],
-   "price_change_pct": null,
-   "volume_multiple": null,
-   "price_date": null
+   "price_change_pct": -1.0,
+   "volume_multiple": 1.0,
+   "price_date": "2026-12-08"
   },
   {
    "id": "cec379cb0954801a5bfe0f11aafc343ab795ecc8",
@@ -211,32 +336,9 @@
      "filed_at": "2026-12-07T17:49:26+05:30"
     }
    ],
-   "price_change_pct": null,
-   "volume_multiple": null,
-   "price_date": null
-  },
-  {
-   "id": "2ef7574991801c79cbad766452e7aaccd419a008",
-   "symbol": "POLYCAB",
-   "company": "Polycab India Limited",
-   "category": "investor_meetings",
-   "tier": "routine",
-   "first_at": "2026-12-07T16:52:22+05:30",
-   "last_at": "2026-12-07T16:52:22+05:30",
-   "headline": "Analyst(s)/Investor(s) meet",
-   "summary": null,
-   "results": null,
-   "profile": null,
-   "documents": [
-    {
-     "title": "Analyst(s)/Investor(s) meet",
-     "url": "https://nsearchives.nseindia.in/corporate/POLYCAB_07122026165211_Intimationtostockexchange.pdf",
-     "filed_at": "2026-12-07T16:52:22+05:30"
-    }
-   ],
-   "price_change_pct": null,
-   "volume_multiple": null,
-   "price_date": null
+   "price_change_pct": 3.4,
+   "volume_multiple": 1.7,
+   "price_date": "2026-12-08"
   },
   {
    "id": "d0c461ab124b84e308b5c357817c3c465b9ed7cb",
@@ -257,9 +359,9 @@
      "filed_at": "2026-12-07T16:08:37+05:30"
     }
    ],
-   "price_change_pct": null,
-   "volume_multiple": null,
-   "price_date": null
+   "price_change_pct": -0.6,
+   "volume_multiple": 0.8,
+   "price_date": "2026-12-08"
   },
   {
    "id": "c7c9577c21ce3b2c58f631a7c877033f3b903dc0",
@@ -400,9 +502,9 @@
      "filed_at": "2026-12-04T18:09:47+05:30"
     }
    ],
-   "price_change_pct": null,
-   "volume_multiple": null,
-   "price_date": null
+   "price_change_pct": 5.4,
+   "volume_multiple": 2.1,
+   "price_date": "2026-12-07"
   },
   {
    "id": "9e420a929af6cbdac73eda6211347a2df24e7e8e",
@@ -8535,243 +8637,6 @@
    "price_change_pct": -0.3,
    "volume_multiple": 0.7,
    "price_date": "2026-10-12"
-  },
-  {
-   "id": "d769b0b93c4081f579aae093eb0b5e652639390e",
-   "symbol": "PERSISTENT",
-   "company": "Persistent Systems Limited",
-   "category": "credit_rating",
-   "tier": "notable",
-   "first_at": "2026-10-09T20:31:50+05:30",
-   "last_at": "2026-10-09T20:31:50+05:30",
-   "headline": "Credit Rating- New",
-   "summary": "ICRA assigned [ICRA]AA+ with Rating Watch Negative to Persistent Systems' proposed NCDs of Rs. 5,000 crore, maintaining the Issuer Rating…",
-   "results": null,
-   "profile": null,
-   "documents": [
-    {
-     "title": "Credit Rating- New",
-     "url": "https://nsearchives.nseindia.com/corporate/PERSISTENTUSER1_09102026203133_PSLIntimationofCreditRatingNCDsd.pdf",
-     "filed_at": "2026-10-09T20:31:50+05:30"
-    }
-   ],
-   "price_change_pct": 0.3,
-   "volume_multiple": 0.8,
-   "price_date": "2026-10-12"
-  },
-  {
-   "id": "c3b3f910a12fddbe81bd41a874a7a3a41467cba1",
-   "symbol": "PERSISTENT",
-   "company": "Persistent Systems Limited",
-   "category": "management_change",
-   "tier": "critical",
-   "first_at": "2026-10-09T19:57:29+05:30",
-   "last_at": "2026-10-09T19:57:29+05:30",
-   "headline": "Resignation of Director/KMP/SMP",
-   "summary": null,
-   "results": null,
-   "profile": {
-    "name": "Dr. Rajesh Gharpure",
-    "role": "Chief Delivery Officer",
-    "change": "resigned",
-    "effective_date": "closure of business hours on October 14, 2026 (IST)",
-    "background": "",
-    "prior_roles": []
-   },
-   "documents": [
-    {
-     "title": "Resignation of Director/KMP/SMP",
-     "url": "https://nsearchives.nseindia.com/corporate/PERSISTENT_ROID_100125_KMP_Doc.zip",
-     "filed_at": "2026-10-09T19:57:29+05:30"
-    }
-   ],
-   "price_change_pct": 0.3,
-   "volume_multiple": 0.8,
-   "price_date": "2026-10-12"
-  },
-  {
-   "id": "47033d6c233018ef0f0c9fc37d101e5ab555329e",
-   "symbol": "POLYCAB",
-   "company": "Polycab India Limited",
-   "category": "litigation",
-   "tier": "critical",
-   "first_at": "2026-10-09T19:45:26+05:30",
-   "last_at": "2026-10-09T19:45:26+05:30",
-   "headline": "Corporate Insolvency Resolution Process",
-   "summary": "NCLAT stayed the Ahmedabad NCLT's order admitting CIRP against Polycab India for a ₹2.79 crore operational debt from Asier Metals, pending…",
-   "results": null,
-   "profile": null,
-   "documents": [
-    {
-     "title": "Corporate Insolvency Resolution Process",
-     "url": "https://nsearchives.nseindia.com/corporate/POLYCAB_09102026194506_StockexchangeCIRP09102026.pdf",
-     "filed_at": "2026-10-09T19:45:26+05:30"
-    }
-   ],
-   "price_change_pct": 1.8,
-   "volume_multiple": 1.2,
-   "price_date": "2026-10-12"
-  },
-  {
-   "id": "545cb4aa4386a4ed652192f2792dad3bd0af1245",
-   "symbol": "PERSISTENT",
-   "company": "Persistent Systems Limited",
-   "category": "unclassified",
-   "tier": "routine",
-   "first_at": "2026-10-09T19:24:04+05:30",
-   "last_at": "2026-10-09T19:24:04+05:30",
-   "headline": "General Updates",
-   "summary": null,
-   "results": null,
-   "profile": null,
-   "documents": [
-    {
-     "title": "General Updates",
-     "url": "https://nsearchives.nseindia.com/corporate/PERSISTENTUSER1_09102026192354_PSLSMPResignationIntimation9102026sd.pdf",
-     "filed_at": "2026-10-09T19:24:04+05:30"
-    }
-   ],
-   "price_change_pct": 0.3,
-   "volume_multiple": 0.8,
-   "price_date": "2026-10-12"
-  },
-  {
-   "id": "ce0a004b12c96e52d21723801ea77ce3b731ea2a",
-   "symbol": "PERSISTENT",
-   "company": "Persistent Systems Limited",
-   "category": "press_release",
-   "tier": "notable",
-   "first_at": "2026-10-09T19:00:33+05:30",
-   "last_at": "2026-10-09T19:00:33+05:30",
-   "headline": "A press release dated October 09, 2026, titled \"Persistent Secures Strong Majority Stake",
-   "summary": "Persistent secured approx. 94.04% of Nagarro's share capital after the takeover offer ended, exceeding the 50%+1 threshold and enabling a…",
-   "results": null,
-   "profile": null,
-   "documents": [
-    {
-     "title": "A press release dated October 09, 2026, titled \"Persistent Secures Strong Majority Stake",
-     "url": "https://nsearchives.nseindia.com/corporate/PERSISTENTUSER1_09102026190022_PSLPressReleaseOctober92026sd.pdf",
-     "filed_at": "2026-10-09T19:00:33+05:30"
-    }
-   ],
-   "price_change_pct": 0.3,
-   "volume_multiple": 0.8,
-   "price_date": "2026-10-12"
-  },
-  {
-   "id": "492a43515d90bfc1d77c0f233f6cebdcfe1870dd",
-   "symbol": "DMART",
-   "company": "Avenue Supermarts Limited",
-   "category": "credit_rating",
-   "tier": "notable",
-   "first_at": "2026-10-09T18:41:12+05:30",
-   "last_at": "2026-10-09T18:41:12+05:30",
-   "headline": "Credit Rating",
-   "summary": "ICRA reaffirmed ICRA A1+ rating for Avenue Supermarts' enhanced Commercial Paper limit of Rs. 1,500 crores (up from Rs. 1,300 crores).",
-   "results": null,
-   "profile": null,
-   "documents": [
-    {
-     "title": "Credit Rating",
-     "url": "https://nsearchives.nseindia.com/corporate/DMART_09102026183437_ASLICRACreditRatingIntimation09102026.pdf",
-     "filed_at": "2026-10-09T18:41:12+05:30"
-    }
-   ],
-   "price_change_pct": -4.3,
-   "volume_multiple": 5.0,
-   "price_date": "2026-10-12"
-  },
-  {
-   "id": "a6919a66ce793986bbe2592c1b4ba974cab3cacd",
-   "symbol": "DIXON",
-   "company": "Dixon Technologies (India) Limited",
-   "category": "unclassified",
-   "tier": "routine",
-   "first_at": "2026-10-09T18:23:50+05:30",
-   "last_at": "2026-10-09T18:23:50+05:30",
-   "headline": "Certificate under 74(5) SEBI (Depositories and Participants) Regulations, 2018 for the quarter ended on 30th September, 2026",
-   "summary": null,
-   "results": null,
-   "profile": null,
-   "documents": [
-    {
-     "title": "Certificate under 74(5) SEBI (Depositories and Participants) Regulations, 2018 for the quarter ended on 30th September, 2026",
-     "url": "https://nsearchives.nseindia.com/corporate/DIXON_09102026182235_Reg74_5_Disclosure09102026.pdf",
-     "filed_at": "2026-10-09T18:23:50+05:30"
-    }
-   ],
-   "price_change_pct": -0.9,
-   "volume_multiple": 0.6,
-   "price_date": "2026-10-12"
-  },
-  {
-   "id": "b594ff4cf96046a09dec4b370c45ebdace68bc1d",
-   "symbol": "PERSISTENT",
-   "company": "Persistent Systems Limited",
-   "category": "M&A",
-   "tier": "critical",
-   "first_at": "2026-10-09T17:37:49+05:30",
-   "last_at": "2026-10-09T17:37:49+05:30",
-   "headline": "Update on Voluntary Public Takeover Offer made by Persistent Systems Limited to the shareholders of Nagarro SE",
-   "summary": "Persistent Systems acquired 1,335,114 additional Nagarro shares (10.79%) in the additional acceptance period, bringing its total holding…",
-   "results": null,
-   "profile": null,
-   "documents": [
-    {
-     "title": "Update on Voluntary Public Takeover Offer made by Persistent Systems Limited to the shareholders of Nagarro SE",
-     "url": "https://nsearchives.nseindia.com/corporate/PERSISTENTUSER1_09102026173743_PSLUpdateonVoluntaryPublicTakeoverOfferofNagarroSigned.pdf",
-     "filed_at": "2026-10-09T17:37:49+05:30"
-    }
-   ],
-   "price_change_pct": 0.3,
-   "volume_multiple": 0.8,
-   "price_date": "2026-10-12"
-  },
-  {
-   "id": "2783ae09bbf262ec2259bea8291a7cb3b334affc",
-   "symbol": "BAJFINANCE",
-   "company": "Bajaj Finance Limited",
-   "category": "fund_raise",
-   "tier": "notable",
-   "first_at": "2026-10-09T12:14:37+05:30",
-   "last_at": "2026-10-09T12:14:37+05:30",
-   "headline": "Allotment of 51000 securities pursuant to Non Convertible Securities at its meeting held on October 09, 2026",
-   "summary": "Bajaj Finance allotted 51,000 Secured Redeemable Non-Convertible Debentures of Rs. 1 Lakh each at 7.78% p.a. interest, aggregating Rs.…",
-   "results": null,
-   "profile": null,
-   "documents": [
-    {
-     "title": "Allotment of 51000 securities pursuant to Non Convertible Securities at its meeting held on October 09, 2026",
-     "url": "https://nsearchives.nseindia.com/corporate/BAJFINANCE_09102026121406_REG30_Allotment_intimation_T7.pdf",
-     "filed_at": "2026-10-09T12:14:37+05:30"
-    }
-   ],
-   "price_change_pct": 0.4,
-   "volume_multiple": 1.1,
-   "price_date": "2026-10-09"
-  },
-  {
-   "id": "26665f6d475613d5ccb04f34d7f9b438d066a572",
-   "symbol": "INFY",
-   "company": "Infosys Limited",
-   "category": "unclassified",
-   "tier": "routine",
-   "first_at": "2026-10-09T10:13:20+05:30",
-   "last_at": "2026-10-09T10:13:20+05:30",
-   "headline": "Copy of Newspaper Publication",
-   "summary": null,
-   "results": null,
-   "profile": null,
-   "documents": [
-    {
-     "title": "Copy of Newspaper Publication",
-     "url": "https://nsearchives.nseindia.com/corporate/Infosys_09102026101311_SE_Intimation_adv_in_newspaper_1.pdf",
-     "filed_at": "2026-10-09T10:13:20+05:30"
-    }
-   ],
-   "price_change_pct": 2.6,
-   "volume_multiple": 1.4,
-   "price_date": "2026-10-09"
   }
  ]
 }

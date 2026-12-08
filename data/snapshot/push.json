@@ -1,6 +1,114 @@
 {
- "as_of": "2026-12-08T08:40:22.831881+05:30",
+ "as_of": "2026-12-08T21:10:11.989060+05:30",
  "announcements": [
+  {
+   "announcement": {
+    "id": "d61c0017fc5f86b474a8958401f1069cd8ac6a6b",
+    "symbol": "PERSISTENT",
+    "company": "Persistent Systems Limited",
+    "filed_at": "2026-12-08T19:20:02+05:30",
+    "subject": "Persistent Systems Limited has informed the Exchange about Presentation",
+    "body": "",
+    "attachment_url": "https://nsearchives.nseindia.in/corporate/PERSISTENTUSER1_08122026191954_PSLOutcomeofInvestorAnalystSessionDecember82026sd.pdf",
+    "raw_category": "Analysts/Institutional Investor Meet/Con. Call Updates",
+    "source": "nse"
+   },
+   "category": "investor_meetings",
+   "tier": "routine",
+   "summary": null,
+   "results": null,
+   "profile": null
+  },
+  {
+   "announcement": {
+    "id": "088cf1b27b144dee408c2b698e6d73ca6629d5e3",
+    "symbol": "POLYCAB",
+    "company": "Polycab India Limited",
+    "filed_at": "2026-12-08T18:34:45+05:30",
+    "subject": "Polycab India Limited has informed the Exchange about Analyst(s)/Investor(s) meet.",
+    "body": "",
+    "attachment_url": "https://nsearchives.nseindia.in/corporate/POLYCAB_08122026183429_Intimationtostockexchange.pdf",
+    "raw_category": "General Updates",
+    "source": "nse"
+   },
+   "category": "investor_meetings",
+   "tier": "routine",
+   "summary": null,
+   "results": null,
+   "profile": null
+  },
+  {
+   "announcement": {
+    "id": "cb9a18b0cbe2d02ffb4a34320353c51b681d2e9d",
+    "symbol": "INFY",
+    "company": "Infosys Limited",
+    "filed_at": "2026-12-08T15:27:54+05:30",
+    "subject": "Infosys Limited has informed the Exchange regarding 'Infosys and TITAN Group Enter Strategic Collaboration to Drive AI-Led Digital Transformation'.",
+    "body": "",
+    "attachment_url": "https://nsearchives.nseindia.in/corporate/Infosys_08122026152740_PR_08122026.pdf",
+    "raw_category": "Updates",
+    "source": "nse"
+   },
+   "category": "press_release",
+   "tier": "notable",
+   "summary": "Infosys and TITAN Group announced a long-term collaboration to accelerate TITAN's digital transformation using Infosys Topaz AI, targeting…",
+   "results": null,
+   "profile": null
+  },
+  {
+   "announcement": {
+    "id": "ae9e3c1ab2adaf5a566862271f4d5ab20af9bcd0",
+    "symbol": "DIXON",
+    "company": "Dixon Technologies (India) Limited",
+    "filed_at": "2026-12-08T15:01:45+05:30",
+    "subject": "Dixon Technologies (India) Limited has informed the Exchange about Copy of Newspaper Publication regarding the completion of dispatch of Postal Ballot Notice and intimation of remote e-voting facility.",
+    "body": "",
+    "attachment_url": "https://nsearchives.nseindia.in/corporate/DIXON_08122026145809_PostalBallotNewspaperAdvertisement08122026.pdf",
+    "raw_category": "Copy of Newspaper Publication",
+    "source": "nse"
+   },
+   "category": "postal_ballot",
+   "tier": "routine",
+   "summary": null,
+   "results": null,
+   "profile": null
+  },
+  {
+   "announcement": {
+    "id": "71486d689a2030e6ad1b298d646822f7a7cceca7",
+    "symbol": "LT",
+    "company": "Larsen & Toubro Limited",
+    "filed_at": "2026-12-08T13:29:28+05:30",
+    "subject": "Larsen & Toubro Limited has informed the Exchange about Execution of Joint Venture Agreement between L&T Energy Green Tech Limited and Panipat Green Hydrogen Private Limited, its subsidiary, with Torrent Power Limited",
+    "body": "",
+    "attachment_url": "https://nsearchives.nseindia.in/corporate/AB_08122026132917_SE_JV_Torrent_08122026.pdf",
+    "raw_category": "General Updates",
+    "source": "nse"
+   },
+   "category": "M&A",
+   "tier": "critical",
+   "summary": "L&T Energy Green Tech and Torrent Power formed a JV to build a 10 KTPA Green Hydrogen plant at Panipat, with Torrent investing ₹129.72…",
+   "results": null,
+   "profile": null
+  },
+  {
+   "announcement": {
+    "id": "8d67ad7ddf7c1e4def006cdb6b5474eb272633fa",
+    "symbol": "LT",
+    "company": "Larsen & Toubro Limited",
+    "filed_at": "2026-12-08T09:41:35+05:30",
+    "subject": "Larsen & Toubro Limited has informed the Exchange about Bagging/Receiving of orders/contracts",
+    "body": "",
+    "attachment_url": "https://nsearchives.nseindia.in/corporate/AB_08122026094112_SE_PressRelease_08122026.pdf",
+    "raw_category": "Bagging/Receiving of orders/contracts",
+    "source": "nse"
+   },
+   "category": "press_release",
+   "tier": "notable",
+   "summary": "L&T's RCF vertical won two residential construction orders: 8 towers (2B+GF+39-41F) in Thane and 2 towers (GF+47F) in Mumbai's eastern…",
+   "results": null,
+   "profile": null
+  },
   {
    "announcement": {
     "id": "7e997c2570e8aeb73128cf95b42838c727fb390d",
@@ -8087,193 +8195,6 @@
     "source": "nse"
    },
    "category": "agm_egm",
-   "tier": "routine",
-   "summary": null,
-   "results": null,
-   "profile": null
-  },
-  {
-   "announcement": {
-    "id": "d769b0b93c4081f579aae093eb0b5e652639390e",
-    "symbol": "PERSISTENT",
-    "company": "Persistent Systems Limited",
-    "filed_at": "2026-10-09T20:31:50+05:30",
-    "subject": "Persistent Systems Limited has informed the Exchange about Credit Rating- New",
-    "body": "",
-    "attachment_url": "https://nsearchives.nseindia.com/corporate/PERSISTENTUSER1_09102026203133_PSLIntimationofCreditRatingNCDsd.pdf",
-    "raw_category": "Credit Rating- New",
-    "source": "nse"
-   },
-   "category": "credit_rating",
-   "tier": "notable",
-   "summary": "ICRA assigned [ICRA]AA+ with Rating Watch Negative to Persistent Systems' proposed NCDs of Rs. 5,000 crore, maintaining the Issuer Rating…",
-   "results": null,
-   "profile": null
-  },
-  {
-   "announcement": {
-    "id": "c3b3f910a12fddbe81bd41a874a7a3a41467cba1",
-    "symbol": "PERSISTENT",
-    "company": "Persistent Systems Limited",
-    "filed_at": "2026-10-09T19:57:29+05:30",
-    "subject": "Persistent Systems Limited has informed the Exchange about Resignation of Director/KMP/SMP",
-    "body": "",
-    "attachment_url": "https://nsearchives.nseindia.com/corporate/PERSISTENT_ROID_100125_KMP_Doc.zip",
-    "raw_category": "Resignation of Director/KMP/SMP",
-    "source": "nse"
-   },
-   "category": "management_change",
-   "tier": "critical",
-   "summary": null,
-   "results": null,
-   "profile": {
-    "name": "Dr. Rajesh Gharpure",
-    "role": "Chief Delivery Officer",
-    "change": "resigned",
-    "effective_date": "closure of business hours on October 14, 2026 (IST)",
-    "background": "",
-    "prior_roles": []
-   }
-  },
-  {
-   "announcement": {
-    "id": "47033d6c233018ef0f0c9fc37d101e5ab555329e",
-    "symbol": "POLYCAB",
-    "company": "Polycab India Limited",
-    "filed_at": "2026-10-09T19:45:26+05:30",
-    "subject": "Polycab India Limited has informed the Exchange about Corporate Insolvency Resolution Process",
-    "body": "",
-    "attachment_url": "https://nsearchives.nseindia.com/corporate/POLYCAB_09102026194506_StockexchangeCIRP09102026.pdf",
-    "raw_category": "Corporate Insolvency Resolution Process",
-    "source": "nse"
-   },
-   "category": "litigation",
-   "tier": "critical",
-   "summary": "NCLAT stayed the Ahmedabad NCLT's order admitting CIRP against Polycab India for a ₹2.79 crore operational debt from Asier Metals, pending…",
-   "results": null,
-   "profile": null
-  },
-  {
-   "announcement": {
-    "id": "545cb4aa4386a4ed652192f2792dad3bd0af1245",
-    "symbol": "PERSISTENT",
-    "company": "Persistent Systems Limited",
-    "filed_at": "2026-10-09T19:24:04+05:30",
-    "subject": "Persistent Systems Limited has informed the Exchange about General Updates",
-    "body": "",
-    "attachment_url": "https://nsearchives.nseindia.com/corporate/PERSISTENTUSER1_09102026192354_PSLSMPResignationIntimation9102026sd.pdf",
-    "raw_category": "General Updates",
-    "source": "nse"
-   },
-   "category": "unclassified",
-   "tier": "routine",
-   "summary": null,
-   "results": null,
-   "profile": null
-  },
-  {
-   "announcement": {
-    "id": "ce0a004b12c96e52d21723801ea77ce3b731ea2a",
-    "symbol": "PERSISTENT",
-    "company": "Persistent Systems Limited",
-    "filed_at": "2026-10-09T19:00:33+05:30",
-    "subject": "Persistent Systems Limited has informed the Exchange regarding a press release dated October 09, 2026, titled \"Persistent Secures Strong Majority Stake\".",
-    "body": "",
-    "attachment_url": "https://nsearchives.nseindia.com/corporate/PERSISTENTUSER1_09102026190022_PSLPressReleaseOctober92026sd.pdf",
-    "raw_category": "Press Release",
-    "source": "nse"
-   },
-   "category": "press_release",
-   "tier": "notable",
-   "summary": "Persistent secured approx. 94.04% of Nagarro's share capital after the takeover offer ended, exceeding the 50%+1 threshold and enabling a…",
-   "results": null,
-   "profile": null
-  },
-  {
-   "announcement": {
-    "id": "492a43515d90bfc1d77c0f233f6cebdcfe1870dd",
-    "symbol": "DMART",
-    "company": "Avenue Supermarts Limited",
-    "filed_at": "2026-10-09T18:41:12+05:30",
-    "subject": "Avenue Supermarts Limited has informed the Exchange about Credit Rating",
-    "body": "",
-    "attachment_url": "https://nsearchives.nseindia.com/corporate/DMART_09102026183437_ASLICRACreditRatingIntimation09102026.pdf",
-    "raw_category": "Credit Rating",
-    "source": "nse"
-   },
-   "category": "credit_rating",
-   "tier": "notable",
-   "summary": "ICRA reaffirmed ICRA A1+ rating for Avenue Supermarts' enhanced Commercial Paper limit of Rs. 1,500 crores (up from Rs. 1,300 crores).",
-   "results": null,
-   "profile": null
-  },
-  {
-   "announcement": {
-    "id": "a6919a66ce793986bbe2592c1b4ba974cab3cacd",
-    "symbol": "DIXON",
-    "company": "Dixon Technologies (India) Limited",
-    "filed_at": "2026-10-09T18:23:50+05:30",
-    "subject": "Dixon Technologies (India) Limited has informed the Exchange about Certificate under 74(5) SEBI (Depositories and Participants) Regulations, 2018 for the quarter ended on 30th September, 2026.",
-    "body": "",
-    "attachment_url": "https://nsearchives.nseindia.com/corporate/DIXON_09102026182235_Reg74_5_Disclosure09102026.pdf",
-    "raw_category": "Certificate under SEBI (Depositories and Participants) Regulations, 2018",
-    "source": "nse"
-   },
-   "category": "unclassified",
-   "tier": "routine",
-   "summary": null,
-   "results": null,
-   "profile": null
-  },
-  {
-   "announcement": {
-    "id": "b594ff4cf96046a09dec4b370c45ebdace68bc1d",
-    "symbol": "PERSISTENT",
-    "company": "Persistent Systems Limited",
-    "filed_at": "2026-10-09T17:37:49+05:30",
-    "subject": "Persistent Systems Limited has informed the Exchange regarding 'Update on Voluntary Public Takeover Offer made by Persistent Systems Limited to the shareholders of Nagarro SE'.",
-    "body": "",
-    "attachment_url": "https://nsearchives.nseindia.com/corporate/PERSISTENTUSER1_09102026173743_PSLUpdateonVoluntaryPublicTakeoverOfferofNagarroSigned.pdf",
-    "raw_category": "Updates",
-    "source": "nse"
-   },
-   "category": "M&A",
-   "tier": "critical",
-   "summary": "Persistent Systems acquired 1,335,114 additional Nagarro shares (10.79%) in the additional acceptance period, bringing its total holding…",
-   "results": null,
-   "profile": null
-  },
-  {
-   "announcement": {
-    "id": "2783ae09bbf262ec2259bea8291a7cb3b334affc",
-    "symbol": "BAJFINANCE",
-    "company": "Bajaj Finance Limited",
-    "filed_at": "2026-10-09T12:14:37+05:30",
-    "subject": "Bajaj Finance Limited has informed the Exchange regarding allotment of 51000 securities pursuant to Non Convertible Securities at its meeting held on October 09, 2026",
-    "body": "",
-    "attachment_url": "https://nsearchives.nseindia.com/corporate/BAJFINANCE_09102026121406_REG30_Allotment_intimation_T7.pdf",
-    "raw_category": "Allotment of Securities",
-    "source": "nse"
-   },
-   "category": "fund_raise",
-   "tier": "notable",
-   "summary": "Bajaj Finance allotted 51,000 Secured Redeemable Non-Convertible Debentures of Rs. 1 Lakh each at 7.78% p.a. interest, aggregating Rs.…",
-   "results": null,
-   "profile": null
-  },
-  {
-   "announcement": {
-    "id": "26665f6d475613d5ccb04f34d7f9b438d066a572",
-    "symbol": "INFY",
-    "company": "Infosys Limited",
-    "filed_at": "2026-10-09T10:13:20+05:30",
-    "subject": "Infosys Limited has informed the Exchange about Copy of Newspaper Publication",
-    "body": "",
-    "attachment_url": "https://nsearchives.nseindia.com/corporate/Infosys_09102026101311_SE_Intimation_adv_in_newspaper_1.pdf",
-    "raw_category": "Copy of Newspaper Publication",
-    "source": "nse"
-   },
-   "category": "unclassified",
    "tier": "routine",
    "summary": null,
    "results": null,
