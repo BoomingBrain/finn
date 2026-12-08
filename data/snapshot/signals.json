@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-07T21:11:46.014903+05:30",
+ "as_of": "2026-12-08T08:40:22.831881+05:30",
  "names": {
   "RELIANCE": "Reliance Industries",
   "HDFCBANK": "HDFC Bank",
@@ -380,7 +380,7 @@
     "date": "2026-12-07",
     "close": 1339.0,
     "change_pct": -0.19,
-    "volume_multiple": 1.16
+    "volume_multiple": 1.1
    }
   ],
   "HDFCBANK": [
@@ -742,7 +742,7 @@
     "date": "2026-12-07",
     "close": 869.0,
     "change_pct": 0.8,
-    "volume_multiple": 0.41
+    "volume_multiple": 0.38
    }
   ],
   "INFY": [
@@ -1104,7 +1104,7 @@
     "date": "2026-12-07",
     "close": 1221.9000244140625,
     "change_pct": 4.32,
-    "volume_multiple": 1.49
+    "volume_multiple": 1.45
    }
   ],
   "BHARTIARTL": [
@@ -1466,7 +1466,7 @@
     "date": "2026-12-07",
     "close": 2055.0,
     "change_pct": 0.29,
-    "volume_multiple": 0.57
+    "volume_multiple": 0.53
    }
   ],
   "ITC": [
@@ -1828,7 +1828,7 @@
     "date": "2026-12-07",
     "close": 304.5,
     "change_pct": 0.78,
-    "volume_multiple": 0.32
+    "volume_multiple": 0.3
    }
   ],
   "LT": [
@@ -2190,7 +2190,7 @@
     "date": "2026-12-07",
     "close": 4150.0,
     "change_pct": 0.96,
-    "volume_multiple": 0.52
+    "volume_multiple": 0.51
    }
   ],
   "SUNPHARMA": [
@@ -2552,10 +2552,16 @@
     "date": "2026-12-07",
     "close": 1915.0,
     "change_pct": 2.28,
-    "volume_multiple": 0.82
+    "volume_multiple": 0.79
    }
   ],
   "TITAN": [
+   {
+    "date": "2026-09-07",
+    "close": 4995.0,
+    "change_pct": -0.5,
+    "volume_multiple": 0.63
+   },
    {
     "date": "2026-09-08",
     "close": 4987.0,
@@ -2909,12 +2915,6 @@
     "close": 4575.0,
     "change_pct": -0.81,
     "volume_multiple": 0.61
-   },
-   {
-    "date": "2026-12-07",
-    "close": 4668.39990234375,
-    "change_pct": 2.04,
-    "volume_multiple": 0.67
    }
   ],
   "BAJFINANCE": [
@@ -3276,7 +3276,7 @@
     "date": "2026-12-07",
     "close": 1087.9000244140625,
     "change_pct": 2.58,
-    "volume_multiple": 0.7
+    "volume_multiple": 0.68
    }
   ],
   "ASIANPAINT": [
@@ -3638,7 +3638,7 @@
     "date": "2026-12-07",
     "close": 2553.0,
     "change_pct": -0.9,
-    "volume_multiple": 0.32
+    "volume_multiple": 0.29
    }
   ],
   "DMART": [
@@ -4000,7 +4000,7 @@
     "date": "2026-12-07",
     "close": 3512.0,
     "change_pct": -1.89,
-    "volume_multiple": 0.68
+    "volume_multiple": 0.66
    }
   ],
   "POLYCAB": [
@@ -4362,10 +4362,16 @@
     "date": "2026-12-07",
     "close": 7309.0,
     "change_pct": -0.54,
-    "volume_multiple": 0.68
+    "volume_multiple": 0.67
    }
   ],
   "DIXON": [
+   {
+    "date": "2026-09-07",
+    "close": 14169.095703125,
+    "change_pct": -0.42,
+    "volume_multiple": 1.07
+   },
    {
     "date": "2026-09-08",
     "close": 14089.1572265625,
@@ -4719,12 +4725,6 @@
     "close": 12785.0,
     "change_pct": -3.14,
     "volume_multiple": 2.12
-   },
-   {
-    "date": "2026-12-07",
-    "close": 13477.0,
-    "change_pct": 5.41,
-    "volume_multiple": 2.14
    }
   ],
   "PERSISTENT": [
@@ -5086,7 +5086,7 @@
     "date": "2026-12-07",
     "close": 6401.0,
     "change_pct": 3.91,
-    "volume_multiple": 1.76
+    "volume_multiple": 1.75
    }
   ],
   "TRENT": [
@@ -5448,7 +5448,7 @@
     "date": "2026-12-07",
     "close": 3321.10009765625,
     "change_pct": -0.99,
-    "volume_multiple": 0.6
+    "volume_multiple": 0.58
    }
   ],
   "IRCTC": [
@@ -6534,7 +6534,7 @@
     "date": "2026-12-07",
     "close": 547.9000244140625,
     "change_pct": 7.14,
-    "volume_multiple": 17.26
+    "volume_multiple": 8.63
    }
   ]
  }

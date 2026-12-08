@@ -1,6 +1,105 @@
 {
- "as_of": "2026-12-07T21:11:46.014903+05:30",
+ "as_of": "2026-12-08T08:40:22.831881+05:30",
  "events": [
+  {
+   "id": "7e997c2570e8aeb73128cf95b42838c727fb390d",
+   "symbol": "HDFCBANK",
+   "company": "HDFC Bank Limited",
+   "category": "management_change",
+   "tier": "critical",
+   "first_at": "2026-12-07T23:22:07+05:30",
+   "last_at": "2026-12-07T23:22:07+05:30",
+   "headline": "Change in Management",
+   "summary": null,
+   "results": null,
+   "profile": {
+    "name": "Mr. Rakesh Singh",
+    "role": "member of Senior Management",
+    "change": "resigned",
+    "effective_date": "February 28, 2027",
+    "background": "null",
+    "prior_roles": []
+   },
+   "documents": [
+    {
+     "title": "Change in Management",
+     "url": "https://nsearchives.nseindia.in/corporate/HDFCBANK3_07122026232143_SE_Intimation-_Rakesh_Singh.pdf",
+     "filed_at": "2026-12-07T23:22:07+05:30"
+    }
+   ],
+   "price_change_pct": null,
+   "volume_multiple": null,
+   "price_date": null
+  },
+  {
+   "id": "fa1c8ae6f2c2d5fff76473610e44a8882e1f311c",
+   "symbol": "BHARTIARTL",
+   "company": "Bharti Airtel Limited",
+   "category": "postal_ballot",
+   "tier": "routine",
+   "first_at": "2026-12-07T23:15:40+05:30",
+   "last_at": "2026-12-07T23:15:40+05:30",
+   "headline": "Voting results",
+   "summary": null,
+   "results": null,
+   "profile": null,
+   "documents": [
+    {
+     "title": "Voting results",
+     "url": "https://nsearchives.nseindia.in/corporate/BHARTIARTL_07122026230719_Stx_Intimation_Results.pdf",
+     "filed_at": "2026-12-07T23:15:40+05:30"
+    }
+   ],
+   "price_change_pct": null,
+   "volume_multiple": null,
+   "price_date": null
+  },
+  {
+   "id": "58b556936762ff3dc2795737beda46ae3dd35a59",
+   "symbol": "BAJFINANCE",
+   "company": "Bajaj Finance Limited",
+   "category": "earnings_call",
+   "tier": "routine",
+   "first_at": "2026-12-07T22:25:20+05:30",
+   "last_at": "2026-12-07T22:25:20+05:30",
+   "headline": "Link of Audio Recording",
+   "summary": null,
+   "results": null,
+   "profile": null,
+   "documents": [
+    {
+     "title": "Link of Audio Recording",
+     "url": "https://nsearchives.nseindia.in/corporate/BAJFINANCE_07122026222458_Outcome_of_investor_call_07122026.pdf",
+     "filed_at": "2026-12-07T22:25:20+05:30"
+    }
+   ],
+   "price_change_pct": null,
+   "volume_multiple": null,
+   "price_date": null
+  },
+  {
+   "id": "346e99919e41aff00acdfda65bc3bae231eece33",
+   "symbol": "DIXON",
+   "company": "Dixon Technologies (India) Limited",
+   "category": "postal_ballot",
+   "tier": "routine",
+   "first_at": "2026-12-07T22:24:36+05:30",
+   "last_at": "2026-12-07T22:24:36+05:30",
+   "headline": "Notice of Postal Ballot",
+   "summary": null,
+   "results": null,
+   "profile": null,
+   "documents": [
+    {
+     "title": "Notice of Postal Ballot",
+     "url": "https://nsearchives.nseindia.in/corporate/DIXON_07122026222328_Initmation_of_Postal_Ballot.pdf",
+     "filed_at": "2026-12-07T22:24:36+05:30"
+    }
+   ],
+   "price_change_pct": null,
+   "volume_multiple": null,
+   "price_date": null
+  },
   {
    "id": "655ee4bf97f2b975f0793cda40bcbdeaa48cb39c",
    "symbol": "DIXON",
@@ -301,9 +400,9 @@
      "filed_at": "2026-12-04T18:09:47+05:30"
     }
    ],
-   "price_change_pct": 5.4,
-   "volume_multiple": 2.1,
-   "price_date": "2026-12-07"
+   "price_change_pct": null,
+   "volume_multiple": null,
+   "price_date": null
   },
   {
    "id": "9e420a929af6cbdac73eda6211347a2df24e7e8e",
