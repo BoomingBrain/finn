@@ -1,6 +1,78 @@
 {
- "as_of": "2026-12-09T05:48:47.317665+05:30",
+ "as_of": "2026-12-09T18:26:36.064588+05:30",
  "announcements": [
+  {
+   "announcement": {
+    "id": "c2f70463d8695f053c5adb700207555df03eca0d",
+    "symbol": "DMART",
+    "company": "Avenue Supermarts Limited",
+    "filed_at": "2026-12-09T18:17:21+05:30",
+    "subject": "Avenue Supermarts Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015",
+    "body": "",
+    "attachment_url": "https://nsearchives.nseindia.in/corporate/DMART_09122026181651_ASLClosureofTradingWindowDec2026.pdf",
+    "raw_category": "Trading Window",
+    "source": "nse"
+   },
+   "category": "unclassified",
+   "tier": "routine",
+   "summary": null,
+   "results": null,
+   "profile": null
+  },
+  {
+   "announcement": {
+    "id": "fca886db79e9fb13bc4d748590edee850d1ac320",
+    "symbol": "HDFCBANK",
+    "company": "HDFC Bank Limited",
+    "filed_at": "2026-12-09T16:08:37+05:30",
+    "subject": "HDFC Bank Limited has informed the Exchange regarding Notice of Postal Ballot",
+    "body": "",
+    "attachment_url": "https://nsearchives.nseindia.in/corporate/HDFCBANK3_09122026160728_SE_Intimation-_Postal_Ballot_Notice-_Dec_2026.pdf",
+    "raw_category": "Shareholders meeting",
+    "source": "nse"
+   },
+   "category": "postal_ballot",
+   "tier": "routine",
+   "summary": null,
+   "results": null,
+   "profile": null
+  },
+  {
+   "announcement": {
+    "id": "2a01312a223fa896cbe1936bd0f59828a65b6c28",
+    "symbol": "BHARTIARTL",
+    "company": "Bharti Airtel Limited",
+    "filed_at": "2026-12-09T16:07:07+05:30",
+    "subject": "Bharti Airtel Limited has informed the Exchange about Action(s) taken or orders passed",
+    "body": "",
+    "attachment_url": "https://nsearchives.nseindia.in/corporate/BHARTIARTL_09122026160631_BhartiAirtelReg30disclosure.pdf",
+    "raw_category": "Action(s) taken or orders passed",
+    "source": "nse"
+   },
+   "category": "litigation",
+   "tier": "critical",
+   "summary": "DoT imposed a penalty of Rs. 1,44,000 on Bharti Airtel for alleged subscriber verification norm violations in the May 2026 CAF Audit; the…",
+   "results": null,
+   "profile": null
+  },
+  {
+   "announcement": {
+    "id": "bbee9da48c5ea4803fde3aef1ecfef6e1328651c",
+    "symbol": "DIXON",
+    "company": "Dixon Technologies (India) Limited",
+    "filed_at": "2026-12-09T11:36:26+05:30",
+    "subject": "Dixon Technologies (India) Limited has informed the Exchange about Analyst/Institutional Investor Meet Outcome",
+    "body": "",
+    "attachment_url": "https://nsearchives.nseindia.in/corporate/DIXON_09122026113454_InvestorMeetOutcome09122026.pdf",
+    "raw_category": "Analysts/Institutional Investor Meet/Con. Call Updates",
+    "source": "nse"
+   },
+   "category": "investor_meetings",
+   "tier": "routine",
+   "summary": null,
+   "results": null,
+   "profile": null
+  },
   {
    "announcement": {
     "id": "d61c0017fc5f86b474a8958401f1069cd8ac6a6b",
@@ -8043,136 +8115,6 @@
     "subject": "Polycab India Limited has informed the Exchange about Schedule of meet",
     "body": "",
     "attachment_url": "https://nsearchives.nseindia.com/corporate/POLYCAB_10102026202405_Intimation_of_Earnings_Call.pdf",
-    "raw_category": "Analysts/Institutional Investor Meet/Con. Call Updates",
-    "source": "nse"
-   },
-   "category": "investor_meetings",
-   "tier": "routine",
-   "summary": null,
-   "results": null,
-   "profile": null
-  },
-  {
-   "announcement": {
-    "id": "69de24fd8f0ebb8b32e3d716ccafa6bb2364d6d1",
-    "symbol": "BAJFINANCE",
-    "company": "Bajaj Finance Limited",
-    "filed_at": "2026-10-10T17:19:27+05:30",
-    "subject": "Bajaj Finance Limited has informed the Exchange about Copy of Newspaper Publication",
-    "body": "",
-    "attachment_url": "https://nsearchives.nseindia.com/corporate/BAJFINANCE_10102026171855_SEIntimationnewspaperadvt_Sd.pdf",
-    "raw_category": "Copy of Newspaper Publication",
-    "source": "nse"
-   },
-   "category": "unclassified",
-   "tier": "routine",
-   "summary": null,
-   "results": null,
-   "profile": null
-  },
-  {
-   "announcement": {
-    "id": "55f552740c79fd1c15dbe290298308e9efea8afe",
-    "symbol": "DMART",
-    "company": "Avenue Supermarts Limited",
-    "filed_at": "2026-10-10T15:37:59+05:30",
-    "subject": "Avenue Supermarts Limited has informed the Exchange about Investor Presentation for the quarter and half year ended 30th September, 2026",
-    "body": "",
-    "attachment_url": "https://nsearchives.nseindia.com/corporate/DMART_10102026153516_ASLInvestorPresentation10102026.pdf",
-    "raw_category": "General Updates",
-    "source": "nse"
-   },
-   "category": "investor_meetings",
-   "tier": "routine",
-   "summary": null,
-   "results": null,
-   "profile": null
-  },
-  {
-   "announcement": {
-    "id": "7580588528c9c0e4f4902d8744bbcb9b21daa677",
-    "symbol": "DMART",
-    "company": "Avenue Supermarts Limited",
-    "filed_at": "2026-10-10T15:33:24+05:30",
-    "subject": "Avenue Supermarts Limited has informed the Exchange regarding a press release dated October 10, 2026.",
-    "body": "",
-    "attachment_url": "https://nsearchives.nseindia.com/corporate/DMART_10102026153213_ASLPressRelease10102026.pdf",
-    "raw_category": "Press Release",
-    "source": "nse"
-   },
-   "category": "press_release",
-   "tier": "notable",
-   "summary": "Standalone revenue rose 18.4% to Rs.19,206 crore and PAT grew 7.6% to Rs.804 crore for Q2FY27; 15 stores were added in the quarter.",
-   "results": null,
-   "profile": null
-  },
-  {
-   "announcement": {
-    "id": "ca8f8e9ef4d22d52f6e1f04c1570692926055b63",
-    "symbol": "DMART",
-    "company": "Avenue Supermarts Limited",
-    "filed_at": "2026-10-10T15:22:43+05:30",
-    "subject": "Avenue Supermarts Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
-    "body": "",
-    "attachment_url": "https://nsearchives.nseindia.com/corporate/DMART_10102026151828_ASLOutcomeofBM10102026.pdf",
-    "raw_category": "Outcome of Board Meeting",
-    "source": "nse"
-   },
-   "category": "results",
-   "tier": "critical",
-   "summary": null,
-   "results": {
-    "status": "ok",
-    "layout": "corporate",
-    "basis": "consolidated",
-    "period_end": "2026-09-30",
-    "metrics": {
-     "Revenue": {
-      "current": 19644.01,
-      "prev_q": 18794.53,
-      "year_ago": 16676.3,
-      "qoq_pct": 4.5,
-      "yoy_pct": 17.8
-     },
-     "EBITDA": {
-      "current": 1392.96,
-      "prev_q": 1499.34,
-      "year_ago": 1213.65,
-      "qoq_pct": -7.1,
-      "yoy_pct": 14.8
-     },
-     "PBT": {
-      "current": 1024.84,
-      "prev_q": 1183.14,
-      "year_ago": 944.79,
-      "qoq_pct": -13.4,
-      "yoy_pct": 8.5
-     },
-     "PAT": {
-      "current": 742.98,
-      "prev_q": 860.44,
-      "year_ago": 684.85,
-      "qoq_pct": -13.7,
-      "yoy_pct": 8.5
-     }
-    },
-    "not_applicable": [],
-    "missing": [],
-    "verified": true,
-    "mismatches": [],
-    "unit": "₹ Cr"
-   },
-   "profile": null
-  },
-  {
-   "announcement": {
-    "id": "785ebcdb07fff10e02778ee5bb6fd3c8dfd45bc4",
-    "symbol": "DIXON",
-    "company": "Dixon Technologies (India) Limited",
-    "filed_at": "2026-10-10T13:41:35+05:30",
-    "subject": "Dixon Technologies (India) Limited has informed the Exchange about Outcome of Analyst/ Institutional Investor Meet",
-    "body": "",
-    "attachment_url": "https://nsearchives.nseindia.com/corporate/DIXON_10102026134116_InvestorMeetOutcome10102026.pdf",
     "raw_category": "Analysts/Institutional Investor Meet/Con. Call Updates",
     "source": "nse"
    },
