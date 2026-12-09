@@ -1,6 +1,24 @@
 {
- "as_of": "2026-12-09T18:26:36.064588+05:30",
+ "as_of": "2026-12-09T23:30:40.784042+05:30",
  "announcements": [
+  {
+   "announcement": {
+    "id": "d2a796f5ada2d4681d341cecfbfcc3b1973b68c6",
+    "symbol": "LT",
+    "company": "Larsen & Toubro Limited",
+    "filed_at": "2026-12-09T18:45:05+05:30",
+    "subject": "Larsen & Toubro Limited has informed the Exchange about Updates with regard to Scheme of Amalgamation amongst the Company and L&T Power Development Limited, a wholly owned subsidiary of the Company",
+    "body": "",
+    "attachment_url": "https://nsearchives.nseindia.in/corporate/AB_09122026184434_LT_SE_Intimation_PDLMerger1stMotionOrder_091226.pdf",
+    "raw_category": "Scheme of Arrangement",
+    "source": "nse"
+   },
+   "category": "M&A",
+   "tier": "critical",
+   "summary": "NCLT rectified the scheme order dated Nov 19, 2026, fixing the appointed date to April 1, 2026, correcting the transferee company name…",
+   "results": null,
+   "profile": null
+  },
   {
    "announcement": {
     "id": "c2f70463d8695f053c5adb700207555df03eca0d",
@@ -8083,42 +8101,6 @@
     "source": "nse"
    },
    "category": "unclassified",
-   "tier": "routine",
-   "summary": null,
-   "results": null,
-   "profile": null
-  },
-  {
-   "announcement": {
-    "id": "8de5401adc74e83f3490546b33cd76af9e9dac10",
-    "symbol": "INFY",
-    "company": "Infosys Limited",
-    "filed_at": "2026-10-10T22:45:31+05:30",
-    "subject": "Infosys Limited has informed the Exchange about General Updates",
-    "body": "",
-    "attachment_url": "https://nsearchives.nseindia.com/corporate/INFY_10102026224330_Infosys_October102026.pdf",
-    "raw_category": "General Updates",
-    "source": "nse"
-   },
-   "category": "unclassified",
-   "tier": "routine",
-   "summary": null,
-   "results": null,
-   "profile": null
-  },
-  {
-   "announcement": {
-    "id": "f79b9bb39b35350be9392b78936c132a386084a9",
-    "symbol": "POLYCAB",
-    "company": "Polycab India Limited",
-    "filed_at": "2026-10-10T20:24:14+05:30",
-    "subject": "Polycab India Limited has informed the Exchange about Schedule of meet",
-    "body": "",
-    "attachment_url": "https://nsearchives.nseindia.com/corporate/POLYCAB_10102026202405_Intimation_of_Earnings_Call.pdf",
-    "raw_category": "Analysts/Institutional Investor Meet/Con. Call Updates",
-    "source": "nse"
-   },
-   "category": "investor_meetings",
    "tier": "routine",
    "summary": null,
    "results": null,

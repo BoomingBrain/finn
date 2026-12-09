@@ -1,6 +1,34 @@
 {
- "as_of": "2026-12-09T18:26:36.064588+05:30",
+ "as_of": "2026-12-09T23:30:40.784042+05:30",
  "events": [
+  {
+   "id": "71486d689a2030e6ad1b298d646822f7a7cceca7",
+   "symbol": "LT",
+   "company": "Larsen & Toubro Limited",
+   "category": "M&A",
+   "tier": "critical",
+   "first_at": "2026-12-08T13:29:28+05:30",
+   "last_at": "2026-12-09T18:45:05+05:30",
+   "headline": "Execution of Joint Venture Agreement between L&T Energy Green Tech Limited and Panipat Green Hydrogen Private Limited, its subsidiary, with Torrent Power Limited",
+   "summary": "L&T Energy Green Tech and Torrent Power formed a JV to build a 10 KTPA Green Hydrogen plant at Panipat, with Torrent investing ₹129.72…",
+   "results": null,
+   "profile": null,
+   "documents": [
+    {
+     "title": "Execution of Joint Venture Agreement between L&T Energy Green Tech Limited and Panipat Green Hydrogen Private Limited, its subsidiary, with Torrent Power Limited",
+     "url": "https://nsearchives.nseindia.in/corporate/AB_08122026132917_SE_JV_Torrent_08122026.pdf",
+     "filed_at": "2026-12-08T13:29:28+05:30"
+    },
+    {
+     "title": "Updates with regard to Scheme of Amalgamation amongst the Company and L&T Power Development Limited, a wholly owned subsidiary of the Company",
+     "url": "https://nsearchives.nseindia.in/corporate/AB_09122026184434_LT_SE_Intimation_PDLMerger1stMotionOrder_091226.pdf",
+     "filed_at": "2026-12-09T18:45:05+05:30"
+    }
+   ],
+   "price_change_pct": 0.2,
+   "volume_multiple": 1.2,
+   "price_date": "2026-12-08"
+  },
   {
    "id": "c2f70463d8695f053c5adb700207555df03eca0d",
    "symbol": "DMART",
@@ -192,29 +220,6 @@
     }
    ],
    "price_change_pct": 1.4,
-   "volume_multiple": 1.2,
-   "price_date": "2026-12-08"
-  },
-  {
-   "id": "71486d689a2030e6ad1b298d646822f7a7cceca7",
-   "symbol": "LT",
-   "company": "Larsen & Toubro Limited",
-   "category": "M&A",
-   "tier": "critical",
-   "first_at": "2026-12-08T13:29:28+05:30",
-   "last_at": "2026-12-08T13:29:28+05:30",
-   "headline": "Execution of Joint Venture Agreement between L&T Energy Green Tech Limited and Panipat Green Hydrogen Private Limited, its subsidiary, with Torrent Power Limited",
-   "summary": "L&T Energy Green Tech and Torrent Power formed a JV to build a 10 KTPA Green Hydrogen plant at Panipat, with Torrent investing ₹129.72…",
-   "results": null,
-   "profile": null,
-   "documents": [
-    {
-     "title": "Execution of Joint Venture Agreement between L&T Energy Green Tech Limited and Panipat Green Hydrogen Private Limited, its subsidiary, with Torrent Power Limited",
-     "url": "https://nsearchives.nseindia.in/corporate/AB_08122026132917_SE_JV_Torrent_08122026.pdf",
-     "filed_at": "2026-12-08T13:29:28+05:30"
-    }
-   ],
-   "price_change_pct": 0.2,
    "volume_multiple": 1.2,
    "price_date": "2026-12-08"
   },
@@ -8505,52 +8510,6 @@
    "price_change_pct": 0.5,
    "volume_multiple": 0.6,
    "price_date": "2026-10-13"
-  },
-  {
-   "id": "8de5401adc74e83f3490546b33cd76af9e9dac10",
-   "symbol": "INFY",
-   "company": "Infosys Limited",
-   "category": "unclassified",
-   "tier": "routine",
-   "first_at": "2026-10-10T22:45:31+05:30",
-   "last_at": "2026-10-10T22:45:31+05:30",
-   "headline": "General Updates",
-   "summary": null,
-   "results": null,
-   "profile": null,
-   "documents": [
-    {
-     "title": "General Updates",
-     "url": "https://nsearchives.nseindia.com/corporate/INFY_10102026224330_Infosys_October102026.pdf",
-     "filed_at": "2026-10-10T22:45:31+05:30"
-    }
-   ],
-   "price_change_pct": -0.3,
-   "volume_multiple": 0.8,
-   "price_date": "2026-10-12"
-  },
-  {
-   "id": "f79b9bb39b35350be9392b78936c132a386084a9",
-   "symbol": "POLYCAB",
-   "company": "Polycab India Limited",
-   "category": "investor_meetings",
-   "tier": "routine",
-   "first_at": "2026-10-10T20:24:14+05:30",
-   "last_at": "2026-10-10T20:24:14+05:30",
-   "headline": "Schedule of meet",
-   "summary": null,
-   "results": null,
-   "profile": null,
-   "documents": [
-    {
-     "title": "Schedule of meet",
-     "url": "https://nsearchives.nseindia.com/corporate/POLYCAB_10102026202405_Intimation_of_Earnings_Call.pdf",
-     "filed_at": "2026-10-10T20:24:14+05:30"
-    }
-   ],
-   "price_change_pct": 1.8,
-   "volume_multiple": 1.2,
-   "price_date": "2026-10-12"
   }
  ]
 }
