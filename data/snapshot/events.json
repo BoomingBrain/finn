@@ -1,6 +1,75 @@
 {
- "as_of": "2026-12-10T10:04:48.667823+05:30",
+ "as_of": "2026-12-11T01:21:32.477698+05:30",
  "events": [
+  {
+   "id": "ee43bba9787d25ffecf3339609f4e94bee0332d9",
+   "symbol": "TITAN",
+   "company": "Titan Company Limited",
+   "category": "fund_raise",
+   "tier": "notable",
+   "first_at": "2026-12-11T00:00:07+05:30",
+   "last_at": "2026-12-11T00:00:07+05:30",
+   "headline": "Redemption of Commercial Paper",
+   "summary": "Titan Company fully redeemed ₹2000 crore of Commercial Paper (ISIN INE280A14641) issued on 10th and 11th September 2026, with maturity…",
+   "results": null,
+   "profile": null,
+   "documents": [
+    {
+     "title": "Redemption of Commercial Paper",
+     "url": "https://nsearchives.nseindia.in/corporate/TITAN_10122026235956_SECPRedemption10122026.pdf",
+     "filed_at": "2026-12-11T00:00:07+05:30"
+    }
+   ],
+   "price_change_pct": null,
+   "volume_multiple": null,
+   "price_date": null
+  },
+  {
+   "id": "f9c63aedaa0888c2ab3c83b31f4a0c835ab05229",
+   "symbol": "ASIANPAINT",
+   "company": "Asian Paints Limited",
+   "category": "unclassified",
+   "tier": "routine",
+   "first_at": "2026-12-10T14:03:05+05:30",
+   "last_at": "2026-12-10T14:03:05+05:30",
+   "headline": "Find enclosed the communication pertaining to the ESG rating received by the Company from CFC Finlease Private Limited",
+   "summary": null,
+   "results": null,
+   "profile": null,
+   "documents": [
+    {
+     "title": "Find enclosed the communication pertaining to the ESG rating received by the Company from CFC Finlease Private Limited",
+     "url": "https://nsearchives.nseindia.in/corporate/ASIANPAINT_10122026140244_ESG_Rating_CFC_Finlease_Signed.pdf",
+     "filed_at": "2026-12-10T14:03:05+05:30"
+    }
+   ],
+   "price_change_pct": null,
+   "volume_multiple": null,
+   "price_date": null
+  },
+  {
+   "id": "6037cc76deb10f3fba16171c077e65d9433b6b65",
+   "symbol": "HDFCBANK",
+   "company": "HDFC Bank Limited",
+   "category": "unclassified",
+   "tier": "routine",
+   "first_at": "2026-12-10T12:10:10+05:30",
+   "last_at": "2026-12-10T12:10:10+05:30",
+   "headline": "Copy of Newspaper Publication",
+   "summary": null,
+   "results": null,
+   "profile": null,
+   "documents": [
+    {
+     "title": "Copy of Newspaper Publication",
+     "url": "https://nsearchives.nseindia.in/corporate/HDFCBANK3_10122026120952_SE_Intimation-_PB_advertisement.pdf",
+     "filed_at": "2026-12-10T12:10:10+05:30"
+    }
+   ],
+   "price_change_pct": null,
+   "volume_multiple": null,
+   "price_date": null
+  },
   {
    "id": "71486d689a2030e6ad1b298d646822f7a7cceca7",
    "symbol": "LT",

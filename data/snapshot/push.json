@@ -1,6 +1,60 @@
 {
- "as_of": "2026-12-10T10:04:48.667823+05:30",
+ "as_of": "2026-12-11T01:21:32.477698+05:30",
  "announcements": [
+  {
+   "announcement": {
+    "id": "ee43bba9787d25ffecf3339609f4e94bee0332d9",
+    "symbol": "TITAN",
+    "company": "Titan Company Limited",
+    "filed_at": "2026-12-11T00:00:07+05:30",
+    "subject": "Titan Company Limited has informed the Exchange about Redemption of Commercial Paper",
+    "body": "",
+    "attachment_url": "https://nsearchives.nseindia.in/corporate/TITAN_10122026235956_SECPRedemption10122026.pdf",
+    "raw_category": "General Updates",
+    "source": "nse"
+   },
+   "category": "fund_raise",
+   "tier": "notable",
+   "summary": "Titan Company fully redeemed ₹2000 crore of Commercial Paper (ISIN INE280A14641) issued on 10th and 11th September 2026, with maturity…",
+   "results": null,
+   "profile": null
+  },
+  {
+   "announcement": {
+    "id": "f9c63aedaa0888c2ab3c83b31f4a0c835ab05229",
+    "symbol": "ASIANPAINT",
+    "company": "Asian Paints Limited",
+    "filed_at": "2026-12-10T14:03:05+05:30",
+    "subject": "Find enclosed the communication pertaining to the ESG rating received by the Company from CFC Finlease Private Limited.",
+    "body": "",
+    "attachment_url": "https://nsearchives.nseindia.in/corporate/ASIANPAINT_10122026140244_ESG_Rating_CFC_Finlease_Signed.pdf",
+    "raw_category": "General Updates",
+    "source": "nse"
+   },
+   "category": "unclassified",
+   "tier": "routine",
+   "summary": null,
+   "results": null,
+   "profile": null
+  },
+  {
+   "announcement": {
+    "id": "6037cc76deb10f3fba16171c077e65d9433b6b65",
+    "symbol": "HDFCBANK",
+    "company": "HDFC Bank Limited",
+    "filed_at": "2026-12-10T12:10:10+05:30",
+    "subject": "HDFC Bank Limited has informed the Exchange about Copy of Newspaper Publication",
+    "body": "",
+    "attachment_url": "https://nsearchives.nseindia.in/corporate/HDFCBANK3_10122026120952_SE_Intimation-_PB_advertisement.pdf",
+    "raw_category": "Copy of Newspaper Publication",
+    "source": "nse"
+   },
+   "category": "unclassified",
+   "tier": "routine",
+   "summary": null,
+   "results": null,
+   "profile": null
+  },
   {
    "announcement": {
     "id": "d2a796f5ada2d4681d341cecfbfcc3b1973b68c6",

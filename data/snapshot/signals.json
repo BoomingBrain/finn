@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-10T10:04:48.667823+05:30",
+ "as_of": "2026-12-11T01:21:32.477698+05:30",
  "names": {
   "RELIANCE": "Reliance Industries",
   "HDFCBANK": "HDFC Bank",
@@ -1109,12 +1109,6 @@
   ],
   "BHARTIARTL": [
    {
-    "date": "2026-09-09",
-    "close": 1814.699951171875,
-    "change_pct": -1.59,
-    "volume_multiple": 0.82
-   },
-   {
     "date": "2026-09-10",
     "close": 1839.0,
     "change_pct": 1.34,
@@ -1467,6 +1461,12 @@
     "close": 2033.800048828125,
     "change_pct": -1.03,
     "volume_multiple": 0.92
+   },
+   {
+    "date": "2026-12-09",
+    "close": 2030.9000244140625,
+    "change_pct": -0.14,
+    "volume_multiple": 1.18
    }
   ],
   "ITC": [
@@ -2195,12 +2195,6 @@
   ],
   "SUNPHARMA": [
    {
-    "date": "2026-09-09",
-    "close": 1864.9000244140625,
-    "change_pct": -1.11,
-    "volume_multiple": 0.93
-   },
-   {
     "date": "2026-09-10",
     "close": 1861.0,
     "change_pct": -0.21,
@@ -2553,6 +2547,12 @@
     "close": 1920.0,
     "change_pct": 0.26,
     "volume_multiple": 0.8
+   },
+   {
+    "date": "2026-12-09",
+    "close": 1937.0999755859375,
+    "change_pct": 0.89,
+    "volume_multiple": 0.7
    }
   ],
   "TITAN": [
