@@ -1,6 +1,42 @@
 {
- "as_of": "2026-12-11T01:21:32.477698+05:30",
+ "as_of": "2026-12-11T12:18:19.908939+05:30",
  "announcements": [
+  {
+   "announcement": {
+    "id": "69d692148ad59bb585ce3979c16c48cf6aa8b9ea",
+    "symbol": "RELIANCE",
+    "company": "Reliance Industries Limited",
+    "filed_at": "2026-12-11T12:09:25+05:30",
+    "subject": "Reliance Industries Limited has informed the Exchange regarding a press release dated December 11, 2026, titled Gas Migration Dispute Settlement Agreement with RIL restores Govt. with principal and interest at current exchange rate .",
+    "body": "",
+    "attachment_url": "https://nsearchives.nseindia.in/corporate/kavinavora_11122026120916_SE_11122026MR_signed.pdf",
+    "raw_category": "Press Release",
+    "source": "nse"
+   },
+   "category": "press_release",
+   "tier": "notable",
+   "summary": "RIL and Govt. settled the KG-D6 gas migration dispute; RIL will pay ₹16,371 crore in two equal instalments (Dec 2026 & Apr 2027)…",
+   "results": null,
+   "profile": null
+  },
+  {
+   "announcement": {
+    "id": "da7e503aa95c494c72284aa09792e6bcc5cc414d",
+    "symbol": "RELIANCE",
+    "company": "Reliance Industries Limited",
+    "filed_at": "2026-12-11T11:57:20+05:30",
+    "subject": "Update to disclosure dated March 4, 2025 on the KG D6 Gas Migration Claims against RelianceIndustries Limited (RIL) by Government of India (GoI)",
+    "body": "",
+    "attachment_url": "https://nsearchives.nseindia.in/corporate/kavinavora_11122026115709_SE_11122026Reg30_signed.pdf",
+    "raw_category": "General Updates",
+    "source": "nse"
+   },
+   "category": "press_release",
+   "tier": "notable",
+   "summary": "RIL and GoI executed a settlement agreement for Rs. 16,371 crore covering 66.67% of RIL's share of the KG D6 Gas Migration Claims, payable…",
+   "results": null,
+   "profile": null
+  },
   {
    "announcement": {
     "id": "ee43bba9787d25ffecf3339609f4e94bee0332d9",
