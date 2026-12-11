@@ -1,6 +1,24 @@
 {
- "as_of": "2026-12-11T12:18:19.908939+05:30",
+ "as_of": "2026-12-11T15:53:49.151641+05:30",
  "announcements": [
+  {
+   "announcement": {
+    "id": "c82a755c822f55b5ad6740550971d07fa5dd580a",
+    "symbol": "ASIANPAINT",
+    "company": "Asian Paints Limited",
+    "filed_at": "2026-12-11T15:07:41+05:30",
+    "subject": "Asian Paints Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015",
+    "body": "",
+    "attachment_url": "https://nsearchives.nseindia.in/corporate/ASIANPAINT_11122026150725_SE_Intimation_Dec_2026.pdf",
+    "raw_category": "Trading Window",
+    "source": "nse"
+   },
+   "category": "unclassified",
+   "tier": "routine",
+   "summary": null,
+   "results": null,
+   "profile": null
+  },
   {
    "announcement": {
     "id": "69d692148ad59bb585ce3979c16c48cf6aa8b9ea",
