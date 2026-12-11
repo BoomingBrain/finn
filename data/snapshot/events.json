@@ -1,6 +1,126 @@
 {
- "as_of": "2026-12-11T15:53:49.151641+05:30",
+ "as_of": "2026-12-12T02:32:06.938089+05:30",
  "events": [
+  {
+   "id": "d96f0dc61fa8f15b1b9fe5f935d621cdeabdb756",
+   "symbol": "SUNPHARMA",
+   "company": "Sun Pharmaceutical Industries Limited",
+   "category": "press_release",
+   "tier": "notable",
+   "first_at": "2026-12-11T20:46:04+05:30",
+   "last_at": "2026-12-11T20:46:04+05:30",
+   "headline": "Update about Subsidiary Company",
+   "summary": "Sun Pharma America, Inc., a wholly-owned subsidiary, merged into and ceased to exist as a separate entity effective 11 December 2026.",
+   "results": null,
+   "profile": null,
+   "documents": [
+    {
+     "title": "Update about Subsidiary Company",
+     "url": "https://nsearchives.nseindia.in/corporate/SUNSEC_11122026204547_SE_Intimation_update_on_subsidiary_company.pdf",
+     "filed_at": "2026-12-11T20:46:04+05:30"
+    }
+   ],
+   "price_change_pct": null,
+   "volume_multiple": null,
+   "price_date": null
+  },
+  {
+   "id": "75b2dc59a9429b6e0eae6a6a14f2ca94e646b28a",
+   "symbol": "INFY",
+   "company": "Infosys Limited",
+   "category": "unclassified",
+   "tier": "routine",
+   "first_at": "2026-12-11T20:28:37+05:30",
+   "last_at": "2026-12-11T20:28:37+05:30",
+   "headline": "Copy of Newspaper Publication",
+   "summary": null,
+   "results": null,
+   "profile": null,
+   "documents": [
+    {
+     "title": "Copy of Newspaper Publication",
+     "url": "https://nsearchives.nseindia.in/corporate/Infosys_11122026202823_SE_Intimation_adv_in_newspaper__002_.pdf",
+     "filed_at": "2026-12-11T20:28:37+05:30"
+    }
+   ],
+   "price_change_pct": null,
+   "volume_multiple": null,
+   "price_date": null
+  },
+  {
+   "id": "eef251f8f4834b256e4ae58e9e43e953515140db",
+   "symbol": "SUNPHARMA",
+   "company": "Sun Pharmaceutical Industries Limited",
+   "category": "M&A",
+   "tier": "critical",
+   "first_at": "2026-12-11T19:17:48+05:30",
+   "last_at": "2026-12-11T19:17:48+05:30",
+   "headline": "Completion of Acquisition of Organon & Co",
+   "summary": "Sun Pharma completed its all-cash acquisition of Organon & Co. for $14.00 per share, making Organon a wholly owned subsidiary and creating…",
+   "results": null,
+   "profile": null,
+   "documents": [
+    {
+     "title": "Completion of Acquisition of Organon & Co",
+     "url": "https://nsearchives.nseindia.in/corporate/SUNSEC_11122026191730_Sun_Organon_Completion_SE_Intimation.pdf",
+     "filed_at": "2026-12-11T19:17:48+05:30"
+    }
+   ],
+   "price_change_pct": null,
+   "volume_multiple": null,
+   "price_date": null
+  },
+  {
+   "id": "ee43bba9787d25ffecf3339609f4e94bee0332d9",
+   "symbol": "TITAN",
+   "company": "Titan Company Limited",
+   "category": "fund_raise",
+   "tier": "notable",
+   "first_at": "2026-12-11T00:00:07+05:30",
+   "last_at": "2026-12-11T18:19:13+05:30",
+   "headline": "Redemption of Commercial Paper",
+   "summary": "Titan Company fully redeemed ₹2000 crore of Commercial Paper (ISIN INE280A14641) issued on 10th and 11th September 2026, with maturity…",
+   "results": null,
+   "profile": null,
+   "documents": [
+    {
+     "title": "Redemption of Commercial Paper",
+     "url": "https://nsearchives.nseindia.in/corporate/TITAN_10122026235956_SECPRedemption10122026.pdf",
+     "filed_at": "2026-12-11T00:00:07+05:30"
+    },
+    {
+     "title": "Issue of Listed, Unsecured, Rated, Redeemable Non-Convertible Debentures (NCDs) on private placement basis",
+     "url": "https://nsearchives.nseindia.in/corporate/TITAN_11122026181852_SE_intimation__NCD_11Dec2026.pdf",
+     "filed_at": "2026-12-11T18:19:13+05:30"
+    }
+   ],
+   "price_change_pct": null,
+   "volume_multiple": null,
+   "price_date": null
+  },
+  {
+   "id": "79c596e9e0a4744d7797056b1f0811d997fc9d13",
+   "symbol": "DMART",
+   "company": "Avenue Supermarts Limited",
+   "category": "fund_raise",
+   "tier": "notable",
+   "first_at": "2026-12-11T16:58:41+05:30",
+   "last_at": "2026-12-11T16:58:41+05:30",
+   "headline": "Repayment of Commercial Paper",
+   "summary": "Avenue Supermarts repaid 4,000 Commercial Papers (ISIN INE192R14402) at maturity on 11th December 2026, redeeming Rs. 200 Crores and…",
+   "results": null,
+   "profile": null,
+   "documents": [
+    {
+     "title": "Repayment of Commercial Paper",
+     "url": "https://nsearchives.nseindia.in/corporate/DMART_11122026165814_RedemptionofCP_11122026.pdf",
+     "filed_at": "2026-12-11T16:58:41+05:30"
+    }
+   ],
+   "price_change_pct": null,
+   "volume_multiple": null,
+   "price_date": null
+  },
   {
    "id": "f9c63aedaa0888c2ab3c83b31f4a0c835ab05229",
    "symbol": "ASIANPAINT",
@@ -51,29 +171,6 @@
      "title": "A press release dated December 11, 2026, titled Gas Migration Dispute Settlement Agreement with RIL restores Govt. with principal and interest at current exchange rate",
      "url": "https://nsearchives.nseindia.in/corporate/kavinavora_11122026120916_SE_11122026MR_signed.pdf",
      "filed_at": "2026-12-11T12:09:25+05:30"
-    }
-   ],
-   "price_change_pct": null,
-   "volume_multiple": null,
-   "price_date": null
-  },
-  {
-   "id": "ee43bba9787d25ffecf3339609f4e94bee0332d9",
-   "symbol": "TITAN",
-   "company": "Titan Company Limited",
-   "category": "fund_raise",
-   "tier": "notable",
-   "first_at": "2026-12-11T00:00:07+05:30",
-   "last_at": "2026-12-11T00:00:07+05:30",
-   "headline": "Redemption of Commercial Paper",
-   "summary": "Titan Company fully redeemed ₹2000 crore of Commercial Paper (ISIN INE280A14641) issued on 10th and 11th September 2026, with maturity…",
-   "results": null,
-   "profile": null,
-   "documents": [
-    {
-     "title": "Redemption of Commercial Paper",
-     "url": "https://nsearchives.nseindia.in/corporate/TITAN_10122026235956_SECPRedemption10122026.pdf",
-     "filed_at": "2026-12-11T00:00:07+05:30"
     }
    ],
    "price_change_pct": null,
@@ -8506,110 +8603,6 @@
     }
    ],
    "price_change_pct": 2.0,
-   "volume_multiple": 0.6,
-   "price_date": "2026-10-13"
-  },
-  {
-   "id": "024445089338e5e619e800761ac8b054864c4e60",
-   "symbol": "SUNPHARMA",
-   "company": "Sun Pharmaceutical Industries Limited",
-   "category": "management_change",
-   "tier": "critical",
-   "first_at": "2026-10-12T20:05:00+05:30",
-   "last_at": "2026-10-12T20:34:43+05:30",
-   "headline": "Resignation of Director of the Company",
-   "summary": null,
-   "results": null,
-   "profile": {
-    "name": "Mr. Gautam Doshi",
-    "role": "Non-Executive Independent Director",
-    "change": "resigned",
-    "effective_date": "12 October 2026",
-    "background": "",
-    "prior_roles": []
-   },
-   "documents": [
-    {
-     "title": "Resignation of Director of the Company",
-     "url": "https://nsearchives.nseindia.com/corporate/SUNSEC_12102026200413_BMOutcome12October2026.pdf",
-     "filed_at": "2026-10-12T20:05:00+05:30"
-    },
-    {
-     "title": "Resignation of Director/KMP/SMP",
-     "url": "https://nsearchives.nseindia.com/corporate/SUNPHARMA_ROID_100278_KMP_Doc.zip",
-     "filed_at": "2026-10-12T20:34:43+05:30"
-    }
-   ],
-   "price_change_pct": 0.6,
-   "volume_multiple": 0.7,
-   "price_date": "2026-10-13"
-  },
-  {
-   "id": "7c61f15ec7264fb8d35adcd057213e7b347b31ec",
-   "symbol": "SUNPHARMA",
-   "company": "Sun Pharmaceutical Industries Limited",
-   "category": "results",
-   "tier": "critical",
-   "first_at": "2026-10-12T19:57:07+05:30",
-   "last_at": "2026-10-12T19:57:07+05:30",
-   "headline": "Outcome of the Board Meeting held on 12 October 2026",
-   "summary": null,
-   "results": null,
-   "profile": null,
-   "documents": [
-    {
-     "title": "Outcome of the Board Meeting held on 12 October 2026",
-     "url": "https://nsearchives.nseindia.com/corporate/SUNSEC_12102026195625_BMOutcome12October2026.pdf",
-     "filed_at": "2026-10-12T19:57:07+05:30"
-    }
-   ],
-   "price_change_pct": 0.6,
-   "volume_multiple": 0.7,
-   "price_date": "2026-10-13"
-  },
-  {
-   "id": "0ad9fd672ba9ad77f8881d28cbd7df428afdedd2",
-   "symbol": "LT",
-   "company": "Larsen & Toubro Limited",
-   "category": "unclassified",
-   "tier": "routine",
-   "first_at": "2026-10-12T18:30:27+05:30",
-   "last_at": "2026-10-12T18:30:27+05:30",
-   "headline": "Certificate under SEBI (Depositories and Participants) Regulations, 2018",
-   "summary": null,
-   "results": null,
-   "profile": null,
-   "documents": [
-    {
-     "title": "Certificate under SEBI (Depositories and Participants) Regulations, 2018",
-     "url": "https://nsearchives.nseindia.com/corporate/PAM_12102026183004_Intimation745Sep2026.pdf",
-     "filed_at": "2026-10-12T18:30:27+05:30"
-    }
-   ],
-   "price_change_pct": 1.3,
-   "volume_multiple": 1.4,
-   "price_date": "2026-10-13"
-  },
-  {
-   "id": "65be8eed9e3670b406b065c3b2eca0fd299c2488",
-   "symbol": "DMART",
-   "company": "Avenue Supermarts Limited",
-   "category": "unclassified",
-   "tier": "routine",
-   "first_at": "2026-10-12T17:41:17+05:30",
-   "last_at": "2026-10-12T17:41:17+05:30",
-   "headline": "Copy of Newspaper Publication",
-   "summary": null,
-   "results": null,
-   "profile": null,
-   "documents": [
-    {
-     "title": "Copy of Newspaper Publication",
-     "url": "https://nsearchives.nseindia.com/corporate/DMART_12102026173747_ASLNewspaperADIntimation12102026.pdf",
-     "filed_at": "2026-10-12T17:41:17+05:30"
-    }
-   ],
-   "price_change_pct": 0.5,
    "volume_multiple": 0.6,
    "price_date": "2026-10-13"
   }

@@ -1,6 +1,96 @@
 {
- "as_of": "2026-12-11T15:53:49.151641+05:30",
+ "as_of": "2026-12-12T02:32:06.938089+05:30",
  "announcements": [
+  {
+   "announcement": {
+    "id": "d96f0dc61fa8f15b1b9fe5f935d621cdeabdb756",
+    "symbol": "SUNPHARMA",
+    "company": "Sun Pharmaceutical Industries Limited",
+    "filed_at": "2026-12-11T20:46:04+05:30",
+    "subject": "Update about Subsidiary Company",
+    "body": "",
+    "attachment_url": "https://nsearchives.nseindia.in/corporate/SUNSEC_11122026204547_SE_Intimation_update_on_subsidiary_company.pdf",
+    "raw_category": "General Updates",
+    "source": "nse"
+   },
+   "category": "press_release",
+   "tier": "notable",
+   "summary": "Sun Pharma America, Inc., a wholly-owned subsidiary, merged into and ceased to exist as a separate entity effective 11 December 2026.",
+   "results": null,
+   "profile": null
+  },
+  {
+   "announcement": {
+    "id": "75b2dc59a9429b6e0eae6a6a14f2ca94e646b28a",
+    "symbol": "INFY",
+    "company": "Infosys Limited",
+    "filed_at": "2026-12-11T20:28:37+05:30",
+    "subject": "Infosys Limited has informed the Exchange about Copy of Newspaper Publication",
+    "body": "",
+    "attachment_url": "https://nsearchives.nseindia.in/corporate/Infosys_11122026202823_SE_Intimation_adv_in_newspaper__002_.pdf",
+    "raw_category": "Copy of Newspaper Publication",
+    "source": "nse"
+   },
+   "category": "unclassified",
+   "tier": "routine",
+   "summary": null,
+   "results": null,
+   "profile": null
+  },
+  {
+   "announcement": {
+    "id": "eef251f8f4834b256e4ae58e9e43e953515140db",
+    "symbol": "SUNPHARMA",
+    "company": "Sun Pharmaceutical Industries Limited",
+    "filed_at": "2026-12-11T19:17:48+05:30",
+    "subject": "Completion of Acquisition of Organon & Co.",
+    "body": "",
+    "attachment_url": "https://nsearchives.nseindia.in/corporate/SUNSEC_11122026191730_Sun_Organon_Completion_SE_Intimation.pdf",
+    "raw_category": "General Updates",
+    "source": "nse"
+   },
+   "category": "M&A",
+   "tier": "critical",
+   "summary": "Sun Pharma completed its all-cash acquisition of Organon & Co. for $14.00 per share, making Organon a wholly owned subsidiary and creating…",
+   "results": null,
+   "profile": null
+  },
+  {
+   "announcement": {
+    "id": "6ec0c1cb18aa0cec3e35e76059b5066a7f590d54",
+    "symbol": "TITAN",
+    "company": "Titan Company Limited",
+    "filed_at": "2026-12-11T18:19:13+05:30",
+    "subject": "Titan Company Limited has informed the Exchange about Disclosure under Regulation 30 of SEBI (Listing Obligations & Disclosure Requirements) Regulations, 2015 - Issue of Listed, Unsecured, Rated, Redeemable Non-Convertible Debentures (NCDs) on private placement basis",
+    "body": "",
+    "attachment_url": "https://nsearchives.nseindia.in/corporate/TITAN_11122026181852_SE_intimation__NCD_11Dec2026.pdf",
+    "raw_category": "General Updates",
+    "source": "nse"
+   },
+   "category": "fund_raise",
+   "tier": "notable",
+   "summary": "Titan has issued 250,000 unsecured, AAA-rated NCDs on private placement, aggregating ₹2,500 crore across three series with 2-year and…",
+   "results": null,
+   "profile": null
+  },
+  {
+   "announcement": {
+    "id": "79c596e9e0a4744d7797056b1f0811d997fc9d13",
+    "symbol": "DMART",
+    "company": "Avenue Supermarts Limited",
+    "filed_at": "2026-12-11T16:58:41+05:30",
+    "subject": "Avenue Supermarts Limited has informed the Exchange about Repayment of Commercial Paper",
+    "body": "",
+    "attachment_url": "https://nsearchives.nseindia.in/corporate/DMART_11122026165814_RedemptionofCP_11122026.pdf",
+    "raw_category": "General Updates",
+    "source": "nse"
+   },
+   "category": "fund_raise",
+   "tier": "notable",
+   "summary": "Avenue Supermarts repaid 4,000 Commercial Papers (ISIN INE192R14402) at maturity on 11th December 2026, redeeming Rs. 200 Crores and…",
+   "results": null,
+   "profile": null
+  },
   {
    "announcement": {
     "id": "c82a755c822f55b5ad6740550971d07fa5dd580a",
@@ -8102,110 +8192,6 @@
     "body": "",
     "attachment_url": "https://nsearchives.nseindia.com/corporate/TITAN_13102026102335_SERegulation745.pdf",
     "raw_category": "Certificate under SEBI (Depositories and Participants) Regulations, 2018",
-    "source": "nse"
-   },
-   "category": "unclassified",
-   "tier": "routine",
-   "summary": null,
-   "results": null,
-   "profile": null
-  },
-  {
-   "announcement": {
-    "id": "e54f398c571e11962d8396a6a68eaccebb3ef4df",
-    "symbol": "SUNPHARMA",
-    "company": "Sun Pharmaceutical Industries Limited",
-    "filed_at": "2026-10-12T20:34:43+05:30",
-    "subject": "Sun Pharmaceutical Industries Limited has informed the Exchange about Resignation of Director/KMP/SMP",
-    "body": "",
-    "attachment_url": "https://nsearchives.nseindia.com/corporate/SUNPHARMA_ROID_100278_KMP_Doc.zip",
-    "raw_category": "Resignation of Director/KMP/SMP",
-    "source": "nse"
-   },
-   "category": "management_change",
-   "tier": "critical",
-   "summary": null,
-   "results": null,
-   "profile": {
-    "name": "Gautam Doshi",
-    "role": "Independent Director",
-    "change": "resigned",
-    "effective_date": "immediate effect",
-    "background": "",
-    "prior_roles": []
-   }
-  },
-  {
-   "announcement": {
-    "id": "024445089338e5e619e800761ac8b054864c4e60",
-    "symbol": "SUNPHARMA",
-    "company": "Sun Pharmaceutical Industries Limited",
-    "filed_at": "2026-10-12T20:05:00+05:30",
-    "subject": "Resignation of Director of the Company",
-    "body": "",
-    "attachment_url": "https://nsearchives.nseindia.com/corporate/SUNSEC_12102026200413_BMOutcome12October2026.pdf",
-    "raw_category": "Resignation",
-    "source": "nse"
-   },
-   "category": "management_change",
-   "tier": "critical",
-   "summary": null,
-   "results": null,
-   "profile": {
-    "name": "Mr. Gautam Doshi",
-    "role": "Non-Executive Independent Director",
-    "change": "resigned",
-    "effective_date": "12 October 2026",
-    "background": "",
-    "prior_roles": []
-   }
-  },
-  {
-   "announcement": {
-    "id": "7c61f15ec7264fb8d35adcd057213e7b347b31ec",
-    "symbol": "SUNPHARMA",
-    "company": "Sun Pharmaceutical Industries Limited",
-    "filed_at": "2026-10-12T19:57:07+05:30",
-    "subject": "Outcome of the Board Meeting held on 12 October 2026",
-    "body": "",
-    "attachment_url": "https://nsearchives.nseindia.com/corporate/SUNSEC_12102026195625_BMOutcome12October2026.pdf",
-    "raw_category": "Outcome of Board Meeting",
-    "source": "nse"
-   },
-   "category": "results",
-   "tier": "critical",
-   "summary": null,
-   "results": null,
-   "profile": null
-  },
-  {
-   "announcement": {
-    "id": "0ad9fd672ba9ad77f8881d28cbd7df428afdedd2",
-    "symbol": "LT",
-    "company": "Larsen & Toubro Limited",
-    "filed_at": "2026-10-12T18:30:27+05:30",
-    "subject": "Larsen & Toubro Limited has informed the Exchange about Certificate under SEBI (Depositories and Participants) Regulations, 2018",
-    "body": "",
-    "attachment_url": "https://nsearchives.nseindia.com/corporate/PAM_12102026183004_Intimation745Sep2026.pdf",
-    "raw_category": "Certificate under SEBI (Depositories and Participants) Regulations, 2018",
-    "source": "nse"
-   },
-   "category": "unclassified",
-   "tier": "routine",
-   "summary": null,
-   "results": null,
-   "profile": null
-  },
-  {
-   "announcement": {
-    "id": "65be8eed9e3670b406b065c3b2eca0fd299c2488",
-    "symbol": "DMART",
-    "company": "Avenue Supermarts Limited",
-    "filed_at": "2026-10-12T17:41:17+05:30",
-    "subject": "Avenue Supermarts Limited has informed the Exchange about Copy of Newspaper Publication",
-    "body": "",
-    "attachment_url": "https://nsearchives.nseindia.com/corporate/DMART_12102026173747_ASLNewspaperADIntimation12102026.pdf",
-    "raw_category": "Copy of Newspaper Publication",
     "source": "nse"
    },
    "category": "unclassified",
