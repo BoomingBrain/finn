@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-12T02:32:06.938089+05:30",
+ "as_of": "2026-12-12T12:15:48.056908+05:30",
  "events": [
   {
    "id": "d96f0dc61fa8f15b1b9fe5f935d621cdeabdb756",
@@ -8558,52 +8558,6 @@
    ],
    "price_change_pct": 4.1,
    "volume_multiple": 2.1,
-   "price_date": "2026-10-13"
-  },
-  {
-   "id": "f5bfe749da793c864fd0f67aaafcbfd191833acf",
-   "symbol": "BAJFINANCE",
-   "company": "Bajaj Finance Limited",
-   "category": "investor_meetings",
-   "tier": "routine",
-   "first_at": "2026-10-13T11:58:02+05:30",
-   "last_at": "2026-10-13T11:58:02+05:30",
-   "headline": "Schedule of Investor Meet",
-   "summary": null,
-   "results": null,
-   "profile": null,
-   "documents": [
-    {
-     "title": "Schedule of Investor Meet",
-     "url": "https://nsearchives.nseindia.com/corporate/BAJFINANCE_13102026115736_BSENSE_Intimation_Investor_meet_13102026.pdf",
-     "filed_at": "2026-10-13T11:58:02+05:30"
-    }
-   ],
-   "price_change_pct": 2.7,
-   "volume_multiple": 1.1,
-   "price_date": "2026-10-13"
-  },
-  {
-   "id": "ac9ee0cf5da92d4566e4f55902b5bbe8eee46fd7",
-   "symbol": "TITAN",
-   "company": "Titan Company Limited",
-   "category": "unclassified",
-   "tier": "routine",
-   "first_at": "2026-10-13T10:23:55+05:30",
-   "last_at": "2026-10-13T10:23:55+05:30",
-   "headline": "Certificate under SEBI (Depositories and Participants) Regulations, 2018",
-   "summary": null,
-   "results": null,
-   "profile": null,
-   "documents": [
-    {
-     "title": "Certificate under SEBI (Depositories and Participants) Regulations, 2018",
-     "url": "https://nsearchives.nseindia.com/corporate/TITAN_13102026102335_SERegulation745.pdf",
-     "filed_at": "2026-10-13T10:23:55+05:30"
-    }
-   ],
-   "price_change_pct": 2.0,
-   "volume_multiple": 0.6,
    "price_date": "2026-10-13"
   }
  ]
