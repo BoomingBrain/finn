@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-13T10:52:55.154399+05:30",
+ "as_of": "2026-12-14T05:24:43.460813+05:30",
  "events": [
   {
    "id": "d96f0dc61fa8f15b1b9fe5f935d621cdeabdb756",
@@ -7760,27 +7760,32 @@
    "price_date": "2026-10-19"
   },
   {
-   "id": "4a9ee1cf57a22b6eaa867a505ea77ef5423d803d",
+   "id": "5da3d772d1d4580caf7451da003e9a12ea044e10",
    "symbol": "PERSISTENT",
    "company": "Persistent Systems Limited",
    "category": "unclassified",
    "tier": "routine",
-   "first_at": "2026-10-16T22:33:53+05:30",
+   "first_at": "2026-10-15T16:51:43+05:30",
    "last_at": "2026-10-16T22:33:53+05:30",
-   "headline": "Copy of Newspaper Publication",
+   "headline": "General Updates",
    "summary": null,
    "results": null,
    "profile": null,
    "documents": [
+    {
+     "title": "General Updates",
+     "url": "https://nsearchives.nseindia.com/corporate/PERSISTENTUSER1_15102026165133_PSLSubmissionofFinancialsSeptember2026signed.pdf",
+     "filed_at": "2026-10-15T16:51:43+05:30"
+    },
     {
      "title": "Copy of Newspaper Publication",
      "url": "https://nsearchives.nseindia.com/corporate/PERSISTENTUSER1_16102026223342_PSLIntimationoftheNewspaper_clippingsigned.pdf",
      "filed_at": "2026-10-16T22:33:53+05:30"
     }
    ],
-   "price_change_pct": -0.9,
-   "volume_multiple": 2.1,
-   "price_date": "2026-10-19"
+   "price_change_pct": -1.7,
+   "volume_multiple": 4.4,
+   "price_date": "2026-10-16"
   },
   {
    "id": "d619901e48031e4cacf3835397a3186a1f218a20",
@@ -8147,34 +8152,6 @@
    "price_date": "2026-10-16"
   },
   {
-   "id": "1db41a994e78205356f818a241fdf23c8ba398b8",
-   "symbol": "PERSISTENT",
-   "company": "Persistent Systems Limited",
-   "category": "unclassified",
-   "tier": "routine",
-   "first_at": "2026-10-14T20:03:57+05:30",
-   "last_at": "2026-10-15T16:51:43+05:30",
-   "headline": "Certificate under SEBI (Depositories and Participants) Regulations, 2018",
-   "summary": null,
-   "results": null,
-   "profile": null,
-   "documents": [
-    {
-     "title": "Certificate under SEBI (Depositories and Participants) Regulations, 2018",
-     "url": "https://nsearchives.nseindia.com/corporate/PERSISTENTUSER1_14102026200315_PSLCertificateRegulation74ofSEBIDPReg2018Sd.pdf",
-     "filed_at": "2026-10-14T20:03:57+05:30"
-    },
-    {
-     "title": "General Updates",
-     "url": "https://nsearchives.nseindia.com/corporate/PERSISTENTUSER1_15102026165133_PSLSubmissionofFinancialsSeptember2026signed.pdf",
-     "filed_at": "2026-10-15T16:51:43+05:30"
-    }
-   ],
-   "price_change_pct": -1.0,
-   "volume_multiple": 2.9,
-   "price_date": "2026-10-15"
-  },
-  {
    "id": "d232f9c16dcf43de6e625be6fc9e4d168ee4b255",
    "symbol": "PERSISTENT",
    "company": "Persistent Systems Limited",
@@ -8314,126 +8291,6 @@
    "price_change_pct": -1.5,
    "volume_multiple": 1.8,
    "price_date": "2026-10-15"
-  },
-  {
-   "id": "701aca9e0acbf41b43e2743272c84d4bf9dd8663",
-   "symbol": "RELIANCE",
-   "company": "Reliance Industries Limited",
-   "category": "fund_raise",
-   "tier": "critical",
-   "first_at": "2026-10-14T18:35:12+05:30",
-   "last_at": "2026-10-14T20:12:49+05:30",
-   "headline": "Proposed Initial Public Offer of Jio Platforms Limited - filing of the Red Herring Prospectus",
-   "summary": "Jio Platforms filed its Red Herring Prospectus on Oct 14, 2026, for an IPO of up to 27 crore equity shares of Rs. 10 each, with 5%…",
-   "results": null,
-   "profile": null,
-   "documents": [
-    {
-     "title": "Proposed Initial Public Offer of Jio Platforms Limited - filing of the Red Herring Prospectus",
-     "url": "https://nsearchives.nseindia.com/corporate/kavinavora_14102026183404_RIL_SE14102026.pdf",
-     "filed_at": "2026-10-14T18:35:12+05:30"
-    },
-    {
-     "title": "Proposed Initial Public Offer of Jio Platforms Limited",
-     "url": "https://nsearchives.nseindia.com/corporate/kavinavora_14102026201111_RIL_SE_14102026_.pdf",
-     "filed_at": "2026-10-14T20:12:49+05:30"
-    }
-   ],
-   "price_change_pct": 3.4,
-   "volume_multiple": 1.8,
-   "price_date": "2026-10-15"
-  },
-  {
-   "id": "df5cc63ffc037356eee9c165ea5e8ab8c0606b66",
-   "symbol": "DIXON",
-   "company": "Dixon Technologies (India) Limited",
-   "category": "unclassified",
-   "tier": "routine",
-   "first_at": "2026-10-14T18:25:23+05:30",
-   "last_at": "2026-10-14T18:25:23+05:30",
-   "headline": "ESG Rating by Crisil ESG Ratings & Analystics Ltd",
-   "summary": null,
-   "results": null,
-   "profile": null,
-   "documents": [
-    {
-     "title": "ESG Rating by Crisil ESG Ratings & Analystics Ltd",
-     "url": "https://nsearchives.nseindia.com/corporate/DIXON_14102026182232_ESGRatingDisclousureCrisil14102026.pdf",
-     "filed_at": "2026-10-14T18:25:23+05:30"
-    }
-   ],
-   "price_change_pct": -1.2,
-   "volume_multiple": 1.2,
-   "price_date": "2026-10-15"
-  },
-  {
-   "id": "33e902e147f22ab9c5e5f08cc59b986ac5957165",
-   "symbol": "SUNPHARMA",
-   "company": "Sun Pharmaceutical Industries Limited",
-   "category": "unclassified",
-   "tier": "routine",
-   "first_at": "2026-10-14T17:38:55+05:30",
-   "last_at": "2026-10-14T17:38:55+05:30",
-   "headline": "Certificate under SEBI (Depositories and Participants) Regulations, 2018",
-   "summary": null,
-   "results": null,
-   "profile": null,
-   "documents": [
-    {
-     "title": "Certificate under SEBI (Depositories and Participants) Regulations, 2018",
-     "url": "https://nsearchives.nseindia.com/corporate/SUNSEC_14102026173741_SEintimationfor74signed.pdf",
-     "filed_at": "2026-10-14T17:38:55+05:30"
-    }
-   ],
-   "price_change_pct": 1.0,
-   "volume_multiple": 0.9,
-   "price_date": "2026-10-15"
-  },
-  {
-   "id": "dc7b20ea4b8f55d4aa1b42a36f47a4ab7332c2da",
-   "symbol": "BHARTIARTL",
-   "company": "Bharti Airtel Limited",
-   "category": "litigation",
-   "tier": "critical",
-   "first_at": "2026-10-14T16:05:04+05:30",
-   "last_at": "2026-10-14T16:05:04+05:30",
-   "headline": "Action(s) taken or orders passed",
-   "summary": "DoT imposed a penalty of Rs. 1.5 lakh on Bharti Airtel for alleged subscriber verification norm violations in July 2026 CAF Audit; company…",
-   "results": null,
-   "profile": null,
-   "documents": [
-    {
-     "title": "Action(s) taken or orders passed",
-     "url": "https://nsearchives.nseindia.com/corporate/BHARTIARTL_14102026160249_BhartiAirtelReg30disclosure.pdf",
-     "filed_at": "2026-10-14T16:05:04+05:30"
-    }
-   ],
-   "price_change_pct": 3.3,
-   "volume_multiple": 1.8,
-   "price_date": "2026-10-15"
-  },
-  {
-   "id": "53c3cbe6da2437e0075aed9cdadf8ca820a1aee4",
-   "symbol": "POLYCAB",
-   "company": "Polycab India Limited",
-   "category": "litigation",
-   "tier": "critical",
-   "first_at": "2026-10-14T11:22:27+05:30",
-   "last_at": "2026-10-14T11:22:27+05:30",
-   "headline": "Hon''ble NCLAT has granted the request for early listing and the appeal is now scheduled to be held on October 15, 2026",
-   "summary": "NCLAT granted Polycab's request for early listing; the Asier Metals appeal is now scheduled for October 15, 2026.",
-   "results": null,
-   "profile": null,
-   "documents": [
-    {
-     "title": "Hon''ble NCLAT has granted the request for early listing and the appeal is now scheduled to be held on October 15, 2026",
-     "url": "https://nsearchives.nseindia.com/corporate/POLYCAB_14102026112211_SEintimation14102026.pdf",
-     "filed_at": "2026-10-14T11:22:27+05:30"
-    }
-   ],
-   "price_change_pct": 0.5,
-   "volume_multiple": 2.7,
-   "price_date": "2026-10-14"
   }
  ]
 }
