@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-12T12:15:48.056908+05:30",
+ "as_of": "2026-12-13T10:52:55.154399+05:30",
  "events": [
   {
    "id": "d96f0dc61fa8f15b1b9fe5f935d621cdeabdb756",
@@ -94,9 +94,9 @@
      "filed_at": "2026-12-11T18:19:13+05:30"
     }
    ],
-   "price_change_pct": null,
-   "volume_multiple": null,
-   "price_date": null
+   "price_change_pct": -0.0,
+   "volume_multiple": 1.1,
+   "price_date": "2026-12-11"
   },
   {
    "id": "79c596e9e0a4744d7797056b1f0811d997fc9d13",
@@ -173,9 +173,9 @@
      "filed_at": "2026-12-11T12:09:25+05:30"
     }
    ],
-   "price_change_pct": null,
-   "volume_multiple": null,
-   "price_date": null
+   "price_change_pct": 0.5,
+   "volume_multiple": 0.8,
+   "price_date": "2026-12-11"
   },
   {
    "id": "6037cc76deb10f3fba16171c077e65d9433b6b65",
@@ -8413,23 +8413,18 @@
    "price_date": "2026-10-15"
   },
   {
-   "id": "17d0c1e0d59722c0ca047b71ed3ec3e0c11b64d8",
+   "id": "53c3cbe6da2437e0075aed9cdadf8ca820a1aee4",
    "symbol": "POLYCAB",
    "company": "Polycab India Limited",
    "category": "litigation",
    "tier": "critical",
-   "first_at": "2026-10-13T16:47:39+05:30",
+   "first_at": "2026-10-14T11:22:27+05:30",
    "last_at": "2026-10-14T11:22:27+05:30",
-   "headline": "A press release dated October 13, 2026, titled \"Press Release on NCLAT Order",
-   "summary": "NCLAT stayed and kept in abeyance the NCLT order admitting CIRP against Polycab for a ₹2.79 crore operational debt; appeal scheduled for…",
+   "headline": "Hon''ble NCLAT has granted the request for early listing and the appeal is now scheduled to be held on October 15, 2026",
+   "summary": "NCLAT granted Polycab's request for early listing; the Asier Metals appeal is now scheduled for October 15, 2026.",
    "results": null,
    "profile": null,
    "documents": [
-    {
-     "title": "A press release dated October 13, 2026, titled \"Press Release on NCLAT Order",
-     "url": "https://nsearchives.nseindia.com/corporate/POLYCAB_13102026164554_StockExchangeIntimation-Press_Release.pdf",
-     "filed_at": "2026-10-13T16:47:39+05:30"
-    },
     {
      "title": "Hon''ble NCLAT has granted the request for early listing and the appeal is now scheduled to be held on October 15, 2026",
      "url": "https://nsearchives.nseindia.com/corporate/POLYCAB_14102026112211_SEintimation14102026.pdf",
@@ -8439,126 +8434,6 @@
    "price_change_pct": 0.5,
    "volume_multiple": 2.7,
    "price_date": "2026-10-14"
-  },
-  {
-   "id": "79e84664ee3a66a0f0731af074b60f89d3051dea",
-   "symbol": "KPITTECH",
-   "company": "KPIT Technologies Limited",
-   "category": "unclassified",
-   "tier": "routine",
-   "first_at": "2026-10-13T21:09:13+05:30",
-   "last_at": "2026-10-13T21:20:01+05:30",
-   "headline": "Reconciliation of Share Capital Audit for the quarter ended September 30, 2026",
-   "summary": null,
-   "results": null,
-   "profile": null,
-   "documents": [
-    {
-     "title": "Reconciliation of Share Capital Audit for the quarter ended September 30, 2026",
-     "url": "https://nsearchives.nseindia.com/corporate/KPITTECH_13102026210844_CoveringletterSept26Reg76_signed.pdf",
-     "filed_at": "2026-10-13T21:09:13+05:30"
-    },
-    {
-     "title": "The Certificate under Regulation 74(5) of the SEBI (Depositories and Participants) Regulations, 2018 for the quarter ended September 30, 2026",
-     "url": "https://nsearchives.nseindia.com/corporate/KPITTECH_13102026211938_Reg745Sept302026signed.pdf",
-     "filed_at": "2026-10-13T21:20:01+05:30"
-    }
-   ],
-   "price_change_pct": 2.0,
-   "volume_multiple": 2.5,
-   "price_date": "2026-10-14"
-  },
-  {
-   "id": "936a9f6f95190dd38f417dde90241edf48dc699b",
-   "symbol": "SUNPHARMA",
-   "company": "Sun Pharmaceutical Industries Limited",
-   "category": "credit_rating",
-   "tier": "notable",
-   "first_at": "2026-10-13T17:54:34+05:30",
-   "last_at": "2026-10-13T17:54:34+05:30",
-   "headline": "Credit Rating",
-   "summary": "CRISIL and ICRA assigned AAA/Stable ratings to Sun Pharma's proposed NCD programme and reaffirmed existing ratings, citing strong…",
-   "results": null,
-   "profile": null,
-   "documents": [
-    {
-     "title": "Credit Rating",
-     "url": "https://nsearchives.nseindia.com/corporate/SUNSEC_13102026175414_Intimation_to_SE_-_NCDs_Credit_Ratings.pdf",
-     "filed_at": "2026-10-13T17:54:34+05:30"
-    }
-   ],
-   "price_change_pct": -1.4,
-   "volume_multiple": 1.1,
-   "price_date": "2026-10-14"
-  },
-  {
-   "id": "03249cc89f1f0d93b493d52b1d78d2c104eb8ad0",
-   "symbol": "HDFCBANK",
-   "company": "HDFC Bank Limited",
-   "category": "investor_meetings",
-   "tier": "routine",
-   "first_at": "2026-10-13T16:19:52+05:30",
-   "last_at": "2026-10-13T16:19:52+05:30",
-   "headline": "Schedule of meet",
-   "summary": null,
-   "results": null,
-   "profile": null,
-   "documents": [
-    {
-     "title": "Schedule of meet",
-     "url": "https://nsearchives.nseindia.com/corporate/HDFCBANK3_13102026161935_SE_Intimation_-_Earnings_call.pdf",
-     "filed_at": "2026-10-13T16:19:52+05:30"
-    }
-   ],
-   "price_change_pct": -0.5,
-   "volume_multiple": 0.8,
-   "price_date": "2026-10-14"
-  },
-  {
-   "id": "d0d0172413bb5319a98904fd841f462f33062ad9",
-   "symbol": "PERSISTENT",
-   "company": "Persistent Systems Limited",
-   "category": "press_release",
-   "tier": "notable",
-   "first_at": "2026-10-13T14:55:44+05:30",
-   "last_at": "2026-10-13T14:55:44+05:30",
-   "headline": "A press release dated October 13, 2026, titled \"Persistent Opens Third Hyderabad Facility to Strengthen AI and Modernization Delivery",
-   "summary": "Persistent Systems opened its third Hyderabad facility at Phoenix Equinox in Gachibowli to strengthen AI and modernization delivery for…",
-   "results": null,
-   "profile": null,
-   "documents": [
-    {
-     "title": "A press release dated October 13, 2026, titled \"Persistent Opens Third Hyderabad Facility to Strengthen AI and Modernization Delivery",
-     "url": "https://nsearchives.nseindia.com/corporate/PERSISTENTUSER1_13102026145534_PSLPressRelease13102026Sd.pdf",
-     "filed_at": "2026-10-13T14:55:44+05:30"
-    }
-   ],
-   "price_change_pct": 3.5,
-   "volume_multiple": 2.4,
-   "price_date": "2026-10-13"
-  },
-  {
-   "id": "d64acf23edfd338dde738598bb1302ca1fff77e4",
-   "symbol": "INFY",
-   "company": "Infosys Limited",
-   "category": "press_release",
-   "tier": "notable",
-   "first_at": "2026-10-13T12:26:48+05:30",
-   "last_at": "2026-10-13T12:26:48+05:30",
-   "headline": "Infosys Foundation Enables Over 2.5 Lakh Job Offers Across India Through Infosys Springboard Livelihood Program",
-   "summary": "Infosys Foundation's Springboard Livelihood Program has enabled over 2.5 lakh job offers across India, marking the halfway point toward…",
-   "results": null,
-   "profile": null,
-   "documents": [
-    {
-     "title": "Infosys Foundation Enables Over 2.5 Lakh Job Offers Across India Through Infosys Springboard Livelihood Program",
-     "url": "https://nsearchives.nseindia.com/corporate/Infosys_13102026122634_PR_13102026.pdf",
-     "filed_at": "2026-10-13T12:26:48+05:30"
-    }
-   ],
-   "price_change_pct": 4.1,
-   "volume_multiple": 2.1,
-   "price_date": "2026-10-13"
   }
  ]
 }
