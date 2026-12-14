@@ -1,6 +1,155 @@
 {
- "as_of": "2026-12-14T10:06:03.626251+05:30",
+ "as_of": "2026-12-15T02:38:55.655569+05:30",
  "events": [
+  {
+   "id": "f2692e70ce6f2892555557246160b4dbda8d2ab1",
+   "symbol": "TITAN",
+   "company": "Titan Company Limited",
+   "category": "fund_raise",
+   "tier": "notable",
+   "first_at": "2026-12-14T20:08:59+05:30",
+   "last_at": "2026-12-14T20:08:59+05:30",
+   "headline": "Allotment of Non-Convertible Debentures on Private Placement basis",
+   "summary": "Titan allotted 2.275 lakh NCDs worth Rs. 2,275 crore in three series with 8.23%-8.33% coupons and 24-36 month tenures.",
+   "results": null,
+   "profile": null,
+   "documents": [
+    {
+     "title": "Allotment of Non-Convertible Debentures on Private Placement basis",
+     "url": "https://nsearchives.nseindia.in/corporate/Titan002_14122026200842_SEallotint.pdf",
+     "filed_at": "2026-12-14T20:08:59+05:30"
+    }
+   ],
+   "price_change_pct": null,
+   "volume_multiple": null,
+   "price_date": null
+  },
+  {
+   "id": "1e8ed0624aa41e0a8e87fdd0b469496832db6bf8",
+   "symbol": "LT",
+   "company": "Larsen & Toubro Limited",
+   "category": "M&A",
+   "tier": "critical",
+   "first_at": "2026-12-14T20:08:16+05:30",
+   "last_at": "2026-12-14T20:08:16+05:30",
+   "headline": "Execution of Shareholders Agreement and Share Subscription Agreement by Vyoma.AI Limited and its subsidiary, LTN Compute Private Limited, with NVIDIA Corporation and allotment of shares subscribed",
+   "summary": "Vyoma and LTN Compute signed Shareholders and Subscription Agreements with NVIDIA; NVIDIA invested ₹218.60 Cr for 14.04% stake in LTN…",
+   "results": null,
+   "profile": null,
+   "documents": [
+    {
+     "title": "Execution of Shareholders Agreement and Share Subscription Agreement by Vyoma.AI Limited and its subsidiary, LTN Compute Private Limited, with NVIDIA Corporation and allotment of shares subscribed",
+     "url": "https://nsearchives.nseindia.in/corporate/AB_14122026200800_SEIntimation_Saleofdisposal_LTNCPL.pdf",
+     "filed_at": "2026-12-14T20:08:16+05:30"
+    }
+   ],
+   "price_change_pct": null,
+   "volume_multiple": null,
+   "price_date": null
+  },
+  {
+   "id": "0163d94bd54bf7ea5d38a9bfd0d64852a6049f98",
+   "symbol": "HDFCBANK",
+   "company": "HDFC Bank Limited",
+   "category": "management_change",
+   "tier": "critical",
+   "first_at": "2026-12-14T20:06:30+05:30",
+   "last_at": "2026-12-14T20:06:30+05:30",
+   "headline": "Change in Management",
+   "summary": null,
+   "results": null,
+   "profile": {
+    "name": "N. Srinivasan",
+    "role": "Group Head – Operations, ATM and Administration",
+    "change": "appointed",
+    "effective_date": "January 1, 2027",
+    "background": "Group Head – Lending Operations & Transaction Banking Operations at HDFC Bank since 1996; pioneered transformative projects in digitization and operational risk management; played a pivotal role in large-scale initiatives and industry-first innovations in digital lending.",
+    "prior_roles": [
+     "Group Head – Lending Operations & Transaction Banking Operations",
+     "Relationship Manager",
+     "set up retail assets operations"
+    ]
+   },
+   "documents": [
+    {
+     "title": "Change in Management",
+     "url": "https://nsearchives.nseindia.in/corporate/HDFCBANK3_14122026200527_SE_Intimation-_N_Srinivasan.pdf",
+     "filed_at": "2026-12-14T20:06:30+05:30"
+    }
+   ],
+   "price_change_pct": null,
+   "volume_multiple": null,
+   "price_date": null
+  },
+  {
+   "id": "ca39e8f2a1ba98b1847cb16918d196db90f62e26",
+   "symbol": "HDFCBANK",
+   "company": "HDFC Bank Limited",
+   "category": "unclassified",
+   "tier": "routine",
+   "first_at": "2026-12-14T19:52:08+05:30",
+   "last_at": "2026-12-14T19:52:08+05:30",
+   "headline": "Grant Of Stock Options And Restricted Stock Units Under ESOP/RSU Scheme",
+   "summary": null,
+   "results": null,
+   "profile": null,
+   "documents": [
+    {
+     "title": "Grant Of Stock Options And Restricted Stock Units Under ESOP/RSU Scheme",
+     "url": "https://nsearchives.nseindia.in/corporate/HDFCBANK3_14122026194937_SE_Intimation-ESOP_grant.pdf",
+     "filed_at": "2026-12-14T19:52:08+05:30"
+    }
+   ],
+   "price_change_pct": null,
+   "volume_multiple": null,
+   "price_date": null
+  },
+  {
+   "id": "1047f41ea9d9222242ee25718e830872d756ff52",
+   "symbol": "ITC",
+   "company": "ITC Limited",
+   "category": "M&A",
+   "tier": "critical",
+   "first_at": "2026-12-14T19:05:31+05:30",
+   "last_at": "2026-12-14T19:05:31+05:30",
+   "headline": "Strategic combination of ITC Infotech India Limited and Happiest Minds Technologies Limited Update",
+   "summary": "ITC Infotech India Limited, a wholly owned subsidiary of ITC Limited, acquired 1.675 crore equity shares (11% stake) of Happiest Minds…",
+   "results": null,
+   "profile": null,
+   "documents": [
+    {
+     "title": "Strategic combination of ITC Infotech India Limited and Happiest Minds Technologies Limited Update",
+     "url": "https://nsearchives.nseindia.in/corporate/ITC_14122026184925_SE_HMTL_.pdf",
+     "filed_at": "2026-12-14T19:05:31+05:30"
+    }
+   ],
+   "price_change_pct": null,
+   "volume_multiple": null,
+   "price_date": null
+  },
+  {
+   "id": "c664e5bfc5b700d61418e0da1609d5a969809e07",
+   "symbol": "LT",
+   "company": "Larsen & Toubro Limited",
+   "category": "credit_rating",
+   "tier": "notable",
+   "first_at": "2026-12-14T13:29:42+05:30",
+   "last_at": "2026-12-14T13:29:42+05:30",
+   "headline": "Credit Rating- New",
+   "summary": "L&T received an ESG rating of 69, Grade B (Good category) from CFC Finlease Private Limited on December 12, 2026.",
+   "results": null,
+   "profile": null,
+   "documents": [
+    {
+     "title": "Credit Rating- New",
+     "url": "https://nsearchives.nseindia.in/corporate/AB_14122026132556_ESGRatingIntimtion14122026.pdf",
+     "filed_at": "2026-12-14T13:29:42+05:30"
+    }
+   ],
+   "price_change_pct": null,
+   "volume_multiple": null,
+   "price_date": null
+  },
   {
    "id": "d96f0dc61fa8f15b1b9fe5f935d621cdeabdb756",
    "symbol": "SUNPHARMA",
@@ -7621,18 +7770,23 @@
    "price_date": "2026-10-19"
   },
   {
-   "id": "e1ce7c0f468c1f46665646386c715aba7d61ee9f",
+   "id": "d22bc51fa9cb1f6f5805a8f25089f818112a12fc",
    "symbol": "RELIANCE",
    "company": "Reliance Industries Limited",
    "category": "unclassified",
    "tier": "routine",
-   "first_at": "2026-10-17T19:32:52+05:30",
+   "first_at": "2026-10-16T20:58:26+05:30",
    "last_at": "2026-10-17T19:32:52+05:30",
-   "headline": "The newspaper clippings of the advertisement on the captioned subject published today are enclosed",
+   "headline": "Newspaper Clippings Proposed Initial Public Offer of Jio Platforms Limited - Reservation for eligible RIL shareholders",
    "summary": null,
    "results": null,
    "profile": null,
    "documents": [
+    {
+     "title": "Newspaper Clippings Proposed Initial Public Offer of Jio Platforms Limited - Reservation for eligible RIL shareholders",
+     "url": "https://nsearchives.nseindia.com/corporate/kavinavora_16102026205736_RILSELetter_16102026.pdf",
+     "filed_at": "2026-10-16T20:58:26+05:30"
+    },
     {
      "title": "The newspaper clippings of the advertisement on the captioned subject published today are enclosed",
      "url": "https://nsearchives.nseindia.com/corporate/PVIVINMA_17102026193113_RIL_SE_171026.pdf",
@@ -7760,60 +7914,27 @@
    "price_date": "2026-10-19"
   },
   {
-   "id": "5da3d772d1d4580caf7451da003e9a12ea044e10",
+   "id": "4a9ee1cf57a22b6eaa867a505ea77ef5423d803d",
    "symbol": "PERSISTENT",
    "company": "Persistent Systems Limited",
    "category": "unclassified",
    "tier": "routine",
-   "first_at": "2026-10-15T16:51:43+05:30",
+   "first_at": "2026-10-16T22:33:53+05:30",
    "last_at": "2026-10-16T22:33:53+05:30",
-   "headline": "General Updates",
+   "headline": "Copy of Newspaper Publication",
    "summary": null,
    "results": null,
    "profile": null,
    "documents": [
-    {
-     "title": "General Updates",
-     "url": "https://nsearchives.nseindia.com/corporate/PERSISTENTUSER1_15102026165133_PSLSubmissionofFinancialsSeptember2026signed.pdf",
-     "filed_at": "2026-10-15T16:51:43+05:30"
-    },
     {
      "title": "Copy of Newspaper Publication",
      "url": "https://nsearchives.nseindia.com/corporate/PERSISTENTUSER1_16102026223342_PSLIntimationoftheNewspaper_clippingsigned.pdf",
      "filed_at": "2026-10-16T22:33:53+05:30"
     }
    ],
-   "price_change_pct": -1.7,
-   "volume_multiple": 4.4,
-   "price_date": "2026-10-16"
-  },
-  {
-   "id": "d619901e48031e4cacf3835397a3186a1f218a20",
-   "symbol": "RELIANCE",
-   "company": "Reliance Industries Limited",
-   "category": "unclassified",
-   "tier": "routine",
-   "first_at": "2026-10-15T18:06:36+05:30",
-   "last_at": "2026-10-16T20:58:26+05:30",
-   "headline": "Newspaper clippings Special Window for transfer and dematerialisation (demat) of physical sharesThe newspaper clippings of the advertisement on the captioned subject published today i.e., October 15, 2026 in the newspapers viz. The Indian Express (English), Financial Express (English), Loksatta (Marathi) and Jansatta (Hindi) are enclosed for information and records",
-   "summary": null,
-   "results": null,
-   "profile": null,
-   "documents": [
-    {
-     "title": "Newspaper clippings Special Window for transfer and dematerialisation (demat) of physical sharesThe newspaper clippings of the advertisement on the captioned subject published today i.e., October 15, 2026 in the newspapers viz. The Indian Express (English), Financial Express (English), Loksatta (Marathi) and Jansatta (Hindi) are enclosed for information and records",
-     "url": "https://nsearchives.nseindia.com/corporate/PVIVINMA_15102026180155_RILSpecialWindowAdvt.pdf",
-     "filed_at": "2026-10-15T18:06:36+05:30"
-    },
-    {
-     "title": "Newspaper Clippings Proposed Initial Public Offer of Jio Platforms Limited - Reservation for eligible RIL shareholders",
-     "url": "https://nsearchives.nseindia.com/corporate/kavinavora_16102026205736_RILSELetter_16102026.pdf",
-     "filed_at": "2026-10-16T20:58:26+05:30"
-    }
-   ],
-   "price_change_pct": -0.3,
-   "volume_multiple": 1.2,
-   "price_date": "2026-10-16"
+   "price_change_pct": -0.9,
+   "volume_multiple": 2.1,
+   "price_date": "2026-10-19"
   },
   {
    "id": "db890b644cfd723044edb46ee4f1791bfe0ec68c",
@@ -7952,345 +8073,6 @@
    "price_change_pct": 0.1,
    "volume_multiple": 1.2,
    "price_date": "2026-10-16"
-  },
-  {
-   "id": "48ca5dd90ec225bd82a3c1fe627d5391075e3e57",
-   "symbol": "ASIANPAINT",
-   "company": "Asian Paints Limited",
-   "category": "unclassified",
-   "tier": "routine",
-   "first_at": "2026-10-15T22:59:03+05:30",
-   "last_at": "2026-10-15T22:59:03+05:30",
-   "headline": "Please find enclosed herewith the Certificate received from MUFG Intime India Private Limited (formerly Link Intime India Private Limited), Company s Registrar and Share Transfer Agent for the quarter ended 30th September 2026 certifying compliance with Regulation 74(5) of the SEBI (Depositories and Participants) Regulations, 2018",
-   "summary": null,
-   "results": null,
-   "profile": null,
-   "documents": [
-    {
-     "title": "Please find enclosed herewith the Certificate received from MUFG Intime India Private Limited (formerly Link Intime India Private Limited), Company s Registrar and Share Transfer Agent for the quarter ended 30th September 2026 certifying compliance with Regulation 74(5) of the SEBI (Depositories and Participants) Regulations, 2018",
-     "url": "https://nsearchives.nseindia.com/corporate/ASIANPAINT_15102026225755_Regulation74DPRegulations30092026signed.pdf",
-     "filed_at": "2026-10-15T22:59:03+05:30"
-    }
-   ],
-   "price_change_pct": -0.8,
-   "volume_multiple": 1.7,
-   "price_date": "2026-10-16"
-  },
-  {
-   "id": "dd88e852aef4717597651e7eada25cf2bb36448b",
-   "symbol": "PERSISTENT",
-   "company": "Persistent Systems Limited",
-   "category": "investor_meetings",
-   "tier": "routine",
-   "first_at": "2026-10-15T16:06:03+05:30",
-   "last_at": "2026-10-15T21:19:19+05:30",
-   "headline": "Investor Presentation",
-   "summary": null,
-   "results": null,
-   "profile": null,
-   "documents": [
-    {
-     "title": "Investor Presentation",
-     "url": "https://nsearchives.nseindia.com/corporate/PERSISTENTUSER1_15102026160546_PSLFactSheetQ2FY27160Sd.pdf",
-     "filed_at": "2026-10-15T16:06:03+05:30"
-    },
-    {
-     "title": "Presentation",
-     "url": "https://nsearchives.nseindia.com/corporate/PERSISTENTUSER1_15102026211842_PSLOutcomeofInvestorAnalystCallOctober152026Sd.pdf",
-     "filed_at": "2026-10-15T21:19:19+05:30"
-    }
-   ],
-   "price_change_pct": -1.7,
-   "volume_multiple": 4.4,
-   "price_date": "2026-10-16"
-  },
-  {
-   "id": "5230f1fb0f4b4113309e7986d54c91ddbb77098c",
-   "symbol": "POLYCAB",
-   "company": "Polycab India Limited",
-   "category": "earnings_call",
-   "tier": "routine",
-   "first_at": "2026-10-15T20:50:13+05:30",
-   "last_at": "2026-10-15T20:50:13+05:30",
-   "headline": "Link of Recording",
-   "summary": null,
-   "results": null,
-   "profile": null,
-   "documents": [
-    {
-     "title": "Link of Recording",
-     "url": "https://nsearchives.nseindia.com/corporate/POLYCAB_15102026204957_Audio_Recording_of_Earnings_Call.pdf",
-     "filed_at": "2026-10-15T20:50:13+05:30"
-    }
-   ],
-   "price_change_pct": 0.1,
-   "volume_multiple": 1.2,
-   "price_date": "2026-10-16"
-  },
-  {
-   "id": "5991dcb44b16f02c0ada22ba71fcc305cf4edb61",
-   "symbol": "IRCTC",
-   "company": "Indian Railway Catering And Tourism Corporation Limited",
-   "category": "press_release",
-   "tier": "notable",
-   "first_at": "2026-10-15T19:41:53+05:30",
-   "last_at": "2026-10-15T19:41:53+05:30",
-   "headline": "A press release dated October 15, 2026, titled \"IRCTC Partners with Quality Council of India (QCI) for Digital, Third-Party Food Safety and Hygiene Audit",
-   "summary": "IRCTC signed an MoU with Quality Council of India on Oct 15, 2026, to launch a digital, third-party food safety and hygiene audit across…",
-   "results": null,
-   "profile": null,
-   "documents": [
-    {
-     "title": "A press release dated October 15, 2026, titled \"IRCTC Partners with Quality Council of India (QCI) for Digital, Third-Party Food Safety and Hygiene Audit",
-     "url": "https://nsearchives.nseindia.com/corporate/IRCTC_15102026194146_STXintimationpressrelease.pdf",
-     "filed_at": "2026-10-15T19:41:53+05:30"
-    }
-   ],
-   "price_change_pct": -0.6,
-   "volume_multiple": 1.5,
-   "price_date": "2026-10-16"
-  },
-  {
-   "id": "940e6b85cae349ed6c5a60f2ac06b216cc5b9cd9",
-   "symbol": "IRCTC",
-   "company": "Indian Railway Catering And Tourism Corporation Limited",
-   "category": "unclassified",
-   "tier": "routine",
-   "first_at": "2026-10-15T19:31:28+05:30",
-   "last_at": "2026-10-15T19:31:28+05:30",
-   "headline": "General Updates",
-   "summary": null,
-   "results": null,
-   "profile": null,
-   "documents": [
-    {
-     "title": "General Updates",
-     "url": "https://nsearchives.nseindia.com/corporate/IRCTC_15102026193117_GSTATcaseReply.pdf",
-     "filed_at": "2026-10-15T19:31:28+05:30"
-    }
-   ],
-   "price_change_pct": -0.6,
-   "volume_multiple": 1.5,
-   "price_date": "2026-10-16"
-  },
-  {
-   "id": "6845d9c77b597ec2178cd299e4ec97759bbd5170",
-   "symbol": "ITC",
-   "company": "ITC Limited",
-   "category": "unclassified",
-   "tier": "routine",
-   "first_at": "2026-10-15T19:20:08+05:30",
-   "last_at": "2026-10-15T19:20:08+05:30",
-   "headline": "Allotment of 1395500 Shares",
-   "summary": null,
-   "results": null,
-   "profile": null,
-   "documents": [
-    {
-     "title": "Allotment of 1395500 Shares",
-     "url": "https://nsearchives.nseindia.com/corporate/ITC_15102026192000_SE.pdf",
-     "filed_at": "2026-10-15T19:20:08+05:30"
-    }
-   ],
-   "price_change_pct": -0.2,
-   "volume_multiple": 0.7,
-   "price_date": "2026-10-16"
-  },
-  {
-   "id": "322852a3e4bc2b2ed6cf9561c7946f15c26ebe27",
-   "symbol": "SUNPHARMA",
-   "company": "Sun Pharmaceutical Industries Limited",
-   "category": "investor_meetings",
-   "tier": "routine",
-   "first_at": "2026-10-15T18:18:52+05:30",
-   "last_at": "2026-10-15T18:18:52+05:30",
-   "headline": "Schedule of meet",
-   "summary": null,
-   "results": null,
-   "profile": null,
-   "documents": [
-    {
-     "title": "Schedule of meet",
-     "url": "https://nsearchives.nseindia.com/corporate/SUNPHARMA456_15102026181814_IntimationSE20261015_Q2FY27_Earnings_Call_Signed.pdf",
-     "filed_at": "2026-10-15T18:18:52+05:30"
-    }
-   ],
-   "price_change_pct": -0.3,
-   "volume_multiple": 0.9,
-   "price_date": "2026-10-16"
-  },
-  {
-   "id": "cfd7185eb727078e807de17fde7cef75d2c81d89",
-   "symbol": "IRCTC",
-   "company": "Indian Railway Catering And Tourism Corporation Limited",
-   "category": "management_change",
-   "tier": "critical",
-   "first_at": "2026-10-15T17:24:12+05:30",
-   "last_at": "2026-10-15T17:24:12+05:30",
-   "headline": "Change in Management",
-   "summary": null,
-   "results": null,
-   "profile": {
-    "name": "Shri Raj Kumar Verma",
-    "role": "Group General Manager",
-    "change": "appointed",
-    "effective_date": "15.10.2026",
-    "background": "Officer of Indian Railway Service of Mechanical Engineers (IRSME) of 2008 Batch with approx. 18 years of experience with Indian Railways.",
-    "prior_roles": [
-     "Sr.DME/O&F/Agra, North Central Railway"
-    ]
-   },
-   "documents": [
-    {
-     "title": "Change in Management",
-     "url": "https://nsearchives.nseindia.com/corporate/IRCTC_15102026172401_STXintimationregappointmentRajKumarVerma.pdf",
-     "filed_at": "2026-10-15T17:24:12+05:30"
-    }
-   ],
-   "price_change_pct": -0.6,
-   "volume_multiple": 1.5,
-   "price_date": "2026-10-16"
-  },
-  {
-   "id": "d232f9c16dcf43de6e625be6fc9e4d168ee4b255",
-   "symbol": "PERSISTENT",
-   "company": "Persistent Systems Limited",
-   "category": "results",
-   "tier": "critical",
-   "first_at": "2026-10-15T15:56:36+05:30",
-   "last_at": "2026-10-15T16:12:31+05:30",
-   "headline": "Outcome of the Board Meeting",
-   "summary": null,
-   "results": {
-    "status": "ok",
-    "layout": "corporate",
-    "basis": "consolidated",
-    "period_end": "2026-09-30",
-    "metrics": {
-     "Revenue": {
-      "current": 4663.9,
-      "prev_q": 4303.23,
-      "year_ago": 3580.72,
-      "qoq_pct": 8.4,
-      "yoy_pct": 30.3
-     },
-     "PBT": {
-      "current": 453.68,
-      "prev_q": 623.1,
-      "year_ago": 616.83,
-      "qoq_pct": -27.2,
-      "yoy_pct": -26.4
-     },
-     "PAT": {
-      "current": 351.51,
-      "prev_q": 483.04,
-      "year_ago": 471.47,
-      "qoq_pct": -27.2,
-      "yoy_pct": -25.4
-     }
-    },
-    "not_applicable": [],
-    "missing": [
-     "EBITDA"
-    ],
-    "verified": true,
-    "mismatches": [],
-    "unit": "₹ Cr"
-   },
-   "profile": null,
-   "documents": [
-    {
-     "title": "Outcome of the Board Meeting",
-     "url": "https://nsearchives.nseindia.com/corporate/PERSISTENTUSER1_15102026155331_PSLBMOutcomeOctober152026159signed.pdf",
-     "filed_at": "2026-10-15T15:56:36+05:30"
-    },
-    {
-     "title": "A press release dated October 15, 2026, titled \"Press Release regarding financial results for the quarter and half year ended September 30, 2026",
-     "url": "https://nsearchives.nseindia.com/corporate/PERSISTENTUSER1_15102026161221_SEIntimationpressrelease15102026Sd.pdf",
-     "filed_at": "2026-10-15T16:12:31+05:30"
-    }
-   ],
-   "price_change_pct": -1.7,
-   "volume_multiple": 4.4,
-   "price_date": "2026-10-16"
-  },
-  {
-   "id": "b262ad62424d12f36a9e6f334daa3ca8134a4da5",
-   "symbol": "POLYCAB",
-   "company": "Polycab India Limited",
-   "category": "results",
-   "tier": "critical",
-   "first_at": "2026-10-15T12:58:53+05:30",
-   "last_at": "2026-10-15T15:33:36+05:30",
-   "headline": "The financial results for the period ended September 30, 2026",
-   "summary": null,
-   "results": {
-    "status": "ok",
-    "layout": "corporate",
-    "basis": "consolidated",
-    "period_end": "2026-09-30",
-    "metrics": {
-     "Revenue": {
-      "current": 9898.9,
-      "prev_q": 8209.73,
-      "year_ago": 6477.21,
-      "qoq_pct": 20.6,
-      "yoy_pct": 52.8
-     },
-     "EBITDA": {
-      "current": 1422.5,
-      "prev_q": 1136.2,
-      "year_ago": 1020.75,
-      "qoq_pct": 25.2,
-      "yoy_pct": 39.4
-     },
-     "PBT": {
-      "current": 1306.22,
-      "prev_q": 1058.22,
-      "year_ago": 921.0,
-      "qoq_pct": 23.4,
-      "yoy_pct": 41.8
-     },
-     "PAT": {
-      "current": 990.0,
-      "prev_q": 796.65,
-      "year_ago": 692.96,
-      "qoq_pct": 24.3,
-      "yoy_pct": 42.9
-     }
-    },
-    "not_applicable": [],
-    "missing": [],
-    "verified": true,
-    "mismatches": [],
-    "unit": "₹ Cr"
-   },
-   "profile": null,
-   "documents": [
-    {
-     "title": "The financial results for the period ended September 30, 2026",
-     "url": "https://nsearchives.nseindia.com/corporate/POLYCAB_15102026125737_OutcomeofBoardMeeting.pdf",
-     "filed_at": "2026-10-15T12:58:53+05:30"
-    },
-    {
-     "title": "A press release dated October 15, 2026, titled \"Financial results for the quarter ended 30th September 2026",
-     "url": "https://nsearchives.nseindia.com/corporate/POLYCAB_15102026130834_PressRelease.pdf",
-     "filed_at": "2026-10-15T13:08:53+05:30"
-    },
-    {
-     "title": "Earnings Presentation on Unaudited Financial Results for the quarter and half year ended September 30, 2026",
-     "url": "https://nsearchives.nseindia.com/corporate/POLYCAB_15102026135028_EarningsPresentation15102026.pdf",
-     "filed_at": "2026-10-15T13:52:19+05:30"
-    },
-    {
-     "title": "Unaudited Interim Condensed (Standalone and Consolidated) Financial Statements for the quarter ended September 30, 2026",
-     "url": "https://nsearchives.nseindia.com/corporate/POLYCAB_15102026153319_UnauditedInterimCondensed15102026.pdf",
-     "filed_at": "2026-10-15T15:33:36+05:30"
-    }
-   ],
-   "price_change_pct": -1.5,
-   "volume_multiple": 1.8,
-   "price_date": "2026-10-15"
   }
  ]
 }

@@ -1,6 +1,125 @@
 {
- "as_of": "2026-12-14T10:06:03.626251+05:30",
+ "as_of": "2026-12-15T02:38:55.655569+05:30",
  "announcements": [
+  {
+   "announcement": {
+    "id": "f2692e70ce6f2892555557246160b4dbda8d2ab1",
+    "symbol": "TITAN",
+    "company": "Titan Company Limited",
+    "filed_at": "2026-12-14T20:08:59+05:30",
+    "subject": "Titan Company Limited has informed the Exchange regarding allotment of Non-Convertible Debentures on Private Placement basis",
+    "body": "",
+    "attachment_url": "https://nsearchives.nseindia.in/corporate/Titan002_14122026200842_SEallotint.pdf",
+    "raw_category": "Allotment of Securities",
+    "source": "nse"
+   },
+   "category": "fund_raise",
+   "tier": "notable",
+   "summary": "Titan allotted 2.275 lakh NCDs worth Rs. 2,275 crore in three series with 8.23%-8.33% coupons and 24-36 month tenures.",
+   "results": null,
+   "profile": null
+  },
+  {
+   "announcement": {
+    "id": "1e8ed0624aa41e0a8e87fdd0b469496832db6bf8",
+    "symbol": "LT",
+    "company": "Larsen & Toubro Limited",
+    "filed_at": "2026-12-14T20:08:16+05:30",
+    "subject": "Larsen & Toubro Limited has informed the Exchange about Execution of Shareholders Agreement and Share Subscription Agreement by Vyoma.AI Limited and its subsidiary, LTN Compute Private Limited, with NVIDIA Corporation and allotment of shares subscribed",
+    "body": "",
+    "attachment_url": "https://nsearchives.nseindia.in/corporate/AB_14122026200800_SEIntimation_Saleofdisposal_LTNCPL.pdf",
+    "raw_category": "Arrangements for strategic, technical, manufacturing, or marketing tie up",
+    "source": "nse"
+   },
+   "category": "M&A",
+   "tier": "critical",
+   "summary": "Vyoma and LTN Compute signed Shareholders and Subscription Agreements with NVIDIA; NVIDIA invested ₹218.60 Cr for 14.04% stake in LTN…",
+   "results": null,
+   "profile": null
+  },
+  {
+   "announcement": {
+    "id": "0163d94bd54bf7ea5d38a9bfd0d64852a6049f98",
+    "symbol": "HDFCBANK",
+    "company": "HDFC Bank Limited",
+    "filed_at": "2026-12-14T20:06:30+05:30",
+    "subject": "HDFC Bank Limited has informed the Exchange about change in Management",
+    "body": "",
+    "attachment_url": "https://nsearchives.nseindia.in/corporate/HDFCBANK3_14122026200527_SE_Intimation-_N_Srinivasan.pdf",
+    "raw_category": "Change in Management",
+    "source": "nse"
+   },
+   "category": "management_change",
+   "tier": "critical",
+   "summary": null,
+   "results": null,
+   "profile": {
+    "name": "N. Srinivasan",
+    "role": "Group Head – Operations, ATM and Administration",
+    "change": "appointed",
+    "effective_date": "January 1, 2027",
+    "background": "Group Head – Lending Operations & Transaction Banking Operations at HDFC Bank since 1996; pioneered transformative projects in digitization and operational risk management; played a pivotal role in large-scale initiatives and industry-first innovations in digital lending.",
+    "prior_roles": [
+     "Group Head – Lending Operations & Transaction Banking Operations",
+     "Relationship Manager",
+     "set up retail assets operations"
+    ]
+   }
+  },
+  {
+   "announcement": {
+    "id": "ca39e8f2a1ba98b1847cb16918d196db90f62e26",
+    "symbol": "HDFCBANK",
+    "company": "HDFC Bank Limited",
+    "filed_at": "2026-12-14T19:52:08+05:30",
+    "subject": "HDFC Bank Limited has informed the Exchange about Grant Of Stock Options And Restricted Stock Units Under ESOP/RSU Scheme",
+    "body": "",
+    "attachment_url": "https://nsearchives.nseindia.in/corporate/HDFCBANK3_14122026194937_SE_Intimation-ESOP_grant.pdf",
+    "raw_category": "General Updates",
+    "source": "nse"
+   },
+   "category": "unclassified",
+   "tier": "routine",
+   "summary": null,
+   "results": null,
+   "profile": null
+  },
+  {
+   "announcement": {
+    "id": "1047f41ea9d9222242ee25718e830872d756ff52",
+    "symbol": "ITC",
+    "company": "ITC Limited",
+    "filed_at": "2026-12-14T19:05:31+05:30",
+    "subject": "ITC Limited has informed the Exchange about Strategic combination of ITC Infotech India Limited and Happiest Minds Technologies Limited Update",
+    "body": "",
+    "attachment_url": "https://nsearchives.nseindia.in/corporate/ITC_14122026184925_SE_HMTL_.pdf",
+    "raw_category": "General Updates",
+    "source": "nse"
+   },
+   "category": "M&A",
+   "tier": "critical",
+   "summary": "ITC Infotech India Limited, a wholly owned subsidiary of ITC Limited, acquired 1.675 crore equity shares (11% stake) of Happiest Minds…",
+   "results": null,
+   "profile": null
+  },
+  {
+   "announcement": {
+    "id": "c664e5bfc5b700d61418e0da1609d5a969809e07",
+    "symbol": "LT",
+    "company": "Larsen & Toubro Limited",
+    "filed_at": "2026-12-14T13:29:42+05:30",
+    "subject": "Larsen & Toubro Limited has informed the Exchange about Credit Rating- New",
+    "body": "",
+    "attachment_url": "https://nsearchives.nseindia.in/corporate/AB_14122026132556_ESGRatingIntimtion14122026.pdf",
+    "raw_category": "Credit Rating- New",
+    "source": "nse"
+   },
+   "category": "credit_rating",
+   "tier": "notable",
+   "summary": "L&T received an ESG rating of 69, Grade B (Good category) from CFC Finlease Private Limited on December 12, 2026.",
+   "results": null,
+   "profile": null
+  },
   {
    "announcement": {
     "id": "d96f0dc61fa8f15b1b9fe5f935d621cdeabdb756",
@@ -7509,407 +7628,6 @@
    "tier": "critical",
    "summary": "Appeal in Asier Metals vs. Polycab case heard by NCLAT on Oct 15, 2026 and reserved for order.",
    "results": null,
-   "profile": null
-  },
-  {
-   "announcement": {
-    "id": "48ca5dd90ec225bd82a3c1fe627d5391075e3e57",
-    "symbol": "ASIANPAINT",
-    "company": "Asian Paints Limited",
-    "filed_at": "2026-10-15T22:59:03+05:30",
-    "subject": "Please find enclosed herewith the Certificate received from MUFG Intime India Private Limited (formerly Link Intime India Private Limited), Company s Registrar and Share Transfer Agent for the quarter ended 30th September 2026 certifying compliance with Regulation 74(5) of the SEBI (Depositories and Participants) Regulations, 2018.",
-    "body": "",
-    "attachment_url": "https://nsearchives.nseindia.com/corporate/ASIANPAINT_15102026225755_Regulation74DPRegulations30092026signed.pdf",
-    "raw_category": "Certificate under SEBI (Depositories and Participants) Regulations, 2018",
-    "source": "nse"
-   },
-   "category": "unclassified",
-   "tier": "routine",
-   "summary": null,
-   "results": null,
-   "profile": null
-  },
-  {
-   "announcement": {
-    "id": "ee60b4e18de58f31f0f045c9595698c0a05e8ab2",
-    "symbol": "PERSISTENT",
-    "company": "Persistent Systems Limited",
-    "filed_at": "2026-10-15T21:19:19+05:30",
-    "subject": "Persistent Systems Limited has informed the Exchange about Presentation",
-    "body": "",
-    "attachment_url": "https://nsearchives.nseindia.com/corporate/PERSISTENTUSER1_15102026211842_PSLOutcomeofInvestorAnalystCallOctober152026Sd.pdf",
-    "raw_category": "Analysts/Institutional Investor Meet/Con. Call Updates",
-    "source": "nse"
-   },
-   "category": "investor_meetings",
-   "tier": "routine",
-   "summary": null,
-   "results": null,
-   "profile": null
-  },
-  {
-   "announcement": {
-    "id": "5230f1fb0f4b4113309e7986d54c91ddbb77098c",
-    "symbol": "POLYCAB",
-    "company": "Polycab India Limited",
-    "filed_at": "2026-10-15T20:50:13+05:30",
-    "subject": "Polycab India Limited has informed the Exchange about Link of Recording",
-    "body": "",
-    "attachment_url": "https://nsearchives.nseindia.com/corporate/POLYCAB_15102026204957_Audio_Recording_of_Earnings_Call.pdf",
-    "raw_category": "Analysts/Institutional Investor Meet/Con. Call Updates",
-    "source": "nse"
-   },
-   "category": "earnings_call",
-   "tier": "routine",
-   "summary": null,
-   "results": null,
-   "profile": null
-  },
-  {
-   "announcement": {
-    "id": "5991dcb44b16f02c0ada22ba71fcc305cf4edb61",
-    "symbol": "IRCTC",
-    "company": "Indian Railway Catering And Tourism Corporation Limited",
-    "filed_at": "2026-10-15T19:41:53+05:30",
-    "subject": "Indian Railway Catering And Tourism Corporation Limited has informed the Exchange regarding a press release dated October 15, 2026, titled \"IRCTC Partners with Quality Council of India (QCI) for Digital, Third-Party Food Safety and Hygiene Audit\".",
-    "body": "",
-    "attachment_url": "https://nsearchives.nseindia.com/corporate/IRCTC_15102026194146_STXintimationpressrelease.pdf",
-    "raw_category": "Press Release",
-    "source": "nse"
-   },
-   "category": "press_release",
-   "tier": "notable",
-   "summary": "IRCTC signed an MoU with Quality Council of India on Oct 15, 2026, to launch a digital, third-party food safety and hygiene audit across…",
-   "results": null,
-   "profile": null
-  },
-  {
-   "announcement": {
-    "id": "940e6b85cae349ed6c5a60f2ac06b216cc5b9cd9",
-    "symbol": "IRCTC",
-    "company": "Indian Railway Catering And Tourism Corporation Limited",
-    "filed_at": "2026-10-15T19:31:28+05:30",
-    "subject": "Indian Railway Catering And Tourism Corporation Limited has informed the Exchange about General Updates",
-    "body": "",
-    "attachment_url": "https://nsearchives.nseindia.com/corporate/IRCTC_15102026193117_GSTATcaseReply.pdf",
-    "raw_category": "General Updates",
-    "source": "nse"
-   },
-   "category": "unclassified",
-   "tier": "routine",
-   "summary": null,
-   "results": null,
-   "profile": null
-  },
-  {
-   "announcement": {
-    "id": "6845d9c77b597ec2178cd299e4ec97759bbd5170",
-    "symbol": "ITC",
-    "company": "ITC Limited",
-    "filed_at": "2026-10-15T19:20:08+05:30",
-    "subject": "ITC Limited has informed the Exchange regarding Allotment of 1395500 Shares.",
-    "body": "",
-    "attachment_url": "https://nsearchives.nseindia.com/corporate/ITC_15102026192000_SE.pdf",
-    "raw_category": "ESOP/ESOS/ESPS",
-    "source": "nse"
-   },
-   "category": "unclassified",
-   "tier": "routine",
-   "summary": null,
-   "results": null,
-   "profile": null
-  },
-  {
-   "announcement": {
-    "id": "322852a3e4bc2b2ed6cf9561c7946f15c26ebe27",
-    "symbol": "SUNPHARMA",
-    "company": "Sun Pharmaceutical Industries Limited",
-    "filed_at": "2026-10-15T18:18:52+05:30",
-    "subject": "Sun Pharmaceutical Industries Limited has informed the Exchange about Schedule of meet",
-    "body": "",
-    "attachment_url": "https://nsearchives.nseindia.com/corporate/SUNPHARMA456_15102026181814_IntimationSE20261015_Q2FY27_Earnings_Call_Signed.pdf",
-    "raw_category": "Analysts/Institutional Investor Meet/Con. Call Updates",
-    "source": "nse"
-   },
-   "category": "investor_meetings",
-   "tier": "routine",
-   "summary": null,
-   "results": null,
-   "profile": null
-  },
-  {
-   "announcement": {
-    "id": "d619901e48031e4cacf3835397a3186a1f218a20",
-    "symbol": "RELIANCE",
-    "company": "Reliance Industries Limited",
-    "filed_at": "2026-10-15T18:06:36+05:30",
-    "subject": "Newspaper clippings Special Window for transfer and dematerialisation (demat) of physical sharesThe newspaper clippings of the advertisement on the captioned subject published today i.e., October 15, 2026 in the newspapers viz. The Indian Express (English), Financial Express (English), Loksatta (Marathi) and Jansatta (Hindi) are enclosed for information and records.",
-    "body": "",
-    "attachment_url": "https://nsearchives.nseindia.com/corporate/PVIVINMA_15102026180155_RILSpecialWindowAdvt.pdf",
-    "raw_category": "Copy of Newspaper Publication",
-    "source": "nse"
-   },
-   "category": "unclassified",
-   "tier": "routine",
-   "summary": null,
-   "results": null,
-   "profile": null
-  },
-  {
-   "announcement": {
-    "id": "cfd7185eb727078e807de17fde7cef75d2c81d89",
-    "symbol": "IRCTC",
-    "company": "Indian Railway Catering And Tourism Corporation Limited",
-    "filed_at": "2026-10-15T17:24:12+05:30",
-    "subject": "Indian Railway Catering And Tourism Corporation Limited has informed the Exchange about change in Management",
-    "body": "",
-    "attachment_url": "https://nsearchives.nseindia.com/corporate/IRCTC_15102026172401_STXintimationregappointmentRajKumarVerma.pdf",
-    "raw_category": "Change in Management",
-    "source": "nse"
-   },
-   "category": "management_change",
-   "tier": "critical",
-   "summary": null,
-   "results": null,
-   "profile": {
-    "name": "Shri Raj Kumar Verma",
-    "role": "Group General Manager",
-    "change": "appointed",
-    "effective_date": "15.10.2026",
-    "background": "Officer of Indian Railway Service of Mechanical Engineers (IRSME) of 2008 Batch with approx. 18 years of experience with Indian Railways.",
-    "prior_roles": [
-     "Sr.DME/O&F/Agra, North Central Railway"
-    ]
-   }
-  },
-  {
-   "announcement": {
-    "id": "5da3d772d1d4580caf7451da003e9a12ea044e10",
-    "symbol": "PERSISTENT",
-    "company": "Persistent Systems Limited",
-    "filed_at": "2026-10-15T16:51:43+05:30",
-    "subject": "Persistent Systems Limited has informed the Exchange about General Updates",
-    "body": "",
-    "attachment_url": "https://nsearchives.nseindia.com/corporate/PERSISTENTUSER1_15102026165133_PSLSubmissionofFinancialsSeptember2026signed.pdf",
-    "raw_category": "General Updates",
-    "source": "nse"
-   },
-   "category": "unclassified",
-   "tier": "routine",
-   "summary": null,
-   "results": null,
-   "profile": null
-  },
-  {
-   "announcement": {
-    "id": "9552028753b2f90f4ce70ad279e280c79d3a4945",
-    "symbol": "PERSISTENT",
-    "company": "Persistent Systems Limited",
-    "filed_at": "2026-10-15T16:12:31+05:30",
-    "subject": "Persistent Systems Limited has informed the Exchange regarding a press release dated October 15, 2026, titled \"Press Release regarding financial results for the quarter and half year ended September 30, 2026\".",
-    "body": "",
-    "attachment_url": "https://nsearchives.nseindia.com/corporate/PERSISTENTUSER1_15102026161221_SEIntimationpressrelease15102026Sd.pdf",
-    "raw_category": "Press Release",
-    "source": "nse"
-   },
-   "category": "results",
-   "tier": "critical",
-   "summary": null,
-   "results": null,
-   "profile": null
-  },
-  {
-   "announcement": {
-    "id": "dd88e852aef4717597651e7eada25cf2bb36448b",
-    "symbol": "PERSISTENT",
-    "company": "Persistent Systems Limited",
-    "filed_at": "2026-10-15T16:06:03+05:30",
-    "subject": "Persistent Systems Limited has informed the Exchange about Investor Presentation",
-    "body": "",
-    "attachment_url": "https://nsearchives.nseindia.com/corporate/PERSISTENTUSER1_15102026160546_PSLFactSheetQ2FY27160Sd.pdf",
-    "raw_category": "Investor Presentation",
-    "source": "nse"
-   },
-   "category": "investor_meetings",
-   "tier": "routine",
-   "summary": null,
-   "results": null,
-   "profile": null
-  },
-  {
-   "announcement": {
-    "id": "d232f9c16dcf43de6e625be6fc9e4d168ee4b255",
-    "symbol": "PERSISTENT",
-    "company": "Persistent Systems Limited",
-    "filed_at": "2026-10-15T15:56:36+05:30",
-    "subject": "Outcome of the Board Meeting",
-    "body": "",
-    "attachment_url": "https://nsearchives.nseindia.com/corporate/PERSISTENTUSER1_15102026155331_PSLBMOutcomeOctober152026159signed.pdf",
-    "raw_category": "Outcome of Board Meeting",
-    "source": "nse"
-   },
-   "category": "results",
-   "tier": "critical",
-   "summary": null,
-   "results": {
-    "status": "ok",
-    "layout": "corporate",
-    "basis": "consolidated",
-    "period_end": "2026-09-30",
-    "metrics": {
-     "Revenue": {
-      "current": 4663.9,
-      "prev_q": 4303.23,
-      "year_ago": 3580.72,
-      "qoq_pct": 8.4,
-      "yoy_pct": 30.3
-     },
-     "PBT": {
-      "current": 453.68,
-      "prev_q": 623.1,
-      "year_ago": 616.83,
-      "qoq_pct": -27.2,
-      "yoy_pct": -26.4
-     },
-     "PAT": {
-      "current": 351.51,
-      "prev_q": 483.04,
-      "year_ago": 471.47,
-      "qoq_pct": -27.2,
-      "yoy_pct": -25.4
-     }
-    },
-    "not_applicable": [],
-    "missing": [
-     "EBITDA"
-    ],
-    "verified": true,
-    "mismatches": [],
-    "unit": "₹ Cr"
-   },
-   "profile": null
-  },
-  {
-   "announcement": {
-    "id": "fe15ec4e022631556b24e3837ce27075537e3a8f",
-    "symbol": "POLYCAB",
-    "company": "Polycab India Limited",
-    "filed_at": "2026-10-15T15:33:36+05:30",
-    "subject": "Polycab India Limited has informed the Exchange about Unaudited Interim Condensed (Standalone and Consolidated) Financial Statements for the quarter ended September 30, 2026",
-    "body": "",
-    "attachment_url": "https://nsearchives.nseindia.com/corporate/POLYCAB_15102026153319_UnauditedInterimCondensed15102026.pdf",
-    "raw_category": "General Updates",
-    "source": "nse"
-   },
-   "category": "results",
-   "tier": "critical",
-   "summary": null,
-   "results": {
-    "status": "unreadable",
-    "layout": "corporate",
-    "basis": "consolidated",
-    "period_end": null,
-    "metrics": {},
-    "not_applicable": [],
-    "missing": [],
-    "verified": null,
-    "mismatches": [],
-    "unit": "₹ Cr"
-   },
-   "profile": null
-  },
-  {
-   "announcement": {
-    "id": "90bef337a2bda1d87babda6ec04ca5073bbc3018",
-    "symbol": "POLYCAB",
-    "company": "Polycab India Limited",
-    "filed_at": "2026-10-15T13:52:19+05:30",
-    "subject": "Polycab India Limited has informed the Exchange about Earnings Presentation on Unaudited Financial Results for the quarter and half year ended September 30, 2026.",
-    "body": "",
-    "attachment_url": "https://nsearchives.nseindia.com/corporate/POLYCAB_15102026135028_EarningsPresentation15102026.pdf",
-    "raw_category": "General Updates",
-    "source": "nse"
-   },
-   "category": "results",
-   "tier": "critical",
-   "summary": null,
-   "results": null,
-   "profile": null
-  },
-  {
-   "announcement": {
-    "id": "89aecdcb52baad5ea670cdac3275509e86a1afe9",
-    "symbol": "POLYCAB",
-    "company": "Polycab India Limited",
-    "filed_at": "2026-10-15T13:08:53+05:30",
-    "subject": "Polycab India Limited has informed the Exchange regarding a press release dated October 15, 2026, titled \"Financial results for the quarter ended 30th September 2026\".",
-    "body": "",
-    "attachment_url": "https://nsearchives.nseindia.com/corporate/POLYCAB_15102026130834_PressRelease.pdf",
-    "raw_category": "Press Release",
-    "source": "nse"
-   },
-   "category": "results",
-   "tier": "critical",
-   "summary": null,
-   "results": null,
-   "profile": null
-  },
-  {
-   "announcement": {
-    "id": "b262ad62424d12f36a9e6f334daa3ca8134a4da5",
-    "symbol": "POLYCAB",
-    "company": "Polycab India Limited",
-    "filed_at": "2026-10-15T12:58:53+05:30",
-    "subject": "Polycab India Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
-    "body": "",
-    "attachment_url": "https://nsearchives.nseindia.com/corporate/POLYCAB_15102026125737_OutcomeofBoardMeeting.pdf",
-    "raw_category": "Outcome of Board Meeting",
-    "source": "nse"
-   },
-   "category": "results",
-   "tier": "critical",
-   "summary": null,
-   "results": {
-    "status": "ok",
-    "layout": "corporate",
-    "basis": "consolidated",
-    "period_end": "2026-09-30",
-    "metrics": {
-     "Revenue": {
-      "current": 9898.9,
-      "prev_q": 8209.73,
-      "year_ago": 6477.21,
-      "qoq_pct": 20.6,
-      "yoy_pct": 52.8
-     },
-     "EBITDA": {
-      "current": 1422.5,
-      "prev_q": 1136.2,
-      "year_ago": 1020.75,
-      "qoq_pct": 25.2,
-      "yoy_pct": 39.4
-     },
-     "PBT": {
-      "current": 1306.22,
-      "prev_q": 1058.22,
-      "year_ago": 921.0,
-      "qoq_pct": 23.4,
-      "yoy_pct": 41.8
-     },
-     "PAT": {
-      "current": 990.0,
-      "prev_q": 796.65,
-      "year_ago": 692.96,
-      "qoq_pct": 24.3,
-      "yoy_pct": 42.9
-     }
-    },
-    "not_applicable": [],
-    "missing": [],
-    "verified": true,
-    "mismatches": [],
-    "unit": "₹ Cr"
-   },
    "profile": null
   }
  ],
