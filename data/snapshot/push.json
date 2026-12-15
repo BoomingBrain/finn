@@ -1,6 +1,114 @@
 {
- "as_of": "2026-12-15T02:38:55.655569+05:30",
+ "as_of": "2026-12-15T16:29:04.020533+05:30",
  "announcements": [
+  {
+   "announcement": {
+    "id": "7859a04d980b18812b911744efea503ed5e45aa6",
+    "symbol": "DIXON",
+    "company": "Dixon Technologies (India) Limited",
+    "filed_at": "2026-12-15T16:16:00+05:30",
+    "subject": "Dixon Technologies (India) Limited has informed the Exchange about Analyst/Institutional Investor Meet Outcome",
+    "body": "",
+    "attachment_url": "https://nsearchives.nseindia.in/corporate/DIXON_15122026161447_InvestorMeetOutcome15122026.pdf",
+    "raw_category": "Analysts/Institutional Investor Meet/Con. Call Updates",
+    "source": "nse"
+   },
+   "category": "investor_meetings",
+   "tier": "routine",
+   "summary": null,
+   "results": null,
+   "profile": null
+  },
+  {
+   "announcement": {
+    "id": "934ecb0918e650a75f0c0995e57dec9cbf7d5a42",
+    "symbol": "INFY",
+    "company": "Infosys Limited",
+    "filed_at": "2026-12-15T15:00:28+05:30",
+    "subject": "Infosys Limited has informed the Exchange regarding 'Infosys Recognized as a Leader in Infrastructure Outsourcing Services by Independent Research Firm'.",
+    "body": "",
+    "attachment_url": "https://nsearchives.nseindia.in/corporate/Infosys_15122026150007_PR_15122026.pdf",
+    "raw_category": "Updates",
+    "source": "nse"
+   },
+   "category": "press_release",
+   "tier": "notable",
+   "summary": "Infosys named a Leader in Forrester Wave Infrastructure Outsourcing Services Q3 2026, scoring perfect 5/5 in Resiliency Services, Support…",
+   "results": null,
+   "profile": null
+  },
+  {
+   "announcement": {
+    "id": "dbe563a496f3897b677d18d9e764e01441322461",
+    "symbol": "IRCTC",
+    "company": "Indian Railway Catering And Tourism Corporation Limited",
+    "filed_at": "2026-12-15T13:19:31+05:30",
+    "subject": "Indian Railway Catering And Tourism Corporation Limited has informed the Exchange about Newspaper Publication for Transfer of Unpaid Dividend/Equity Shares of the Company to the Investor Education and Protection Fund (IEPF).",
+    "body": "",
+    "attachment_url": "https://nsearchives.nseindia.in/corporate/IRCTC_15122026131922_STXDisclosureReg30newspaper15122026.pdf",
+    "raw_category": "Copy of Newspaper Publication",
+    "source": "nse"
+   },
+   "category": "unclassified",
+   "tier": "routine",
+   "summary": null,
+   "results": null,
+   "profile": null
+  },
+  {
+   "announcement": {
+    "id": "e89f8d4c59fe9f529a38c4219a3ec85a40bae979",
+    "symbol": "IRCTC",
+    "company": "Indian Railway Catering And Tourism Corporation Limited",
+    "filed_at": "2026-12-15T13:10:45+05:30",
+    "subject": "Indian Railway Catering And Tourism Corporation Limited has informed the Exchange about disclosure of ESG rating by SES ESG Research Private Limited.",
+    "body": "",
+    "attachment_url": "https://nsearchives.nseindia.in/corporate/IRCTC_15122026131037_SESESGResearchPrivateLimited15122026.pdf",
+    "raw_category": "General Updates",
+    "source": "nse"
+   },
+   "category": "unclassified",
+   "tier": "routine",
+   "summary": null,
+   "results": null,
+   "profile": null
+  },
+  {
+   "announcement": {
+    "id": "084f3e6fa9d5b17243eb3d5868cc3349105d82b3",
+    "symbol": "TITAN",
+    "company": "Titan Company Limited",
+    "filed_at": "2026-12-15T12:37:49+05:30",
+    "subject": "Titan Company Limited has informed the Exchange about Schedule of meet",
+    "body": "",
+    "attachment_url": "https://nsearchives.nseindia.in/corporate/TITAN_15122026123716_SEintimation_15_Dec_26.pdf",
+    "raw_category": "Analysts/Institutional Investor Meet/Con. Call Updates",
+    "source": "nse"
+   },
+   "category": "investor_meetings",
+   "tier": "routine",
+   "summary": null,
+   "results": null,
+   "profile": null
+  },
+  {
+   "announcement": {
+    "id": "76159bab7f4f33e1f6d24520438fedfca4f032bd",
+    "symbol": "TRENT",
+    "company": "Trent Limited",
+    "filed_at": "2026-12-15T10:42:51+05:30",
+    "subject": "Trent Limited has informed the Exchange about Notice of Special Window for re-lodgement of transfer requests of physical shares",
+    "body": "",
+    "attachment_url": "https://nsearchives.nseindia.in/corporate/TRENT_15122026104035_Reg30Noticeofrelodgementoftransferrequestsofphysicalshares.pdf",
+    "raw_category": "Copy of Newspaper Publication",
+    "source": "nse"
+   },
+   "category": "unclassified",
+   "tier": "routine",
+   "summary": null,
+   "results": null,
+   "profile": null
+  },
   {
    "announcement": {
     "id": "f2692e70ce6f2892555557246160b4dbda8d2ab1",
@@ -7555,78 +7663,6 @@
    "category": "unclassified",
    "tier": "routine",
    "summary": null,
-   "results": null,
-   "profile": null
-  },
-  {
-   "announcement": {
-    "id": "683359624c199ab56bca80aa71b79614db095c50",
-    "symbol": "BAJFINANCE",
-    "company": "Bajaj Finance Limited",
-    "filed_at": "2026-10-16T16:06:42+05:30",
-    "subject": "Bajaj Finance Limited has informed the Exchange about Schedule of meet",
-    "body": "",
-    "attachment_url": "https://nsearchives.nseindia.com/corporate/BAJFINANCE_16102026160355_SE_Analyst_Meet.pdf",
-    "raw_category": "Analysts/Institutional Investor Meet/Con. Call Updates",
-    "source": "nse"
-   },
-   "category": "investor_meetings",
-   "tier": "routine",
-   "summary": null,
-   "results": null,
-   "profile": null
-  },
-  {
-   "announcement": {
-    "id": "cd7bab69c798fc8cba284f0bc1ea60d537830157",
-    "symbol": "PERSISTENT",
-    "company": "Persistent Systems Limited",
-    "filed_at": "2026-10-16T10:55:31+05:30",
-    "subject": "Persistent Systems Limited has informed the Exchange about issue of Securities",
-    "body": "",
-    "attachment_url": "https://nsearchives.nseindia.com/corporate/PERSISTENTUSER1_16102026105516_PersistentSystemsStExchangeOutcomeOctober162026Signed.pdf",
-    "raw_category": "Issue of Securities",
-    "source": "nse"
-   },
-   "category": "fund_raise",
-   "tier": "critical",
-   "summary": "Special Committee approved issuance of up to INR 8,000 Crore NCDs and Commercial Paper for Nagarro SE acquisition.",
-   "results": null,
-   "profile": null
-  },
-  {
-   "announcement": {
-    "id": "7784d231e8bb5748d7861187ecd0c9779831ccba",
-    "symbol": "PERSISTENT",
-    "company": "Persistent Systems Limited",
-    "filed_at": "2026-10-16T10:44:49+05:30",
-    "subject": "Persistent Systems Limited has informed the Exchange regarding Outcome of Committee Meeting held on October 16, 2026.",
-    "body": "",
-    "attachment_url": "https://nsearchives.nseindia.com/corporate/PERSISTENTUSER1_16102026104432_PersistentSystemsStExchangeOutcomeOctober162026Signed.pdf",
-    "raw_category": "Committee Meeting Updates",
-    "source": "nse"
-   },
-   "category": "postal_ballot",
-   "tier": "routine",
-   "summary": null,
-   "results": null,
-   "profile": null
-  },
-  {
-   "announcement": {
-    "id": "1c36083d37af20a68cad57a86a8e91daeee01bc6",
-    "symbol": "POLYCAB",
-    "company": "Polycab India Limited",
-    "filed_at": "2026-10-16T09:40:15+05:30",
-    "subject": "Polycab India Limited has informed the Exchange about Corporate Insolvency Resolution Process",
-    "body": "",
-    "attachment_url": "https://nsearchives.nseindia.com/corporate/POLYCAB_16102026093958_CIRP15102026.pdf",
-    "raw_category": "Corporate Insolvency Resolution Process",
-    "source": "nse"
-   },
-   "category": "litigation",
-   "tier": "critical",
-   "summary": "Appeal in Asier Metals vs. Polycab case heard by NCLAT on Oct 15, 2026 and reserved for order.",
    "results": null,
    "profile": null
   }
