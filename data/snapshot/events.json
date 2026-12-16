@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-16T06:01:26.712266+05:30",
+ "as_of": "2026-12-16T10:46:23.309440+05:30",
  "events": [
   {
    "id": "1e8ed0624aa41e0a8e87fdd0b469496832db6bf8",
@@ -25,9 +25,9 @@
      "filed_at": "2026-12-15T21:46:10+05:30"
     }
    ],
-   "price_change_pct": null,
-   "volume_multiple": null,
-   "price_date": null
+   "price_change_pct": 2.0,
+   "volume_multiple": 2.1,
+   "price_date": "2026-12-15"
   },
   {
    "id": "986bd5be0efb149e44631c543aa2f7b6ded4e11b",
@@ -110,9 +110,9 @@
      "filed_at": "2026-12-15T17:46:36+05:30"
     }
    ],
-   "price_change_pct": null,
-   "volume_multiple": null,
-   "price_date": null
+   "price_change_pct": -0.1,
+   "volume_multiple": 1.0,
+   "price_date": "2026-12-15"
   },
   {
    "id": "7859a04d980b18812b911744efea503ed5e45aa6",
@@ -156,9 +156,9 @@
      "filed_at": "2026-12-15T15:00:28+05:30"
     }
    ],
-   "price_change_pct": null,
-   "volume_multiple": null,
-   "price_date": null
+   "price_change_pct": -2.1,
+   "volume_multiple": 0.7,
+   "price_date": "2026-12-15"
   },
   {
    "id": "e89f8d4c59fe9f529a38c4219a3ec85a40bae979",
@@ -184,9 +184,9 @@
      "filed_at": "2026-12-15T13:19:31+05:30"
     }
    ],
-   "price_change_pct": null,
-   "volume_multiple": null,
-   "price_date": null
+   "price_change_pct": 0.7,
+   "volume_multiple": 0.8,
+   "price_date": "2026-12-15"
   },
   {
    "id": "084f3e6fa9d5b17243eb3d5868cc3349105d82b3",
@@ -207,9 +207,9 @@
      "filed_at": "2026-12-15T12:37:49+05:30"
     }
    ],
-   "price_change_pct": null,
-   "volume_multiple": null,
-   "price_date": null
+   "price_change_pct": 0.3,
+   "volume_multiple": 0.7,
+   "price_date": "2026-12-15"
   },
   {
    "id": "76159bab7f4f33e1f6d24520438fedfca4f032bd",
@@ -230,9 +230,9 @@
      "filed_at": "2026-12-15T10:42:51+05:30"
     }
    ],
-   "price_change_pct": null,
-   "volume_multiple": null,
-   "price_date": null
+   "price_change_pct": 1.3,
+   "volume_multiple": 0.9,
+   "price_date": "2026-12-15"
   },
   {
    "id": "f2692e70ce6f2892555557246160b4dbda8d2ab1",
@@ -253,9 +253,9 @@
      "filed_at": "2026-12-14T20:08:59+05:30"
     }
    ],
-   "price_change_pct": null,
-   "volume_multiple": null,
-   "price_date": null
+   "price_change_pct": 0.3,
+   "volume_multiple": 0.7,
+   "price_date": "2026-12-15"
   },
   {
    "id": "ca39e8f2a1ba98b1847cb16918d196db90f62e26",
@@ -276,9 +276,9 @@
      "filed_at": "2026-12-14T19:52:08+05:30"
     }
    ],
-   "price_change_pct": null,
-   "volume_multiple": null,
-   "price_date": null
+   "price_change_pct": -0.1,
+   "volume_multiple": 1.0,
+   "price_date": "2026-12-15"
   },
   {
    "id": "1047f41ea9d9222242ee25718e830872d756ff52",
@@ -299,9 +299,9 @@
      "filed_at": "2026-12-14T19:05:31+05:30"
     }
    ],
-   "price_change_pct": null,
-   "volume_multiple": null,
-   "price_date": null
+   "price_change_pct": -0.5,
+   "volume_multiple": 0.7,
+   "price_date": "2026-12-15"
   },
   {
    "id": "c664e5bfc5b700d61418e0da1609d5a969809e07",
