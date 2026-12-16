@@ -1,6 +1,89 @@
 {
- "as_of": "2026-12-15T16:29:04.020533+05:30",
+ "as_of": "2026-12-16T06:01:26.712266+05:30",
  "announcements": [
+  {
+   "announcement": {
+    "id": "50ff30fa2e2ce1b634dbc471583d0cf918ff04d2",
+    "symbol": "LT",
+    "company": "Larsen & Toubro Limited",
+    "filed_at": "2026-12-15T21:46:10+05:30",
+    "subject": "Larsen & Toubro Limited has informed the Exchange about Completion of disposal of stake held by the Company in L&T Metro Rail (Hyderabad)Limited.",
+    "body": "",
+    "attachment_url": "https://nsearchives.nseindia.in/corporate/PAM_15122026214510_SEIntimationLTMetroDivestment151226.pdf",
+    "raw_category": "General Updates",
+    "source": "nse"
+   },
+   "category": "M&A",
+   "tier": "critical",
+   "summary": "L&T has completed the sale of its entire stake in L&T Metro Rail (Hyderabad) Limited to Hyderabad Metro Rail Limited, making the company a…",
+   "results": null,
+   "profile": null
+  },
+  {
+   "announcement": {
+    "id": "986bd5be0efb149e44631c543aa2f7b6ded4e11b",
+    "symbol": "POLYCAB",
+    "company": "Polycab India Limited",
+    "filed_at": "2026-12-15T19:40:34+05:30",
+    "subject": "Polycab India Limited has informed the Exchange about Analyst(s)/Investor(s) meet.",
+    "body": "",
+    "attachment_url": "https://nsearchives.nseindia.in/corporate/POLYCAB_15122026194026_Intimationtostockexchange.pdf",
+    "raw_category": "General Updates",
+    "source": "nse"
+   },
+   "category": "investor_meetings",
+   "tier": "routine",
+   "summary": null,
+   "results": null,
+   "profile": null
+  },
+  {
+   "announcement": {
+    "id": "8a8ff3921465f105588be411c15b729405aac8f8",
+    "symbol": "SUNPHARMA",
+    "company": "Sun Pharmaceutical Industries Limited",
+    "filed_at": "2026-12-15T17:56:37+05:30",
+    "subject": "Sun Pharmaceutical Industries Limited has informed the Exchange about Credit Rating",
+    "body": "",
+    "attachment_url": "https://nsearchives.nseindia.in/corporate/SUNSEC_15122026175603_Intimation_to_SE_-_SPILGTC_SP_Credit_Rating.pdf",
+    "raw_category": "Credit Rating",
+    "source": "nse"
+   },
+   "category": "credit_rating",
+   "tier": "notable",
+   "summary": "S&P Global Ratings assigned BBB+ long-term issuer credit ratings to Sun Pharmaceutical Industries and its subsidiary Sun Pharma Global…",
+   "results": null,
+   "profile": null
+  },
+  {
+   "announcement": {
+    "id": "d7b5b55670c10a4df55322764c122a3b358a2af2",
+    "symbol": "HDFCBANK",
+    "company": "HDFC Bank Limited",
+    "filed_at": "2026-12-15T17:46:36+05:30",
+    "subject": "HDFC Bank Limited has informed the Exchange regarding Change in Director(s) of the company.",
+    "body": "",
+    "attachment_url": "https://nsearchives.nseindia.in/corporate/HDFCBANK3_15122026174617_SE_Intimation_-_ID_appointment.pdf",
+    "raw_category": "Change in Director(s)",
+    "source": "nse"
+   },
+   "category": "management_change",
+   "tier": "critical",
+   "summary": null,
+   "results": null,
+   "profile": {
+    "name": "Mr. Bharat Anand",
+    "role": "Additional (Independent) Director",
+    "change": "appointed",
+    "effective_date": "December 16, 2026",
+    "background": "Corporate and M&A lawyer with over two decades of experience advising boards, promoters, investors, financial sponsors and family offices on strategy, mergers and acquisitions, private equity transactions, joint ventures, corporate governance and special situations.",
+    "prior_roles": [
+     "solicitor of England and Wales",
+     "B.A. in Law from Jesus College, Cambridge University",
+     "B.A. (Hons.) in Economics from Hans Raj College, Delhi University"
+    ]
+   }
+  },
   {
    "announcement": {
     "id": "7859a04d980b18812b911744efea503ed5e45aa6",
@@ -7574,96 +7657,6 @@
     "mismatches": [],
     "unit": "₹ Cr"
    },
-   "profile": null
-  },
-  {
-   "announcement": {
-    "id": "5bcbe68be7da184e0aac9928af506187c9ce113e",
-    "symbol": "DEEPAKNTR",
-    "company": "Deepak Nitrite Limited",
-    "filed_at": "2026-10-16T22:53:10+05:30",
-    "subject": "Deepak Nitrite Limited has informed the Exchange about General Updates",
-    "body": "",
-    "attachment_url": "https://nsearchives.nseindia.com/corporate/DEEPAKNTR_16102026225230_NSE-CONCALL-16-10-2026-FINAL.pdf",
-    "raw_category": "General Updates",
-    "source": "nse"
-   },
-   "category": "earnings_call",
-   "tier": "routine",
-   "summary": null,
-   "results": null,
-   "profile": null
-  },
-  {
-   "announcement": {
-    "id": "4a9ee1cf57a22b6eaa867a505ea77ef5423d803d",
-    "symbol": "PERSISTENT",
-    "company": "Persistent Systems Limited",
-    "filed_at": "2026-10-16T22:33:53+05:30",
-    "subject": "Persistent Systems Limited has informed the Exchange about Copy of Newspaper Publication",
-    "body": "",
-    "attachment_url": "https://nsearchives.nseindia.com/corporate/PERSISTENTUSER1_16102026223342_PSLIntimationoftheNewspaper_clippingsigned.pdf",
-    "raw_category": "Copy of Newspaper Publication",
-    "source": "nse"
-   },
-   "category": "unclassified",
-   "tier": "routine",
-   "summary": null,
-   "results": null,
-   "profile": null
-  },
-  {
-   "announcement": {
-    "id": "d22bc51fa9cb1f6f5805a8f25089f818112a12fc",
-    "symbol": "RELIANCE",
-    "company": "Reliance Industries Limited",
-    "filed_at": "2026-10-16T20:58:26+05:30",
-    "subject": "Newspaper Clippings Proposed Initial Public Offer of Jio Platforms Limited - Reservation for eligible RIL shareholders",
-    "body": "",
-    "attachment_url": "https://nsearchives.nseindia.com/corporate/kavinavora_16102026205736_RILSELetter_16102026.pdf",
-    "raw_category": "Copy of Newspaper Publication",
-    "source": "nse"
-   },
-   "category": "unclassified",
-   "tier": "routine",
-   "summary": null,
-   "results": null,
-   "profile": null
-  },
-  {
-   "announcement": {
-    "id": "db890b644cfd723044edb46ee4f1791bfe0ec68c",
-    "symbol": "LT",
-    "company": "Larsen & Toubro Limited",
-    "filed_at": "2026-10-16T17:09:10+05:30",
-    "subject": "Larsen & Toubro Limited has informed the Exchange about Schedule of meet",
-    "body": "",
-    "attachment_url": "https://nsearchives.nseindia.com/corporate/PAM_16102026170806_Intimation16102026.pdf",
-    "raw_category": "Analysts/Institutional Investor Meet/Con. Call Updates",
-    "source": "nse"
-   },
-   "category": "investor_meetings",
-   "tier": "routine",
-   "summary": null,
-   "results": null,
-   "profile": null
-  },
-  {
-   "announcement": {
-    "id": "61a7c7dfea8a597d0ec571e9d19e11cc9ad6ca5d",
-    "symbol": "HDFCBANK",
-    "company": "HDFC Bank Limited",
-    "filed_at": "2026-10-16T16:35:12+05:30",
-    "subject": "HDFC Bank Limited has informed the Exchange about Certificate under SEBI (Depositories and Participants) Regulations, 2018",
-    "body": "",
-    "attachment_url": "https://nsearchives.nseindia.com/corporate/HDFCBANK_16102026162906_SEintimatiomReg74_530Sep2025.pdf",
-    "raw_category": "Certificate under SEBI (Depositories and Participants) Regulations, 2018",
-    "source": "nse"
-   },
-   "category": "unclassified",
-   "tier": "routine",
-   "summary": null,
-   "results": null,
    "profile": null
   }
  ],
