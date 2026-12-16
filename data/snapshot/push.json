@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-16T20:58:52.663967+05:30",
+ "as_of": "2026-12-17T03:25:42.951759+05:30",
  "announcements": [
   {
    "announcement": {
@@ -7706,24 +7706,6 @@
     "background": "",
     "prior_roles": []
    }
-  },
-  {
-   "announcement": {
-    "id": "b4cf61aae57587d1853d08ee6348c3482bb33dc9",
-    "symbol": "HDFCBANK",
-    "company": "HDFC Bank Limited",
-    "filed_at": "2026-10-17T22:09:24+05:30",
-    "subject": "HDFC Bank Limited has informed the Exchange about Link of Recording",
-    "body": "",
-    "attachment_url": "https://nsearchives.nseindia.com/corporate/HDFCBANK_17102026220738_SEintimation-RECORDING-17oct2026.pdf",
-    "raw_category": "Analysts/Institutional Investor Meet/Con. Call Updates",
-    "source": "nse"
-   },
-   "category": "earnings_call",
-   "tier": "routine",
-   "summary": null,
-   "results": null,
-   "profile": null
   }
  ],
  "failed_sources": []
