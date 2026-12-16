@@ -1,6 +1,251 @@
 {
- "as_of": "2026-12-16T12:17:31.753769+05:30",
+ "as_of": "2026-12-16T20:58:52.663967+05:30",
  "events": [
+  {
+   "id": "48db4a95052c14b9dc6dc3e6ab86ba714a3d91b0",
+   "symbol": "INFY",
+   "company": "Infosys Limited",
+   "category": "unclassified",
+   "tier": "routine",
+   "first_at": "2026-12-16T20:56:44+05:30",
+   "last_at": "2026-12-16T20:56:44+05:30",
+   "headline": "Copy of Newspaper Publication",
+   "summary": null,
+   "results": null,
+   "profile": null,
+   "documents": [
+    {
+     "title": "Copy of Newspaper Publication",
+     "url": "https://nsearchives.nseindia.in/corporate/Infosys_16122026205534_SE_filing_Newspaper_ad.pdf",
+     "filed_at": "2026-12-16T20:56:44+05:30"
+    }
+   ],
+   "price_change_pct": null,
+   "volume_multiple": null,
+   "price_date": null
+  },
+  {
+   "id": "2684054044dd9f335bab1f8a0d6e5465d9a1bf95",
+   "symbol": "BHARTIARTL",
+   "company": "Bharti Airtel Limited",
+   "category": "press_release",
+   "tier": "notable",
+   "first_at": "2026-12-16T19:18:28+05:30",
+   "last_at": "2026-12-16T19:18:28+05:30",
+   "headline": "Update on conversion of partly paid-up equity shares into fully paid-up equity shares, upon receipt of First and Final Call pursuant to Second Reminder Notice issued by the Company",
+   "summary": "Airtel converted 190,510 partly paid-up shares into fully paid-up shares (ISIN INE397D01024) effective Dec 17, 2026, after receiving first…",
+   "results": null,
+   "profile": null,
+   "documents": [
+    {
+     "title": "Update on conversion of partly paid-up equity shares into fully paid-up equity shares, upon receipt of First and Final Call pursuant to Second Reminder Notice issued by the Company",
+     "url": "https://nsearchives.nseindia.in/corporate/BHARTIARTL_16122026191737_STX_Intimation.pdf",
+     "filed_at": "2026-12-16T19:18:28+05:30"
+    }
+   ],
+   "price_change_pct": null,
+   "volume_multiple": null,
+   "price_date": null
+  },
+  {
+   "id": "986bd5be0efb149e44631c543aa2f7b6ded4e11b",
+   "symbol": "POLYCAB",
+   "company": "Polycab India Limited",
+   "category": "investor_meetings",
+   "tier": "routine",
+   "first_at": "2026-12-15T19:40:34+05:30",
+   "last_at": "2026-12-16T19:15:01+05:30",
+   "headline": "Analyst(s)/Investor(s) meet",
+   "summary": null,
+   "results": null,
+   "profile": null,
+   "documents": [
+    {
+     "title": "Analyst(s)/Investor(s) meet",
+     "url": "https://nsearchives.nseindia.in/corporate/POLYCAB_15122026194026_Intimationtostockexchange.pdf",
+     "filed_at": "2026-12-15T19:40:34+05:30"
+    },
+    {
+     "title": "Analyst(s)/Investor(s) meet",
+     "url": "https://nsearchives.nseindia.in/corporate/POLYCAB_16122026191450_Intimationtostockexchange.pdf",
+     "filed_at": "2026-12-16T19:15:01+05:30"
+    }
+   ],
+   "price_change_pct": -0.7,
+   "volume_multiple": 0.5,
+   "price_date": "2026-12-16"
+  },
+  {
+   "id": "a2bc83d0ddca5824a39df53a3d95978bfc29a076",
+   "symbol": "DMART",
+   "company": "Avenue Supermarts Limited",
+   "category": "fund_raise",
+   "tier": "notable",
+   "first_at": "2026-12-16T18:00:39+05:30",
+   "last_at": "2026-12-16T18:00:39+05:30",
+   "headline": "Allotment of Commercial Paper of Rs. 500 crores",
+   "summary": "Avenue Supermarts allotted Rs. 500 crores of unsecured Commercial Paper with ICRA A1+ rating, maturing on 16th March 2027 at 7.83% interest.",
+   "results": null,
+   "profile": null,
+   "documents": [
+    {
+     "title": "Allotment of Commercial Paper of Rs. 500 crores",
+     "url": "https://nsearchives.nseindia.in/corporate/DMART_16122026175907_CPAllotmentIntimation16122026.pdf",
+     "filed_at": "2026-12-16T18:00:39+05:30"
+    }
+   ],
+   "price_change_pct": null,
+   "volume_multiple": null,
+   "price_date": null
+  },
+  {
+   "id": "76159bab7f4f33e1f6d24520438fedfca4f032bd",
+   "symbol": "TRENT",
+   "company": "Trent Limited",
+   "category": "unclassified",
+   "tier": "routine",
+   "first_at": "2026-12-15T10:42:51+05:30",
+   "last_at": "2026-12-16T17:24:09+05:30",
+   "headline": "Notice of Special Window for re-lodgement of transfer requests of physical shares",
+   "summary": null,
+   "results": null,
+   "profile": null,
+   "documents": [
+    {
+     "title": "Notice of Special Window for re-lodgement of transfer requests of physical shares",
+     "url": "https://nsearchives.nseindia.in/corporate/TRENT_15122026104035_Reg30Noticeofrelodgementoftransferrequestsofphysicalshares.pdf",
+     "filed_at": "2026-12-15T10:42:51+05:30"
+    },
+    {
+     "title": "The Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015",
+     "url": "https://nsearchives.nseindia.in/corporate/TRENT_16122026172336_BSENSE31122026signed.pdf",
+     "filed_at": "2026-12-16T17:24:09+05:30"
+    }
+   ],
+   "price_change_pct": 1.3,
+   "volume_multiple": 0.9,
+   "price_date": "2026-12-15"
+  },
+  {
+   "id": "b906e1b0802e4ae297b1fca96c7bedf1da1334b3",
+   "symbol": "DMART",
+   "company": "Avenue Supermarts Limited",
+   "category": "press_release",
+   "tier": "notable",
+   "first_at": "2026-12-16T17:15:56+05:30",
+   "last_at": "2026-12-16T17:15:56+05:30",
+   "headline": "Store Opening",
+   "summary": "Avenue Supermarts opened a new store in Gotalawadi, Surat, Gujarat, taking its total store count to 523.",
+   "results": null,
+   "profile": null,
+   "documents": [
+    {
+     "title": "Store Opening",
+     "url": "https://nsearchives.nseindia.in/corporate/DMART_16122026171530_ASLInitmationStoreOpening16122026.pdf",
+     "filed_at": "2026-12-16T17:15:56+05:30"
+    }
+   ],
+   "price_change_pct": null,
+   "volume_multiple": null,
+   "price_date": null
+  },
+  {
+   "id": "fa10f15e0d1318e786ed58250b954e03530e3fc6",
+   "symbol": "HDFCBANK",
+   "company": "HDFC Bank Limited",
+   "category": "unclassified",
+   "tier": "routine",
+   "first_at": "2026-12-16T16:51:31+05:30",
+   "last_at": "2026-12-16T16:51:31+05:30",
+   "headline": "ESG Ratings",
+   "summary": null,
+   "results": null,
+   "profile": null,
+   "documents": [
+    {
+     "title": "ESG Ratings",
+     "url": "https://nsearchives.nseindia.in/corporate/HDFCBANK3_16122026165028_SE_Intimation-_ESG_rating.pdf",
+     "filed_at": "2026-12-16T16:51:31+05:30"
+    }
+   ],
+   "price_change_pct": null,
+   "volume_multiple": null,
+   "price_date": null
+  },
+  {
+   "id": "556ca5baa72c989d2f0d9f695da797ea7bd791d0",
+   "symbol": "TRENT",
+   "company": "Trent Limited",
+   "category": "postal_ballot",
+   "tier": "routine",
+   "first_at": "2026-12-16T15:07:38+05:30",
+   "last_at": "2026-12-16T15:07:38+05:30",
+   "headline": "Notice of Postal Ballot",
+   "summary": null,
+   "results": null,
+   "profile": null,
+   "documents": [
+    {
+     "title": "Notice of Postal Ballot",
+     "url": "https://nsearchives.nseindia.in/corporate/TRENT_16122026150718_PostalBallotNoticeAppointmentofDirectorsDec2026.pdf",
+     "filed_at": "2026-12-16T15:07:38+05:30"
+    }
+   ],
+   "price_change_pct": -1.5,
+   "volume_multiple": 1.5,
+   "price_date": "2026-12-16"
+  },
+  {
+   "id": "7859a04d980b18812b911744efea503ed5e45aa6",
+   "symbol": "DIXON",
+   "company": "Dixon Technologies (India) Limited",
+   "category": "investor_meetings",
+   "tier": "routine",
+   "first_at": "2026-12-15T16:16:00+05:30",
+   "last_at": "2026-12-16T14:12:23+05:30",
+   "headline": "Analyst/Institutional Investor Meet Outcome",
+   "summary": null,
+   "results": null,
+   "profile": null,
+   "documents": [
+    {
+     "title": "Analyst/Institutional Investor Meet Outcome",
+     "url": "https://nsearchives.nseindia.in/corporate/DIXON_15122026161447_InvestorMeetOutcome15122026.pdf",
+     "filed_at": "2026-12-15T16:16:00+05:30"
+    },
+    {
+     "title": "Analyst/Institutional Investor Meet Outcome",
+     "url": "https://nsearchives.nseindia.in/corporate/DIXON_16122026141152_InvestorMeetOutcome16122026.pdf",
+     "filed_at": "2026-12-16T14:12:23+05:30"
+    }
+   ],
+   "price_change_pct": -0.8,
+   "volume_multiple": 0.5,
+   "price_date": "2026-12-16"
+  },
+  {
+   "id": "eef6b7c06eef494d6c1e9052673049cfc47d7db6",
+   "symbol": "BAJFINANCE",
+   "company": "Bajaj Finance Limited",
+   "category": "fund_raise",
+   "tier": "notable",
+   "first_at": "2026-12-16T13:41:31+05:30",
+   "last_at": "2026-12-16T13:41:31+05:30",
+   "headline": "Allotment of 181500 Non Convertible Debentures at its meeting held on December 16, 2026",
+   "summary": "Bajaj Finance allotted 181,500 Secured NCDs at Rs. 1 Lakh face value, aggregating Rs. 1,823.84 crore, with 8.70% p.a. coupon and maturity…",
+   "results": null,
+   "profile": null,
+   "documents": [
+    {
+     "title": "Allotment of 181500 Non Convertible Debentures at its meeting held on December 16, 2026",
+     "url": "https://nsearchives.nseindia.in/corporate/BAJFINANCE_16122026134110_REG30_Allotment_intimation.pdf",
+     "filed_at": "2026-12-16T13:41:31+05:30"
+    }
+   ],
+   "price_change_pct": -1.4,
+   "volume_multiple": 0.6,
+   "price_date": "2026-12-16"
+  },
   {
    "id": "1e8ed0624aa41e0a8e87fdd0b469496832db6bf8",
    "symbol": "LT",
@@ -30,29 +275,6 @@
    "price_date": "2026-12-15"
   },
   {
-   "id": "986bd5be0efb149e44631c543aa2f7b6ded4e11b",
-   "symbol": "POLYCAB",
-   "company": "Polycab India Limited",
-   "category": "investor_meetings",
-   "tier": "routine",
-   "first_at": "2026-12-15T19:40:34+05:30",
-   "last_at": "2026-12-15T19:40:34+05:30",
-   "headline": "Analyst(s)/Investor(s) meet",
-   "summary": null,
-   "results": null,
-   "profile": null,
-   "documents": [
-    {
-     "title": "Analyst(s)/Investor(s) meet",
-     "url": "https://nsearchives.nseindia.in/corporate/POLYCAB_15122026194026_Intimationtostockexchange.pdf",
-     "filed_at": "2026-12-15T19:40:34+05:30"
-    }
-   ],
-   "price_change_pct": null,
-   "volume_multiple": null,
-   "price_date": null
-  },
-  {
    "id": "8a8ff3921465f105588be411c15b729405aac8f8",
    "symbol": "SUNPHARMA",
    "company": "Sun Pharmaceutical Industries Limited",
@@ -71,9 +293,9 @@
      "filed_at": "2026-12-15T17:56:37+05:30"
     }
    ],
-   "price_change_pct": null,
-   "volume_multiple": null,
-   "price_date": null
+   "price_change_pct": 2.0,
+   "volume_multiple": 2.1,
+   "price_date": "2026-12-16"
   },
   {
    "id": "0163d94bd54bf7ea5d38a9bfd0d64852a6049f98",
@@ -113,29 +335,6 @@
    "price_change_pct": -0.1,
    "volume_multiple": 1.0,
    "price_date": "2026-12-15"
-  },
-  {
-   "id": "7859a04d980b18812b911744efea503ed5e45aa6",
-   "symbol": "DIXON",
-   "company": "Dixon Technologies (India) Limited",
-   "category": "investor_meetings",
-   "tier": "routine",
-   "first_at": "2026-12-15T16:16:00+05:30",
-   "last_at": "2026-12-15T16:16:00+05:30",
-   "headline": "Analyst/Institutional Investor Meet Outcome",
-   "summary": null,
-   "results": null,
-   "profile": null,
-   "documents": [
-    {
-     "title": "Analyst/Institutional Investor Meet Outcome",
-     "url": "https://nsearchives.nseindia.in/corporate/DIXON_15122026161447_InvestorMeetOutcome15122026.pdf",
-     "filed_at": "2026-12-15T16:16:00+05:30"
-    }
-   ],
-   "price_change_pct": null,
-   "volume_multiple": null,
-   "price_date": null
   },
   {
    "id": "934ecb0918e650a75f0c0995e57dec9cbf7d5a42",
@@ -209,29 +408,6 @@
    ],
    "price_change_pct": 0.3,
    "volume_multiple": 0.7,
-   "price_date": "2026-12-15"
-  },
-  {
-   "id": "76159bab7f4f33e1f6d24520438fedfca4f032bd",
-   "symbol": "TRENT",
-   "company": "Trent Limited",
-   "category": "unclassified",
-   "tier": "routine",
-   "first_at": "2026-12-15T10:42:51+05:30",
-   "last_at": "2026-12-15T10:42:51+05:30",
-   "headline": "Notice of Special Window for re-lodgement of transfer requests of physical shares",
-   "summary": null,
-   "results": null,
-   "profile": null,
-   "documents": [
-    {
-     "title": "Notice of Special Window for re-lodgement of transfer requests of physical shares",
-     "url": "https://nsearchives.nseindia.in/corporate/TRENT_15122026104035_Reg30Noticeofrelodgementoftransferrequestsofphysicalshares.pdf",
-     "filed_at": "2026-12-15T10:42:51+05:30"
-    }
-   ],
-   "price_change_pct": 1.3,
-   "volume_multiple": 0.9,
    "price_date": "2026-12-15"
   },
   {
@@ -7939,122 +8115,6 @@
      "title": "Link of Recording",
      "url": "https://nsearchives.nseindia.com/corporate/HDFCBANK_17102026220738_SEintimation-RECORDING-17oct2026.pdf",
      "filed_at": "2026-10-17T22:09:24+05:30"
-    }
-   ],
-   "price_change_pct": -2.3,
-   "volume_multiple": 1.1,
-   "price_date": "2026-10-19"
-  },
-  {
-   "id": "e1ce7c0f468c1f46665646386c715aba7d61ee9f",
-   "symbol": "RELIANCE",
-   "company": "Reliance Industries Limited",
-   "category": "unclassified",
-   "tier": "routine",
-   "first_at": "2026-10-17T19:32:52+05:30",
-   "last_at": "2026-10-17T19:32:52+05:30",
-   "headline": "The newspaper clippings of the advertisement on the captioned subject published today are enclosed",
-   "summary": null,
-   "results": null,
-   "profile": null,
-   "documents": [
-    {
-     "title": "The newspaper clippings of the advertisement on the captioned subject published today are enclosed",
-     "url": "https://nsearchives.nseindia.com/corporate/PVIVINMA_17102026193113_RIL_SE_171026.pdf",
-     "filed_at": "2026-10-17T19:32:52+05:30"
-    }
-   ],
-   "price_change_pct": -0.8,
-   "volume_multiple": 1.1,
-   "price_date": "2026-10-19"
-  },
-  {
-   "id": "d2a32da10b5b83d5d7080eba325ac63579ba81e0",
-   "symbol": "HDFCBANK",
-   "company": "HDFC Bank Limited",
-   "category": "press_release",
-   "tier": "notable",
-   "first_at": "2026-10-17T16:14:18+05:30",
-   "last_at": "2026-10-17T16:14:18+05:30",
-   "headline": "Disclosure under Regulation 30 and other applicable regulations of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
-   "summary": "Board approved re-appointment of Independent Director Lily Vadera for 3 years from Nov 26, 2026, and accepted Deputy Managing Director…",
-   "results": null,
-   "profile": null,
-   "documents": [
-    {
-     "title": "Disclosure under Regulation 30 and other applicable regulations of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
-     "url": "https://nsearchives.nseindia.com/corporate/HDFCBANK_17102026161248_Stockexchangeintimation_LV_KB.pdf",
-     "filed_at": "2026-10-17T16:14:18+05:30"
-    }
-   ],
-   "price_change_pct": -2.3,
-   "volume_multiple": 1.1,
-   "price_date": "2026-10-19"
-  },
-  {
-   "id": "bb9a13d7c00bcf6fd69d58619e9b1107e18db83b",
-   "symbol": "HDFCBANK",
-   "company": "HDFC Bank Limited",
-   "category": "results",
-   "tier": "critical",
-   "first_at": "2026-10-17T13:56:22+05:30",
-   "last_at": "2026-10-17T15:15:29+05:30",
-   "headline": "The financial results for the period ended September 30, 2026",
-   "summary": null,
-   "results": {
-    "status": "ok",
-    "layout": "lender",
-    "basis": "consolidated",
-    "period_end": "2026-09-30",
-    "metrics": {
-     "NII": {
-      "current": 44464.2,
-      "prev_q": 42949.7,
-      "year_ago": 40252.98,
-      "qoq_pct": 3.5,
-      "yoy_pct": 10.5
-     },
-     "PPOP": {
-      "current": 32871.54,
-      "prev_q": 30996.0,
-      "year_ago": 30940.72,
-      "qoq_pct": 6.1,
-      "yoy_pct": 6.2
-     },
-     "PBT": {
-      "current": 28662.54,
-      "prev_q": 27193.16,
-      "year_ago": 26658.89,
-      "qoq_pct": 5.4,
-      "yoy_pct": 7.5
-     },
-     "PAT": {
-      "current": 21537.09,
-      "prev_q": 20382.69,
-      "year_ago": 20363.77,
-      "qoq_pct": 5.7,
-      "yoy_pct": 5.8
-     }
-    },
-    "not_applicable": [
-     "EBITDA"
-    ],
-    "missing": [],
-    "verified": true,
-    "mismatches": [],
-    "unit": "₹ Cr"
-   },
-   "profile": null,
-   "documents": [
-    {
-     "title": "The financial results for the period ended September 30, 2026",
-     "url": "https://nsearchives.nseindia.com/corporate/HDFCBANK_17102026135520_OutcomeofBMResults_17oct2026.pdf",
-     "filed_at": "2026-10-17T13:56:22+05:30"
-    },
-    {
-     "title": "Presentation",
-     "url": "https://nsearchives.nseindia.com/corporate/HDFCBANK_17102026151509_SE_Intimation_earningcall_presentation17oct2026.pdf",
-     "filed_at": "2026-10-17T15:15:29+05:30"
     }
    ],
    "price_change_pct": -2.3,

@@ -1,6 +1,186 @@
 {
- "as_of": "2026-12-16T12:17:31.753769+05:30",
+ "as_of": "2026-12-16T20:58:52.663967+05:30",
  "announcements": [
+  {
+   "announcement": {
+    "id": "48db4a95052c14b9dc6dc3e6ab86ba714a3d91b0",
+    "symbol": "INFY",
+    "company": "Infosys Limited",
+    "filed_at": "2026-12-16T20:56:44+05:30",
+    "subject": "Infosys Limited has informed the Exchange about Copy of Newspaper Publication",
+    "body": "",
+    "attachment_url": "https://nsearchives.nseindia.in/corporate/Infosys_16122026205534_SE_filing_Newspaper_ad.pdf",
+    "raw_category": "Copy of Newspaper Publication",
+    "source": "nse"
+   },
+   "category": "unclassified",
+   "tier": "routine",
+   "summary": null,
+   "results": null,
+   "profile": null
+  },
+  {
+   "announcement": {
+    "id": "2684054044dd9f335bab1f8a0d6e5465d9a1bf95",
+    "symbol": "BHARTIARTL",
+    "company": "Bharti Airtel Limited",
+    "filed_at": "2026-12-16T19:18:28+05:30",
+    "subject": "Bharti Airtel Limited has informed the Exchange regarding 'Update on conversion of partly paid-up equity shares into fully paid-up equity shares, upon receipt of First and Final Call pursuant to Second Reminder Notice issued by the Company.'",
+    "body": "",
+    "attachment_url": "https://nsearchives.nseindia.in/corporate/BHARTIARTL_16122026191737_STX_Intimation.pdf",
+    "raw_category": "Updates",
+    "source": "nse"
+   },
+   "category": "press_release",
+   "tier": "notable",
+   "summary": "Airtel converted 190,510 partly paid-up shares into fully paid-up shares (ISIN INE397D01024) effective Dec 17, 2026, after receiving first…",
+   "results": null,
+   "profile": null
+  },
+  {
+   "announcement": {
+    "id": "16e8b92163357d44375d4b9d8a38e30e3bbb7eb7",
+    "symbol": "POLYCAB",
+    "company": "Polycab India Limited",
+    "filed_at": "2026-12-16T19:15:01+05:30",
+    "subject": "Polycab India Limited has informed the Exchange about Analyst(s)/Investor(s) meet.",
+    "body": "",
+    "attachment_url": "https://nsearchives.nseindia.in/corporate/POLYCAB_16122026191450_Intimationtostockexchange.pdf",
+    "raw_category": "General Updates",
+    "source": "nse"
+   },
+   "category": "investor_meetings",
+   "tier": "routine",
+   "summary": null,
+   "results": null,
+   "profile": null
+  },
+  {
+   "announcement": {
+    "id": "a2bc83d0ddca5824a39df53a3d95978bfc29a076",
+    "symbol": "DMART",
+    "company": "Avenue Supermarts Limited",
+    "filed_at": "2026-12-16T18:00:39+05:30",
+    "subject": "Avenue Supermarts Limited has informed the Exchange about allotment of Commercial Paper of Rs. 500 crores",
+    "body": "",
+    "attachment_url": "https://nsearchives.nseindia.in/corporate/DMART_16122026175907_CPAllotmentIntimation16122026.pdf",
+    "raw_category": "General Updates",
+    "source": "nse"
+   },
+   "category": "fund_raise",
+   "tier": "notable",
+   "summary": "Avenue Supermarts allotted Rs. 500 crores of unsecured Commercial Paper with ICRA A1+ rating, maturing on 16th March 2027 at 7.83% interest.",
+   "results": null,
+   "profile": null
+  },
+  {
+   "announcement": {
+    "id": "3dacceef57fcae616edcf3f37e9d520ac09de30c",
+    "symbol": "TRENT",
+    "company": "Trent Limited",
+    "filed_at": "2026-12-16T17:24:09+05:30",
+    "subject": "Trent Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015",
+    "body": "",
+    "attachment_url": "https://nsearchives.nseindia.in/corporate/TRENT_16122026172336_BSENSE31122026signed.pdf",
+    "raw_category": "Trading Window",
+    "source": "nse"
+   },
+   "category": "unclassified",
+   "tier": "routine",
+   "summary": null,
+   "results": null,
+   "profile": null
+  },
+  {
+   "announcement": {
+    "id": "b906e1b0802e4ae297b1fca96c7bedf1da1334b3",
+    "symbol": "DMART",
+    "company": "Avenue Supermarts Limited",
+    "filed_at": "2026-12-16T17:15:56+05:30",
+    "subject": "Avenue Supermarts Limited has informed the Exchange regarding 'Store Opening'.",
+    "body": "",
+    "attachment_url": "https://nsearchives.nseindia.in/corporate/DMART_16122026171530_ASLInitmationStoreOpening16122026.pdf",
+    "raw_category": "Updates",
+    "source": "nse"
+   },
+   "category": "press_release",
+   "tier": "notable",
+   "summary": "Avenue Supermarts opened a new store in Gotalawadi, Surat, Gujarat, taking its total store count to 523.",
+   "results": null,
+   "profile": null
+  },
+  {
+   "announcement": {
+    "id": "fa10f15e0d1318e786ed58250b954e03530e3fc6",
+    "symbol": "HDFCBANK",
+    "company": "HDFC Bank Limited",
+    "filed_at": "2026-12-16T16:51:31+05:30",
+    "subject": "HDFC Bank Limited has informed the Exchange regarding 'ESG Ratings'.",
+    "body": "",
+    "attachment_url": "https://nsearchives.nseindia.in/corporate/HDFCBANK3_16122026165028_SE_Intimation-_ESG_rating.pdf",
+    "raw_category": "Updates",
+    "source": "nse"
+   },
+   "category": "unclassified",
+   "tier": "routine",
+   "summary": null,
+   "results": null,
+   "profile": null
+  },
+  {
+   "announcement": {
+    "id": "556ca5baa72c989d2f0d9f695da797ea7bd791d0",
+    "symbol": "TRENT",
+    "company": "Trent Limited",
+    "filed_at": "2026-12-16T15:07:38+05:30",
+    "subject": "Trent Limited has informed the Exchange regarding Notice of Postal Ballot",
+    "body": "",
+    "attachment_url": "https://nsearchives.nseindia.in/corporate/TRENT_16122026150718_PostalBallotNoticeAppointmentofDirectorsDec2026.pdf",
+    "raw_category": "Shareholders meeting",
+    "source": "nse"
+   },
+   "category": "postal_ballot",
+   "tier": "routine",
+   "summary": null,
+   "results": null,
+   "profile": null
+  },
+  {
+   "announcement": {
+    "id": "5e5b0ffd55297296868a74f325ad8bcfd009f9c5",
+    "symbol": "DIXON",
+    "company": "Dixon Technologies (India) Limited",
+    "filed_at": "2026-12-16T14:12:23+05:30",
+    "subject": "Dixon Technologies (India) Limited has informed the Exchange about Analyst/Institutional Investor Meet Outcome",
+    "body": "",
+    "attachment_url": "https://nsearchives.nseindia.in/corporate/DIXON_16122026141152_InvestorMeetOutcome16122026.pdf",
+    "raw_category": "Analysts/Institutional Investor Meet/Con. Call Updates",
+    "source": "nse"
+   },
+   "category": "investor_meetings",
+   "tier": "routine",
+   "summary": null,
+   "results": null,
+   "profile": null
+  },
+  {
+   "announcement": {
+    "id": "eef6b7c06eef494d6c1e9052673049cfc47d7db6",
+    "symbol": "BAJFINANCE",
+    "company": "Bajaj Finance Limited",
+    "filed_at": "2026-12-16T13:41:31+05:30",
+    "subject": "Bajaj Finance Limited has informed the Exchange regarding allotment of 181500 Non Convertible Debentures at its meeting held on December 16, 2026",
+    "body": "",
+    "attachment_url": "https://nsearchives.nseindia.in/corporate/BAJFINANCE_16122026134110_REG30_Allotment_intimation.pdf",
+    "raw_category": "Allotment of Securities",
+    "source": "nse"
+   },
+   "category": "fund_raise",
+   "tier": "notable",
+   "summary": "Bajaj Finance allotted 181,500 Secured NCDs at Rs. 1 Lakh face value, aggregating Rs. 1,823.84 crore, with 8.70% p.a. coupon and maturity…",
+   "results": null,
+   "profile": null
+  },
   {
    "announcement": {
     "id": "50ff30fa2e2ce1b634dbc471583d0cf918ff04d2",
@@ -7543,120 +7723,6 @@
    "tier": "routine",
    "summary": null,
    "results": null,
-   "profile": null
-  },
-  {
-   "announcement": {
-    "id": "e1ce7c0f468c1f46665646386c715aba7d61ee9f",
-    "symbol": "RELIANCE",
-    "company": "Reliance Industries Limited",
-    "filed_at": "2026-10-17T19:32:52+05:30",
-    "subject": "The newspaper clippings of the advertisement on the captioned subject published today are enclosed.",
-    "body": "",
-    "attachment_url": "https://nsearchives.nseindia.com/corporate/PVIVINMA_17102026193113_RIL_SE_171026.pdf",
-    "raw_category": "Updates",
-    "source": "nse"
-   },
-   "category": "unclassified",
-   "tier": "routine",
-   "summary": null,
-   "results": null,
-   "profile": null
-  },
-  {
-   "announcement": {
-    "id": "d2a32da10b5b83d5d7080eba325ac63579ba81e0",
-    "symbol": "HDFCBANK",
-    "company": "HDFC Bank Limited",
-    "filed_at": "2026-10-17T16:14:18+05:30",
-    "subject": "HDFC Bank Limited has informed the Exchange regarding disclosure under Regulation 30 and other applicable regulations of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
-    "body": "",
-    "attachment_url": "https://nsearchives.nseindia.com/corporate/HDFCBANK_17102026161248_Stockexchangeintimation_LV_KB.pdf",
-    "raw_category": "General Updates",
-    "source": "nse"
-   },
-   "category": "press_release",
-   "tier": "notable",
-   "summary": "Board approved re-appointment of Independent Director Lily Vadera for 3 years from Nov 26, 2026, and accepted Deputy Managing Director…",
-   "results": null,
-   "profile": null
-  },
-  {
-   "announcement": {
-    "id": "5f964ab5f6a5991ad8b50ff43689da659999fd95",
-    "symbol": "HDFCBANK",
-    "company": "HDFC Bank Limited",
-    "filed_at": "2026-10-17T15:15:29+05:30",
-    "subject": "HDFC Bank Limited has informed the Exchange about Presentation",
-    "body": "",
-    "attachment_url": "https://nsearchives.nseindia.com/corporate/HDFCBANK_17102026151509_SE_Intimation_earningcall_presentation17oct2026.pdf",
-    "raw_category": "Analysts/Institutional Investor Meet/Con. Call Updates",
-    "source": "nse"
-   },
-   "category": "results",
-   "tier": "critical",
-   "summary": null,
-   "results": null,
-   "profile": null
-  },
-  {
-   "announcement": {
-    "id": "bb9a13d7c00bcf6fd69d58619e9b1107e18db83b",
-    "symbol": "HDFCBANK",
-    "company": "HDFC Bank Limited",
-    "filed_at": "2026-10-17T13:56:22+05:30",
-    "subject": "HDFC Bank Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
-    "body": "",
-    "attachment_url": "https://nsearchives.nseindia.com/corporate/HDFCBANK_17102026135520_OutcomeofBMResults_17oct2026.pdf",
-    "raw_category": "Outcome of Board Meeting",
-    "source": "nse"
-   },
-   "category": "results",
-   "tier": "critical",
-   "summary": null,
-   "results": {
-    "status": "ok",
-    "layout": "lender",
-    "basis": "consolidated",
-    "period_end": "2026-09-30",
-    "metrics": {
-     "NII": {
-      "current": 44464.2,
-      "prev_q": 42949.7,
-      "year_ago": 40252.98,
-      "qoq_pct": 3.5,
-      "yoy_pct": 10.5
-     },
-     "PPOP": {
-      "current": 32871.54,
-      "prev_q": 30996.0,
-      "year_ago": 30940.72,
-      "qoq_pct": 6.1,
-      "yoy_pct": 6.2
-     },
-     "PBT": {
-      "current": 28662.54,
-      "prev_q": 27193.16,
-      "year_ago": 26658.89,
-      "qoq_pct": 5.4,
-      "yoy_pct": 7.5
-     },
-     "PAT": {
-      "current": 21537.09,
-      "prev_q": 20382.69,
-      "year_ago": 20363.77,
-      "qoq_pct": 5.7,
-      "yoy_pct": 5.8
-     }
-    },
-    "not_applicable": [
-     "EBITDA"
-    ],
-    "missing": [],
-    "verified": true,
-    "mismatches": [],
-    "unit": "₹ Cr"
-   },
    "profile": null
   }
  ],
