@@ -1,6 +1,165 @@
 {
- "as_of": "2026-12-17T03:25:42.951759+05:30",
+ "as_of": "2026-12-17T15:39:01.148370+05:30",
  "events": [
+  {
+   "id": "fa10f15e0d1318e786ed58250b954e03530e3fc6",
+   "symbol": "HDFCBANK",
+   "company": "HDFC Bank Limited",
+   "category": "unclassified",
+   "tier": "routine",
+   "first_at": "2026-12-16T16:51:31+05:30",
+   "last_at": "2026-12-17T14:21:28+05:30",
+   "headline": "ESG Ratings",
+   "summary": null,
+   "results": null,
+   "profile": null,
+   "documents": [
+    {
+     "title": "ESG Ratings",
+     "url": "https://nsearchives.nseindia.in/corporate/HDFCBANK3_16122026165028_SE_Intimation-_ESG_rating.pdf",
+     "filed_at": "2026-12-16T16:51:31+05:30"
+    },
+    {
+     "title": "Allotment of 1296876 Shares",
+     "url": "https://nsearchives.nseindia.in/corporate/HDFCBANK3_17122026142050_SELetterESOP17122026.pdf",
+     "filed_at": "2026-12-17T14:21:28+05:30"
+    }
+   ],
+   "price_change_pct": null,
+   "volume_multiple": null,
+   "price_date": null
+  },
+  {
+   "id": "f9e8d125167af24478195e6f40e1800374f294f2",
+   "symbol": "LT",
+   "company": "Larsen & Toubro Limited",
+   "category": "management_change",
+   "tier": "critical",
+   "first_at": "2026-12-17T14:09:44+05:30",
+   "last_at": "2026-12-17T14:09:44+05:30",
+   "headline": "The sad demise of Shri A. M. Naik, Chairman Emeritus",
+   "summary": null,
+   "results": null,
+   "profile": {
+    "name": "Shri A. M. Naik",
+    "role": "Chairman Emeritus",
+    "change": "resigned",
+    "effective_date": "December 16, 2026",
+    "background": "Joined the Company in 1965 and went on to serve as its Chief Executive Officer and Managing Director in 1999, followed by his appointment as Chairman in 2003, becoming the first employee in the Company's history to rise to this position. He was conferred the title of Chairman…",
+    "prior_roles": [
+     "Chief Executive Officer and Managing Director",
+     "Chairman",
+     "Chairman Emeritus"
+    ]
+   },
+   "documents": [
+    {
+     "title": "The sad demise of Shri A. M. Naik, Chairman Emeritus",
+     "url": "https://nsearchives.nseindia.in/corporate/PAM_17122026140907_AMNIntimation17122026.pdf",
+     "filed_at": "2026-12-17T14:09:44+05:30"
+    }
+   ],
+   "price_change_pct": null,
+   "volume_multiple": null,
+   "price_date": null
+  },
+  {
+   "id": "5089ce03144fe91663ab6de9eac42937454802df",
+   "symbol": "DIXON",
+   "company": "Dixon Technologies (India) Limited",
+   "category": "investor_meetings",
+   "tier": "routine",
+   "first_at": "2026-12-17T13:52:33+05:30",
+   "last_at": "2026-12-17T13:52:33+05:30",
+   "headline": "Outcome of Analyst/ Institutional Investor Meet",
+   "summary": null,
+   "results": null,
+   "profile": null,
+   "documents": [
+    {
+     "title": "Outcome of Analyst/ Institutional Investor Meet",
+     "url": "https://nsearchives.nseindia.in/corporate/DIXON_17122026135216_InvestorMeetOutcome17122026.pdf",
+     "filed_at": "2026-12-17T13:52:33+05:30"
+    }
+   ],
+   "price_change_pct": null,
+   "volume_multiple": null,
+   "price_date": null
+  },
+  {
+   "id": "d7bfa427058e3273d1a35a6939d7608dd3e08dfc",
+   "symbol": "ITC",
+   "company": "ITC Limited",
+   "category": "unclassified",
+   "tier": "routine",
+   "first_at": "2026-12-17T11:55:16+05:30",
+   "last_at": "2026-12-17T11:55:16+05:30",
+   "headline": "Allotment of 271500 securities pursuant to ESOP/ESPS at its meeting held on December 17, 2026",
+   "summary": null,
+   "results": null,
+   "profile": null,
+   "documents": [
+    {
+     "title": "Allotment of 271500 securities pursuant to ESOP/ESPS at its meeting held on December 17, 2026",
+     "url": "https://nsearchives.nseindia.in/corporate/ITC_17122026115508_SE.pdf",
+     "filed_at": "2026-12-17T11:55:16+05:30"
+    }
+   ],
+   "price_change_pct": null,
+   "volume_multiple": null,
+   "price_date": null
+  },
+  {
+   "id": "556ca5baa72c989d2f0d9f695da797ea7bd791d0",
+   "symbol": "TRENT",
+   "company": "Trent Limited",
+   "category": "postal_ballot",
+   "tier": "routine",
+   "first_at": "2026-12-16T15:07:38+05:30",
+   "last_at": "2026-12-17T11:07:05+05:30",
+   "headline": "Notice of Postal Ballot",
+   "summary": null,
+   "results": null,
+   "profile": null,
+   "documents": [
+    {
+     "title": "Notice of Postal Ballot",
+     "url": "https://nsearchives.nseindia.in/corporate/TRENT_16122026150718_PostalBallotNoticeAppointmentofDirectorsDec2026.pdf",
+     "filed_at": "2026-12-16T15:07:38+05:30"
+    },
+    {
+     "title": "Newspaper Publication confirming the dispatch of Postal Ballot Notice",
+     "url": "https://nsearchives.nseindia.in/corporate/TRENT_17122026110609_Reg30NewspaperAdvertisementPostalBallotNoticeDec2026.pdf",
+     "filed_at": "2026-12-17T11:07:05+05:30"
+    }
+   ],
+   "price_change_pct": -1.5,
+   "volume_multiple": 1.4,
+   "price_date": "2026-12-16"
+  },
+  {
+   "id": "0780eeb8860fbefdf53e3093754592096188f63a",
+   "symbol": "RELIANCE",
+   "company": "Reliance Industries Limited",
+   "category": "press_release",
+   "tier": "notable",
+   "first_at": "2026-12-17T08:20:44+05:30",
+   "last_at": "2026-12-17T08:20:44+05:30",
+   "headline": "Please find attached a media release by the Company, titled Reliance in partnership with ONGC Videsh and Repsol signs agreement with PDVSA for Carabobo 1 Centro Norte project",
+   "summary": "Reliance, OVL and Repsol signed a JV with PDVSA for Carabobo 1 Centro Norte, each holding one-third interest, targeting production…",
+   "results": null,
+   "profile": null,
+   "documents": [
+    {
+     "title": "Please find attached a media release by the Company, titled Reliance in partnership with ONGC Videsh and Repsol signs agreement with PDVSA for Carabobo 1 Centro Norte project",
+     "url": "https://nsearchives.nseindia.in/corporate/kavinavora_17122026081958_17122026.pdf",
+     "filed_at": "2026-12-17T08:20:44+05:30"
+    }
+   ],
+   "price_change_pct": null,
+   "volume_multiple": null,
+   "price_date": null
+  },
   {
    "id": "48db4a95052c14b9dc6dc3e6ab86ba714a3d91b0",
    "symbol": "INFY",
@@ -71,9 +230,9 @@
      "filed_at": "2026-12-16T19:15:01+05:30"
     }
    ],
-   "price_change_pct": null,
-   "volume_multiple": null,
-   "price_date": null
+   "price_change_pct": -0.7,
+   "volume_multiple": 0.5,
+   "price_date": "2026-12-16"
   },
   {
    "id": "a2bc83d0ddca5824a39df53a3d95978bfc29a076",
@@ -150,52 +309,6 @@
    "price_date": null
   },
   {
-   "id": "fa10f15e0d1318e786ed58250b954e03530e3fc6",
-   "symbol": "HDFCBANK",
-   "company": "HDFC Bank Limited",
-   "category": "unclassified",
-   "tier": "routine",
-   "first_at": "2026-12-16T16:51:31+05:30",
-   "last_at": "2026-12-16T16:51:31+05:30",
-   "headline": "ESG Ratings",
-   "summary": null,
-   "results": null,
-   "profile": null,
-   "documents": [
-    {
-     "title": "ESG Ratings",
-     "url": "https://nsearchives.nseindia.in/corporate/HDFCBANK3_16122026165028_SE_Intimation-_ESG_rating.pdf",
-     "filed_at": "2026-12-16T16:51:31+05:30"
-    }
-   ],
-   "price_change_pct": null,
-   "volume_multiple": null,
-   "price_date": null
-  },
-  {
-   "id": "556ca5baa72c989d2f0d9f695da797ea7bd791d0",
-   "symbol": "TRENT",
-   "company": "Trent Limited",
-   "category": "postal_ballot",
-   "tier": "routine",
-   "first_at": "2026-12-16T15:07:38+05:30",
-   "last_at": "2026-12-16T15:07:38+05:30",
-   "headline": "Notice of Postal Ballot",
-   "summary": null,
-   "results": null,
-   "profile": null,
-   "documents": [
-    {
-     "title": "Notice of Postal Ballot",
-     "url": "https://nsearchives.nseindia.in/corporate/TRENT_16122026150718_PostalBallotNoticeAppointmentofDirectorsDec2026.pdf",
-     "filed_at": "2026-12-16T15:07:38+05:30"
-    }
-   ],
-   "price_change_pct": null,
-   "volume_multiple": null,
-   "price_date": null
-  },
-  {
    "id": "7859a04d980b18812b911744efea503ed5e45aa6",
    "symbol": "DIXON",
    "company": "Dixon Technologies (India) Limited",
@@ -219,9 +332,9 @@
      "filed_at": "2026-12-16T14:12:23+05:30"
     }
    ],
-   "price_change_pct": null,
-   "volume_multiple": null,
-   "price_date": null
+   "price_change_pct": -0.8,
+   "volume_multiple": 0.5,
+   "price_date": "2026-12-16"
   },
   {
    "id": "eef6b7c06eef494d6c1e9052673049cfc47d7db6",
@@ -242,9 +355,9 @@
      "filed_at": "2026-12-16T13:41:31+05:30"
     }
    ],
-   "price_change_pct": null,
-   "volume_multiple": null,
-   "price_date": null
+   "price_change_pct": -1.4,
+   "volume_multiple": 0.5,
+   "price_date": "2026-12-16"
   },
   {
    "id": "1e8ed0624aa41e0a8e87fdd0b469496832db6bf8",
@@ -293,9 +406,9 @@
      "filed_at": "2026-12-15T17:56:37+05:30"
     }
    ],
-   "price_change_pct": null,
-   "volume_multiple": null,
-   "price_date": null
+   "price_change_pct": 2.0,
+   "volume_multiple": 2.1,
+   "price_date": "2026-12-16"
   },
   {
    "id": "0163d94bd54bf7ea5d38a9bfd0d64852a6049f98",
