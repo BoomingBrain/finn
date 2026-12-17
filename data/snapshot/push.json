@@ -1,6 +1,24 @@
 {
- "as_of": "2026-12-17T16:33:09.235836+05:30",
+ "as_of": "2026-12-17T23:27:39.750606+05:30",
  "announcements": [
+  {
+   "announcement": {
+    "id": "b3f6bba1291f939435d636ef6bc2b0d3750bb8d1",
+    "symbol": "PERSISTENT",
+    "company": "Persistent Systems Limited",
+    "filed_at": "2026-12-17T17:20:51+05:30",
+    "subject": "Persistent Systems Limited has informed the Exchange regarding 'Intimation of proposed Secondary Market Purchase of Persistent Shares by ESOPTrust of the Company in a scheduled manner'.",
+    "body": "",
+    "attachment_url": "https://nsearchives.nseindia.in/corporate/PERSISTENTUSER1_17122026172024_IntimationofscheduledpurchasefromthesecondarymarketDec172026signed.pdf",
+    "raw_category": "Updates",
+    "source": "nse"
+   },
+   "category": "insider_trading",
+   "tier": "notable",
+   "summary": "ESOP Trust will buy up to 50,000 additional Persistent shares via multiple secondary market tranches from Dec 18 to Dec 31, 2026, to meet…",
+   "results": null,
+   "profile": null
+  },
   {
    "announcement": {
     "id": "0ba4ff10d7b2e2e95f4b84d47ffe58276b381fc7",
@@ -7800,31 +7818,6 @@
    "summary": "L&T's PAH vertical secured a Limited Notice to Proceed for the New Tashkent International Airport EPC project in Uzbekistan, with…",
    "results": null,
    "profile": null
-  },
-  {
-   "announcement": {
-    "id": "1dc7dd647e27fe7ddda04ec6a30807e91b68afc4",
-    "symbol": "TRENT",
-    "company": "Trent Limited",
-    "filed_at": "2026-10-18T18:47:05+05:30",
-    "subject": "Trent Limited has informed the Exchange regarding Intimation of resignation of Non-Executive Non-Independent Director of the Company.",
-    "body": "",
-    "attachment_url": "https://nsearchives.nseindia.com/corporate/TRENT_18102026184315_Intimation_of_Resignation_of_NED.pdf",
-    "raw_category": "Resignation",
-    "source": "nse"
-   },
-   "category": "management_change",
-   "tier": "critical",
-   "summary": null,
-   "results": null,
-   "profile": {
-    "name": "Harish Bhat",
-    "role": "Non-Executive Non-Independent Director",
-    "change": "resigned",
-    "effective_date": "17th October 2026",
-    "background": "",
-    "prior_roles": []
-   }
   }
  ],
  "failed_sources": []

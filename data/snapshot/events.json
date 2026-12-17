@@ -1,6 +1,29 @@
 {
- "as_of": "2026-12-17T16:33:09.235836+05:30",
+ "as_of": "2026-12-17T23:27:39.750606+05:30",
  "events": [
+  {
+   "id": "b3f6bba1291f939435d636ef6bc2b0d3750bb8d1",
+   "symbol": "PERSISTENT",
+   "company": "Persistent Systems Limited",
+   "category": "insider_trading",
+   "tier": "notable",
+   "first_at": "2026-12-17T17:20:51+05:30",
+   "last_at": "2026-12-17T17:20:51+05:30",
+   "headline": "Intimation of proposed Secondary Market Purchase of Persistent Shares by ESOPTrust of the Company in a scheduled manner",
+   "summary": "ESOP Trust will buy up to 50,000 additional Persistent shares via multiple secondary market tranches from Dec 18 to Dec 31, 2026, to meet…",
+   "results": null,
+   "profile": null,
+   "documents": [
+    {
+     "title": "Intimation of proposed Secondary Market Purchase of Persistent Shares by ESOPTrust of the Company in a scheduled manner",
+     "url": "https://nsearchives.nseindia.in/corporate/PERSISTENTUSER1_17122026172024_IntimationofscheduledpurchasefromthesecondarymarketDec172026signed.pdf",
+     "filed_at": "2026-12-17T17:20:51+05:30"
+    }
+   ],
+   "price_change_pct": null,
+   "volume_multiple": null,
+   "price_date": null
+  },
   {
    "id": "fa10f15e0d1318e786ed58250b954e03530e3fc6",
    "symbol": "HDFCBANK",
@@ -7958,14 +7981,14 @@
    "price_date": "2026-10-21"
   },
   {
-   "id": "1dc7dd647e27fe7ddda04ec6a30807e91b68afc4",
+   "id": "9cd4953faa42feb80fc7cc6c1fa533111956ff49",
    "symbol": "TRENT",
    "company": "Trent Limited",
    "category": "management_change",
    "tier": "critical",
-   "first_at": "2026-10-18T18:47:05+05:30",
+   "first_at": "2026-10-19T17:25:08+05:30",
    "last_at": "2026-10-19T17:25:08+05:30",
-   "headline": "Intimation of resignation of Non-Executive Non-Independent Director of the Company",
+   "headline": "Resignation of Director/KMP/SMP",
    "summary": null,
    "results": null,
    "profile": {
@@ -7978,19 +8001,14 @@
    },
    "documents": [
     {
-     "title": "Intimation of resignation of Non-Executive Non-Independent Director of the Company",
-     "url": "https://nsearchives.nseindia.com/corporate/TRENT_18102026184315_Intimation_of_Resignation_of_NED.pdf",
-     "filed_at": "2026-10-18T18:47:05+05:30"
-    },
-    {
      "title": "Resignation of Director/KMP/SMP",
      "url": "https://nsearchives.nseindia.com/corporate/TRENT_ROID_100856_KMP_Doc.zip",
      "filed_at": "2026-10-19T17:25:08+05:30"
     }
    ],
-   "price_change_pct": -2.3,
+   "price_change_pct": -2.4,
    "volume_multiple": 0.7,
-   "price_date": "2026-10-19"
+   "price_date": "2026-10-21"
   },
   {
    "id": "853bd81e2686585a05206590e3b859c6779f63c4",
