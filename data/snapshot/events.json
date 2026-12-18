@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-18T00:08:05.355906+05:30",
+ "as_of": "2026-12-18T11:07:48.701207+05:30",
  "events": [
   {
    "id": "b3f6bba1291f939435d636ef6bc2b0d3750bb8d1",
@@ -48,9 +48,9 @@
      "filed_at": "2026-12-17T14:21:28+05:30"
     }
    ],
-   "price_change_pct": null,
-   "volume_multiple": null,
-   "price_date": null
+   "price_change_pct": -0.2,
+   "volume_multiple": 0.9,
+   "price_date": "2026-12-17"
   },
   {
    "id": "f9e8d125167af24478195e6f40e1800374f294f2",
@@ -82,9 +82,9 @@
      "filed_at": "2026-12-17T14:09:44+05:30"
     }
    ],
-   "price_change_pct": null,
-   "volume_multiple": null,
-   "price_date": null
+   "price_change_pct": 0.0,
+   "volume_multiple": 0.8,
+   "price_date": "2026-12-17"
   },
   {
    "id": "5089ce03144fe91663ab6de9eac42937454802df",
@@ -128,9 +128,9 @@
      "filed_at": "2026-12-17T11:55:16+05:30"
     }
    ],
-   "price_change_pct": null,
-   "volume_multiple": null,
-   "price_date": null
+   "price_change_pct": 1.9,
+   "volume_multiple": 1.3,
+   "price_date": "2026-12-17"
   },
   {
    "id": "556ca5baa72c989d2f0d9f695da797ea7bd791d0",
@@ -179,9 +179,9 @@
      "filed_at": "2026-12-17T08:20:44+05:30"
     }
    ],
-   "price_change_pct": null,
-   "volume_multiple": null,
-   "price_date": null
+   "price_change_pct": 0.3,
+   "volume_multiple": 1.1,
+   "price_date": "2026-12-17"
   },
   {
    "id": "48db4a95052c14b9dc6dc3e6ab86ba714a3d91b0",
@@ -202,9 +202,9 @@
      "filed_at": "2026-12-16T20:56:44+05:30"
     }
    ],
-   "price_change_pct": null,
-   "volume_multiple": null,
-   "price_date": null
+   "price_change_pct": -2.9,
+   "volume_multiple": 0.8,
+   "price_date": "2026-12-17"
   },
   {
    "id": "2684054044dd9f335bab1f8a0d6e5465d9a1bf95",
@@ -225,9 +225,9 @@
      "filed_at": "2026-12-16T19:18:28+05:30"
     }
    ],
-   "price_change_pct": null,
-   "volume_multiple": null,
-   "price_date": null
+   "price_change_pct": 0.9,
+   "volume_multiple": 0.6,
+   "price_date": "2026-12-17"
   },
   {
    "id": "986bd5be0efb149e44631c543aa2f7b6ded4e11b",
@@ -276,9 +276,9 @@
      "filed_at": "2026-12-16T18:00:39+05:30"
     }
    ],
-   "price_change_pct": null,
-   "volume_multiple": null,
-   "price_date": null
+   "price_change_pct": -0.5,
+   "volume_multiple": 0.6,
+   "price_date": "2026-12-17"
   },
   {
    "id": "76159bab7f4f33e1f6d24520438fedfca4f032bd",
@@ -327,9 +327,9 @@
      "filed_at": "2026-12-16T17:15:56+05:30"
     }
    ],
-   "price_change_pct": null,
-   "volume_multiple": null,
-   "price_date": null
+   "price_change_pct": -0.5,
+   "volume_multiple": 0.6,
+   "price_date": "2026-12-17"
   },
   {
    "id": "7859a04d980b18812b911744efea503ed5e45aa6",
@@ -8182,52 +8182,6 @@
    "price_change_pct": 3.3,
    "volume_multiple": 1.5,
    "price_date": "2026-10-21"
-  },
-  {
-   "id": "2d86316e309b057518bd1ddf5df82c14893a39c3",
-   "symbol": "TRENT",
-   "company": "Trent Limited",
-   "category": "unclassified",
-   "tier": "routine",
-   "first_at": "2026-10-19T11:00:59+05:30",
-   "last_at": "2026-10-19T11:00:59+05:30",
-   "headline": "Notice of Special Window for re-lodgement of transfer requests of physical shares",
-   "summary": null,
-   "results": null,
-   "profile": null,
-   "documents": [
-    {
-     "title": "Notice of Special Window for re-lodgement of transfer requests of physical shares",
-     "url": "https://nsearchives.nseindia.com/corporate/TRENT_19102026105951_Reg30Noticeofrelodgementoftransferrequestsofphysicalshares.pdf",
-     "filed_at": "2026-10-19T11:00:59+05:30"
-    }
-   ],
-   "price_change_pct": -2.3,
-   "volume_multiple": 0.7,
-   "price_date": "2026-10-19"
-  },
-  {
-   "id": "c60be298f1c71a718b5e0d4ee819b998e9af2ec1",
-   "symbol": "LT",
-   "company": "Larsen & Toubro Limited",
-   "category": "press_release",
-   "tier": "notable",
-   "first_at": "2026-10-19T10:18:20+05:30",
-   "last_at": "2026-10-19T10:18:20+05:30",
-   "headline": "Bagging/Receiving of orders/contracts",
-   "summary": "L&T's PAH vertical secured a Limited Notice to Proceed for the New Tashkent International Airport EPC project in Uzbekistan, with…",
-   "results": null,
-   "profile": null,
-   "documents": [
-    {
-     "title": "Bagging/Receiving of orders/contracts",
-     "url": "https://nsearchives.nseindia.com/corporate/PAM_19102026101805_PressRelease19102026.pdf",
-     "filed_at": "2026-10-19T10:18:20+05:30"
-    }
-   ],
-   "price_change_pct": 1.0,
-   "volume_multiple": 1.3,
-   "price_date": "2026-10-19"
   }
  ]
 }
