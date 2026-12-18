@@ -1,6 +1,60 @@
 {
- "as_of": "2026-12-18T16:08:50.495086+05:30",
+ "as_of": "2026-12-18T23:15:22.100991+05:30",
  "announcements": [
+  {
+   "announcement": {
+    "id": "730a37b40acd99c58e845dc3d991cce8493b81d2",
+    "symbol": "RELIANCE",
+    "company": "Reliance Industries Limited",
+    "filed_at": "2026-12-18T23:15:05+05:30",
+    "subject": "This is to inform that Radisys Systems Equipment Trading (Shanghai) Co., Ltd. ( Radisys Shanghai ), a step-down subsidiary of the Company, had filed for voluntary dissolution and as per certificate received from China (Shanghai) Pilot Free Trade Zone Administration for Market Regulation, Radisys Shanghai stands dissolved effective December 16, 2026.",
+    "body": "",
+    "attachment_url": "https://nsearchives.nseindia.in/corporate/kavinavora_18122026231440_SE18122026.pdf",
+    "raw_category": "Other Restructuring",
+    "source": "nse"
+   },
+   "category": "unclassified",
+   "tier": "routine",
+   "summary": null,
+   "results": null,
+   "profile": null
+  },
+  {
+   "announcement": {
+    "id": "9357a1d41b15d3d83878039ece84b9905d7312b7",
+    "symbol": "SUNPHARMA",
+    "company": "Sun Pharmaceutical Industries Limited",
+    "filed_at": "2026-12-18T19:51:08+05:30",
+    "subject": "Sun Pharmaceutical Industries Limited has informed the Exchange about Credit Rating",
+    "body": "",
+    "attachment_url": "https://nsearchives.nseindia.in/corporate/SUNSEC_18122026194647_Intimation_to_SE_SPIL_Organon_Moody_Credit_Rating.pdf",
+    "raw_category": "Credit Rating",
+    "source": "nse"
+   },
+   "category": "credit_rating",
+   "tier": "notable",
+   "summary": "Moody's assigned Organon a Baa2 long-term issuer rating with stable outlook, withdrawing its prior Ba3 CFR, after Sun Pharma's acquisition…",
+   "results": null,
+   "profile": null
+  },
+  {
+   "announcement": {
+    "id": "3a0123aa8a0ca92edce716305621769f63945aa8",
+    "symbol": "IRCTC",
+    "company": "Indian Railway Catering And Tourism Corporation Limited",
+    "filed_at": "2026-12-18T18:28:47+05:30",
+    "subject": "Indian Railway Catering And Tourism Corporation Limited has informed the Exchange about review of default opt-in facility in Vande Bharat trains selected to be managed under trial.",
+    "body": "",
+    "attachment_url": "https://nsearchives.nseindia.in/corporate/IRCTC_18122026182838_STXintimation18122026.pdf",
+    "raw_category": "General Updates",
+    "source": "nse"
+   },
+   "category": "press_release",
+   "tier": "notable",
+   "summary": "Railway Board reversed its earlier decision, deciding the 'opt-out' facility will continue for passengers of Vande Bharat trains under…",
+   "results": null,
+   "profile": null
+  },
   {
    "announcement": {
     "id": "161a2590ba00b7b5cda15255566484dff3c418dd",
@@ -7523,245 +7577,6 @@
    "category": "press_release",
    "tier": "notable",
    "summary": "Sun Pharma's UNLOXCYT (cosibelimab-ipdl) received NCCN Category 2A recommendation for locally advanced cutaneous squamous cell carcinoma…",
-   "results": null,
-   "profile": null
-  },
-  {
-   "announcement": {
-    "id": "77c1c356e54d66f3dc09f773dfd09ccc1d8ab599",
-    "symbol": "IRCTC",
-    "company": "Indian Railway Catering And Tourism Corporation Limited",
-    "filed_at": "2026-10-19T22:05:06+05:30",
-    "subject": "Indian Railway Catering And Tourism Corporation Limited has informed the Exchange about change in Management",
-    "body": "",
-    "attachment_url": "https://nsearchives.nseindia.com/corporate/IRCTC_19102026220457_stxintimationggmservices19102026.pdf",
-    "raw_category": "Change in Management",
-    "source": "nse"
-   },
-   "category": "management_change",
-   "tier": "critical",
-   "summary": null,
-   "results": null,
-   "profile": {
-    "name": "Sh. Suresh Kumar Sharma",
-    "role": "Group General Manager/Services/IRCTC/CO",
-    "change": "resigned",
-    "effective_date": "19.10.2026 (AN)",
-    "background": "Group General Manager/Services/IRCTC/CO working on deputation. No further profile details provided in the filing.",
-    "prior_roles": []
-   }
-  },
-  {
-   "announcement": {
-    "id": "11f22a4e2e0aa19a257e6fa6561e74eaf80bb8c0",
-    "symbol": "BAJFINANCE",
-    "company": "Bajaj Finance Limited",
-    "filed_at": "2026-10-19T21:00:04+05:30",
-    "subject": "Bajaj Finance Limited has informed the Exchange about Link of Recording",
-    "body": "",
-    "attachment_url": "https://nsearchives.nseindia.com/corporate/BAJFINANCE_19102026205822_Outcome_of_investor_call_-_Q2FY27.pdf",
-    "raw_category": "Analysts/Institutional Investor Meet/Con. Call Updates",
-    "source": "nse"
-   },
-   "category": "earnings_call",
-   "tier": "routine",
-   "summary": null,
-   "results": null,
-   "profile": null
-  },
-  {
-   "announcement": {
-    "id": "96e5b009050b60d877ce088496daed5a4a17dc2d",
-    "symbol": "BAJFINANCE",
-    "company": "Bajaj Finance Limited",
-    "filed_at": "2026-10-19T17:57:20+05:30",
-    "subject": "Bajaj Finance Limited has informed the Exchange about change in Management",
-    "body": "",
-    "attachment_url": "https://nsearchives.nseindia.com/corporate/BAJFINANCE_19102026175648_Change_in_SMT_Prashant_Verma_CISO_signed.pdf",
-    "raw_category": "Change in Management",
-    "source": "nse"
-   },
-   "category": "management_change",
-   "tier": "critical",
-   "summary": null,
-   "results": null,
-   "profile": {
-    "name": "Prashant Verma",
-    "role": "Chief Information Security Officer",
-    "change": "appointed",
-    "effective_date": "1 February 2027",
-    "background": "Prashant Verma is the Chief Information Security Officer of Bajaj Finance Ltd since February 1, 2024.",
-    "prior_roles": [
-     "head of Cyber Risk Unit",
-     "security auditor and consultant"
-    ]
-   }
-  },
-  {
-   "announcement": {
-    "id": "08dd9af409d8c51119a1a4f7f4f1619c0bfffa8e",
-    "symbol": "BAJFINANCE",
-    "company": "Bajaj Finance Limited",
-    "filed_at": "2026-10-19T17:57:20+05:30",
-    "subject": "Bajaj Finance Limited has informed the Exchange about issue of Securities",
-    "body": "",
-    "attachment_url": "https://nsearchives.nseindia.com/corporate/BAJFINANCE_19102026175355_Issue_of_Securities_19102026.pdf",
-    "raw_category": "Issue of Securities",
-    "source": "nse"
-   },
-   "category": "fund_raise",
-   "tier": "critical",
-   "summary": "Board approved issue of 4,900,737 equity shares of face value Re. 1 to the BFL Employee Welfare Trust under the 2009 Stock Option Scheme.",
-   "results": null,
-   "profile": null
-  },
-  {
-   "announcement": {
-    "id": "a763d63234733f6876ad250bf095c8f3f4a14c75",
-    "symbol": "BAJFINANCE",
-    "company": "Bajaj Finance Limited",
-    "filed_at": "2026-10-19T17:26:39+05:30",
-    "subject": "Bajaj Finance Limited has informed the Exchange about Investor Presentation",
-    "body": "",
-    "attachment_url": "https://nsearchives.nseindia.com/corporate/BAJFINANCE_19102026172612_SEIntimation_InvestorPPT_19102026.pdf",
-    "raw_category": "Investor Presentation",
-    "source": "nse"
-   },
-   "category": "investor_meetings",
-   "tier": "routine",
-   "summary": null,
-   "results": null,
-   "profile": null
-  },
-  {
-   "announcement": {
-    "id": "9cd4953faa42feb80fc7cc6c1fa533111956ff49",
-    "symbol": "TRENT",
-    "company": "Trent Limited",
-    "filed_at": "2026-10-19T17:25:08+05:30",
-    "subject": "Trent Limited has informed the Exchange about Resignation of Director/KMP/SMP",
-    "body": "",
-    "attachment_url": "https://nsearchives.nseindia.com/corporate/TRENT_ROID_100856_KMP_Doc.zip",
-    "raw_category": "Resignation of Director/KMP/SMP",
-    "source": "nse"
-   },
-   "category": "management_change",
-   "tier": "critical",
-   "summary": null,
-   "results": null,
-   "profile": {
-    "name": "Harish Bhat",
-    "role": "Non-Executive Non-Independent Director",
-    "change": "resigned",
-    "effective_date": "17th October 2026",
-    "background": "",
-    "prior_roles": []
-   }
-  },
-  {
-   "announcement": {
-    "id": "853bd81e2686585a05206590e3b859c6779f63c4",
-    "symbol": "BAJFINANCE",
-    "company": "Bajaj Finance Limited",
-    "filed_at": "2026-10-19T17:20:38+05:30",
-    "subject": "Bajaj Finance Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
-    "body": "",
-    "attachment_url": "https://nsearchives.nseindia.com/corporate/BAJFINANCE_19102026172017_BMOutcome_19102026.pdf",
-    "raw_category": "Outcome of Board Meeting",
-    "source": "nse"
-   },
-   "category": "results",
-   "tier": "critical",
-   "summary": null,
-   "results": {
-    "status": "ok",
-    "layout": "lender",
-    "basis": "consolidated",
-    "period_end": "2026-09-30",
-    "metrics": {
-     "NII": {
-      "current": 13334.66,
-      "prev_q": 12570.64,
-      "year_ago": 10785.37,
-      "qoq_pct": 6.1,
-      "yoy_pct": 23.6
-     },
-     "PBT": {
-      "current": 8537.2,
-      "prev_q": 8149.0,
-      "year_ago": 6608.13,
-      "qoq_pct": 4.8,
-      "yoy_pct": 29.2
-     },
-     "PAT": {
-      "current": 6366.57,
-      "prev_q": 6080.6,
-      "year_ago": 4947.76,
-      "qoq_pct": 4.7,
-      "yoy_pct": 28.7
-     }
-    },
-    "not_applicable": [
-     "EBITDA"
-    ],
-    "missing": [],
-    "verified": true,
-    "mismatches": [],
-    "unit": "₹ Cr"
-   },
-   "profile": null
-  },
-  {
-   "announcement": {
-    "id": "c9643a09b19b4e79b71bb419c2a66388d16869e5",
-    "symbol": "POLYCAB",
-    "company": "Polycab India Limited",
-    "filed_at": "2026-10-19T16:39:28+05:30",
-    "subject": "Polycab India Limited has informed the Exchange about Transcript",
-    "body": "",
-    "attachment_url": "https://nsearchives.nseindia.com/corporate/POLYCAB_19102026163912_Intimation_of_Earnings_Call_Transcript.pdf",
-    "raw_category": "Analysts/Institutional Investor Meet/Con. Call Updates",
-    "source": "nse"
-   },
-   "category": "earnings_call",
-   "tier": "routine",
-   "summary": null,
-   "results": null,
-   "profile": null
-  },
-  {
-   "announcement": {
-    "id": "656744ec3d8b649ae6bae0bd83471fe965411ab5",
-    "symbol": "POLYCAB",
-    "company": "Polycab India Limited",
-    "filed_at": "2026-10-19T16:23:29+05:30",
-    "subject": "Polycab India Limited has informed the Exchange about Analyst(s)/Investor(s) meet.",
-    "body": "",
-    "attachment_url": "https://nsearchives.nseindia.com/corporate/POLYCAB_19102026162313_Intimationtostockexchange.pdf",
-    "raw_category": "General Updates",
-    "source": "nse"
-   },
-   "category": "investor_meetings",
-   "tier": "routine",
-   "summary": null,
-   "results": null,
-   "profile": null
-  },
-  {
-   "announcement": {
-    "id": "b909ea902507d208a2c48344469c09bbc61871c0",
-    "symbol": "TITAN",
-    "company": "Titan Company Limited",
-    "filed_at": "2026-10-19T16:11:44+05:30",
-    "subject": "Titan Company Limited has informed the Exchange about Redemption of Commercial Paper",
-    "body": "",
-    "attachment_url": "https://nsearchives.nseindia.com/corporate/TITAN_19102026161128_SECPRedemption16102026.pdf",
-    "raw_category": "General Updates",
-    "source": "nse"
-   },
-   "category": "fund_raise",
-   "tier": "notable",
-   "summary": "Titan Company fully redeemed ₹1000 crore of Commercial Paper (ISIN: INE280A14591) issued on 21st July 2026, with maturity proceeds paid to…",
    "results": null,
    "profile": null
   }
