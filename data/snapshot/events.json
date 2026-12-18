@@ -1,6 +1,29 @@
 {
- "as_of": "2026-12-18T11:07:48.701207+05:30",
+ "as_of": "2026-12-18T16:08:50.495086+05:30",
  "events": [
+  {
+   "id": "161a2590ba00b7b5cda15255566484dff3c418dd",
+   "symbol": "BHARTIARTL",
+   "company": "Bharti Airtel Limited",
+   "category": "litigation",
+   "tier": "critical",
+   "first_at": "2026-12-18T12:03:08+05:30",
+   "last_at": "2026-12-18T12:03:08+05:30",
+   "headline": "Action(s) taken or orders passed",
+   "summary": "DoT Karnataka imposed a penalty of Rs. 2.18 lakh for alleged subscriber verification norm violations, and Airtel has decided to pay the…",
+   "results": null,
+   "profile": null,
+   "documents": [
+    {
+     "title": "Action(s) taken or orders passed",
+     "url": "https://nsearchives.nseindia.in/corporate/BHARTIARTL_18122026120249_BhartiAirtelReg30discl_dec18.pdf",
+     "filed_at": "2026-12-18T12:03:08+05:30"
+    }
+   ],
+   "price_change_pct": -1.7,
+   "volume_multiple": 3.0,
+   "price_date": "2026-12-18"
+  },
   {
    "id": "b3f6bba1291f939435d636ef6bc2b0d3750bb8d1",
    "symbol": "PERSISTENT",
@@ -20,9 +43,9 @@
      "filed_at": "2026-12-17T17:20:51+05:30"
     }
    ],
-   "price_change_pct": null,
-   "volume_multiple": null,
-   "price_date": null
+   "price_change_pct": 3.8,
+   "volume_multiple": 1.0,
+   "price_date": "2026-12-18"
   },
   {
    "id": "fa10f15e0d1318e786ed58250b954e03530e3fc6",
@@ -105,9 +128,9 @@
      "filed_at": "2026-12-17T13:52:33+05:30"
     }
    ],
-   "price_change_pct": null,
-   "volume_multiple": null,
-   "price_date": null
+   "price_change_pct": 1.4,
+   "volume_multiple": 0.6,
+   "price_date": "2026-12-17"
   },
   {
    "id": "d7bfa427058e3273d1a35a6939d7608dd3e08dfc",
@@ -8135,52 +8158,6 @@
    ],
    "price_change_pct": -1.0,
    "volume_multiple": 0.5,
-   "price_date": "2026-10-21"
-  },
-  {
-   "id": "39053c6a38c3a91fff3ffceeb6fed19e768cd189",
-   "symbol": "INFY",
-   "company": "Infosys Limited",
-   "category": "results",
-   "tier": "routine",
-   "first_at": "2026-10-19T15:40:54+05:30",
-   "last_at": "2026-10-19T15:40:54+05:30",
-   "headline": "Infosys to Announce Second Quarter Results on October 23, 2026",
-   "summary": null,
-   "results": null,
-   "profile": null,
-   "documents": [
-    {
-     "title": "Infosys to Announce Second Quarter Results on October 23, 2026",
-     "url": "https://nsearchives.nseindia.com/corporate/Infosys_19102026154028_PR_19102026.pdf",
-     "filed_at": "2026-10-19T15:40:54+05:30"
-    }
-   ],
-   "price_change_pct": 3.3,
-   "volume_multiple": 1.5,
-   "price_date": "2026-10-21"
-  },
-  {
-   "id": "b8ffc237e82b751ac485b818fc00c630369da851",
-   "symbol": "INFY",
-   "company": "Infosys Limited",
-   "category": "press_release",
-   "tier": "notable",
-   "first_at": "2026-10-19T15:34:02+05:30",
-   "last_at": "2026-10-19T15:34:02+05:30",
-   "headline": "Infosys and Truist Strengthen Strategic Collaboration to Build a Global Capability Center in India",
-   "summary": "Infosys and Truist expanded collaboration to build a Global Capability Center in Hyderabad, consolidating multiple India supplier…",
-   "results": null,
-   "profile": null,
-   "documents": [
-    {
-     "title": "Infosys and Truist Strengthen Strategic Collaboration to Build a Global Capability Center in India",
-     "url": "https://nsearchives.nseindia.com/corporate/Infosys_19102026153335_PR_19102026_2.pdf",
-     "filed_at": "2026-10-19T15:34:02+05:30"
-    }
-   ],
-   "price_change_pct": 3.3,
-   "volume_multiple": 1.5,
    "price_date": "2026-10-21"
   }
  ]
