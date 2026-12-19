@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-19T16:34:53.013865+05:30",
+ "as_of": "2026-12-19T23:24:19.601160+05:30",
  "events": [
   {
    "id": "3a0123aa8a0ca92edce716305621769f63945aa8",
@@ -7920,29 +7920,6 @@
    ],
    "price_change_pct": -0.7,
    "volume_multiple": 1.1,
-   "price_date": "2026-10-21"
-  },
-  {
-   "id": "30f47b81b00b7396bd50035fa754a89e7a035a4b",
-   "symbol": "SUNPHARMA",
-   "company": "Sun Pharmaceutical Industries Limited",
-   "category": "press_release",
-   "tier": "notable",
-   "first_at": "2026-10-20T17:35:31+05:30",
-   "last_at": "2026-10-20T17:35:31+05:30",
-   "headline": "A press release dated October 20, 2026",
-   "summary": "Sun Pharma's UNLOXCYT (cosibelimab-ipdl) received NCCN Category 2A recommendation for locally advanced cutaneous squamous cell carcinoma…",
-   "results": null,
-   "profile": null,
-   "documents": [
-    {
-     "title": "A press release dated October 20, 2026",
-     "url": "https://nsearchives.nseindia.com/corporate/SUNSEC_20102026173321_SE_Intimation_of_Press_Release_on_NCCN_Gudelines_Update.pdf",
-     "filed_at": "2026-10-20T17:35:31+05:30"
-    }
-   ],
-   "price_change_pct": 0.1,
-   "volume_multiple": 1.5,
    "price_date": "2026-10-21"
   }
  ]
