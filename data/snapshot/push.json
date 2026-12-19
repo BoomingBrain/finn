@@ -1,6 +1,24 @@
 {
- "as_of": "2026-12-18T23:53:02.937973+05:30",
+ "as_of": "2026-12-19T16:34:53.013865+05:30",
  "announcements": [
+  {
+   "announcement": {
+    "id": "f626c21a7b68fc06f16d14dd5549b27a2f6c3a29",
+    "symbol": "IRCTC",
+    "company": "Indian Railway Catering And Tourism Corporation Limited",
+    "filed_at": "2026-12-19T14:51:05+05:30",
+    "subject": "Indian Railway Catering And Tourism Corporation Limited has informed the Exchange regarding a press release dated December 18, 2026, titled \"IRCTC Partners with Quality Council of India (QCI) for Pan-India Digital, Third-Party Customer Satisfaction Survey Across Its Catering and Hospitality Network.\".",
+    "body": "",
+    "attachment_url": "https://nsearchives.nseindia.in/corporate/IRCTC_19122026145011_STXpressrelease19122026.pdf",
+    "raw_category": "Press Release",
+    "source": "nse"
+   },
+   "category": "press_release",
+   "tier": "notable",
+   "summary": "IRCTC signed an MoU with Quality Council of India on Dec 18, 2026, to launch a pan-India third-party customer satisfaction survey across…",
+   "results": null,
+   "profile": null
+  },
   {
    "announcement": {
     "id": "730a37b40acd99c58e845dc3d991cce8493b81d2",

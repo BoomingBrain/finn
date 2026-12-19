@@ -1,6 +1,34 @@
 {
- "as_of": "2026-12-18T23:53:02.937973+05:30",
+ "as_of": "2026-12-19T16:34:53.013865+05:30",
  "events": [
+  {
+   "id": "3a0123aa8a0ca92edce716305621769f63945aa8",
+   "symbol": "IRCTC",
+   "company": "Indian Railway Catering And Tourism Corporation Limited",
+   "category": "press_release",
+   "tier": "notable",
+   "first_at": "2026-12-18T18:28:47+05:30",
+   "last_at": "2026-12-19T14:51:05+05:30",
+   "headline": "Review of default opt-in facility in Vande Bharat trains selected to be managed under trial",
+   "summary": "Railway Board reversed its earlier decision, deciding the 'opt-out' facility will continue for passengers of Vande Bharat trains under…",
+   "results": null,
+   "profile": null,
+   "documents": [
+    {
+     "title": "Review of default opt-in facility in Vande Bharat trains selected to be managed under trial",
+     "url": "https://nsearchives.nseindia.in/corporate/IRCTC_18122026182838_STXintimation18122026.pdf",
+     "filed_at": "2026-12-18T18:28:47+05:30"
+    },
+    {
+     "title": "A press release dated December 18, 2026, titled \"IRCTC Partners with Quality Council of India (QCI) for Pan-India Digital, Third-Party Customer Satisfaction Survey Across Its Catering and Hospitality Network",
+     "url": "https://nsearchives.nseindia.in/corporate/IRCTC_19122026145011_STXpressrelease19122026.pdf",
+     "filed_at": "2026-12-19T14:51:05+05:30"
+    }
+   ],
+   "price_change_pct": null,
+   "volume_multiple": null,
+   "price_date": null
+  },
   {
    "id": "730a37b40acd99c58e845dc3d991cce8493b81d2",
    "symbol": "RELIANCE",
@@ -48,29 +76,6 @@
    "price_date": null
   },
   {
-   "id": "3a0123aa8a0ca92edce716305621769f63945aa8",
-   "symbol": "IRCTC",
-   "company": "Indian Railway Catering And Tourism Corporation Limited",
-   "category": "press_release",
-   "tier": "notable",
-   "first_at": "2026-12-18T18:28:47+05:30",
-   "last_at": "2026-12-18T18:28:47+05:30",
-   "headline": "Review of default opt-in facility in Vande Bharat trains selected to be managed under trial",
-   "summary": "Railway Board reversed its earlier decision, deciding the 'opt-out' facility will continue for passengers of Vande Bharat trains under…",
-   "results": null,
-   "profile": null,
-   "documents": [
-    {
-     "title": "Review of default opt-in facility in Vande Bharat trains selected to be managed under trial",
-     "url": "https://nsearchives.nseindia.in/corporate/IRCTC_18122026182838_STXintimation18122026.pdf",
-     "filed_at": "2026-12-18T18:28:47+05:30"
-    }
-   ],
-   "price_change_pct": null,
-   "volume_multiple": null,
-   "price_date": null
-  },
-  {
    "id": "161a2590ba00b7b5cda15255566484dff3c418dd",
    "symbol": "BHARTIARTL",
    "company": "Bharti Airtel Limited",
@@ -90,7 +95,7 @@
     }
    ],
    "price_change_pct": -1.7,
-   "volume_multiple": 3.0,
+   "volume_multiple": 2.8,
    "price_date": "2026-12-18"
   },
   {

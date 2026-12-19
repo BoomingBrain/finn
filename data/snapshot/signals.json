@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-18T23:53:02.937973+05:30",
+ "as_of": "2026-12-19T16:34:53.013865+05:30",
  "names": {
   "RELIANCE": "Reliance Industries",
   "HDFCBANK": "HDFC Bank",
@@ -380,7 +380,7 @@
     "date": "2026-12-18",
     "close": 1246.0,
     "change_pct": 0.16,
-    "volume_multiple": 1.04
+    "volume_multiple": 0.84
    }
   ],
   "HDFCBANK": [
@@ -742,7 +742,7 @@
     "date": "2026-12-18",
     "close": 876.4500122070312,
     "change_pct": -0.12,
-    "volume_multiple": 0.85
+    "volume_multiple": 0.7
    }
   ],
   "INFY": [
@@ -1104,7 +1104,7 @@
     "date": "2026-12-18",
     "close": 1098.9000244140625,
     "change_pct": 0.34,
-    "volume_multiple": 0.99
+    "volume_multiple": 0.82
    }
   ],
   "BHARTIARTL": [
@@ -1466,7 +1466,7 @@
     "date": "2026-12-18",
     "close": 2002.4000244140625,
     "change_pct": -1.75,
-    "volume_multiple": 2.97
+    "volume_multiple": 2.81
    }
   ],
   "ITC": [
@@ -1828,7 +1828,7 @@
     "date": "2026-12-18",
     "close": 305.0,
     "change_pct": 0.2,
-    "volume_multiple": 1.51
+    "volume_multiple": 1.34
    }
   ],
   "LT": [
@@ -2190,7 +2190,7 @@
     "date": "2026-12-18",
     "close": 4324.7998046875,
     "change_pct": 0.81,
-    "volume_multiple": 1.32
+    "volume_multiple": 1.13
    }
   ],
   "SUNPHARMA": [
@@ -2552,7 +2552,7 @@
     "date": "2026-12-18",
     "close": 2170.800048828125,
     "change_pct": 4.62,
-    "volume_multiple": 3.84
+    "volume_multiple": 3.46
    }
   ],
   "TITAN": [
@@ -2914,7 +2914,7 @@
     "date": "2026-12-18",
     "close": 4662.60009765625,
     "change_pct": -0.68,
-    "volume_multiple": 1.25
+    "volume_multiple": 0.91
    }
   ],
   "BAJFINANCE": [
@@ -3276,7 +3276,7 @@
     "date": "2026-12-18",
     "close": 1088.0,
     "change_pct": 1.44,
-    "volume_multiple": 1.85
+    "volume_multiple": 1.27
    }
   ],
   "ASIANPAINT": [
@@ -4000,7 +4000,7 @@
     "date": "2026-12-18",
     "close": 3553.0,
     "change_pct": 0.94,
-    "volume_multiple": 0.69
+    "volume_multiple": 0.58
    }
   ],
   "POLYCAB": [
@@ -5448,7 +5448,7 @@
     "date": "2026-12-18",
     "close": 3195.89990234375,
     "change_pct": -0.78,
-    "volume_multiple": 21.96
+    "volume_multiple": 11.96
    }
   ],
   "IRCTC": [
@@ -6534,7 +6534,7 @@
     "date": "2026-12-18",
     "close": 567.5999755859375,
     "change_pct": 2.45,
-    "volume_multiple": 1.23
+    "volume_multiple": 0.98
    }
   ]
  }
