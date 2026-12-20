@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-20T13:55:02.036727+05:30",
+ "as_of": "2026-12-20T23:26:01.565335+05:30",
  "events": [
   {
    "id": "3a0123aa8a0ca92edce716305621769f63945aa8",
@@ -7673,32 +7673,27 @@
    "price_date": "2026-10-23"
   },
   {
-   "id": "0622b1ab99a4bbef83f9d9b44dc33f5060944df1",
+   "id": "746ea8271ce253b6d4d020c68df99f19afc4ef48",
    "symbol": "PERSISTENT",
    "company": "Persistent Systems Limited",
    "category": "credit_rating",
    "tier": "notable",
-   "first_at": "2026-10-21T20:52:10+05:30",
+   "first_at": "2026-10-22T23:01:42+05:30",
    "last_at": "2026-10-22T23:01:42+05:30",
    "headline": "Credit Rating",
-   "summary": "CRISIL Ratings assigned 'AA+; Rating Watch with Developing Implications' to the company's proposed Non-Convertible Debentures on October…",
+   "summary": "ICRA continued the company's [ICRA]AA+ issuer rating and assigned [ICRA]A1+ to a new INR 1,000 crore Commercial Paper programme, while…",
    "results": null,
    "profile": null,
    "documents": [
-    {
-     "title": "Credit Rating",
-     "url": "https://nsearchives.nseindia.com/corporate/PERSISTENTUSER1_21102026205156_PSLIntimationofCreditRatingNCDsd.pdf",
-     "filed_at": "2026-10-21T20:52:10+05:30"
-    },
     {
      "title": "Credit Rating",
      "url": "https://nsearchives.nseindia.com/corporate/PERSISTENTUSER1_22102026230112_PSLCreditRatingIntimationICRA22102026Sd.pdf",
      "filed_at": "2026-10-22T23:01:42+05:30"
     }
    ],
-   "price_change_pct": -2.0,
-   "volume_multiple": 1.1,
-   "price_date": "2026-10-22"
+   "price_change_pct": -0.2,
+   "volume_multiple": 1.7,
+   "price_date": "2026-10-23"
   },
   {
    "id": "e2696debcec18e1713afed7c7cf0a952e4a246d5",
@@ -7726,131 +7721,6 @@
    ],
    "price_change_pct": -1.8,
    "volume_multiple": 2.0,
-   "price_date": "2026-10-22"
-  },
-  {
-   "id": "f704a7a639763fb244c68dddc0ab7afe1a344c9e",
-   "symbol": "RELIANCE",
-   "company": "Reliance Industries Limited",
-   "category": "press_release",
-   "tier": "notable",
-   "first_at": "2026-10-21T22:44:39+05:30",
-   "last_at": "2026-10-21T22:44:39+05:30",
-   "headline": "Please find attached a media statement issued by the Company",
-   "summary": "Reliance Chairman Mukesh Ambani and Executive Director Anant Ambani hosted US Secretary of State Marco Rubio and Ambassador Sergio Gor for…",
-   "results": null,
-   "profile": null,
-   "documents": [
-    {
-     "title": "Please find attached a media statement issued by the Company",
-     "url": "https://nsearchives.nseindia.com/corporate/kavinavora_21102026224413_SE_21102026.pdf",
-     "filed_at": "2026-10-21T22:44:39+05:30"
-    }
-   ],
-   "price_change_pct": -2.0,
-   "volume_multiple": 1.0,
-   "price_date": "2026-10-22"
-  },
-  {
-   "id": "afd35d9882081e0eaaa327da880c4530a14d8727",
-   "symbol": "RELIANCE",
-   "company": "Reliance Industries Limited",
-   "category": "credit_rating",
-   "tier": "notable",
-   "first_at": "2026-10-21T20:43:30+05:30",
-   "last_at": "2026-10-21T20:43:30+05:30",
-   "headline": "Credit Rating",
-   "summary": "ICRA reaffirmed Reliance's [ICRA]AAA rating for NCDs and [ICRA]A1+ for commercial paper, and assigned [ICRA]AAA for a new Rs. 50,000 crore…",
-   "results": null,
-   "profile": null,
-   "documents": [
-    {
-     "title": "Credit Rating",
-     "url": "https://nsearchives.nseindia.com/corporate/PVIVINMA_21102026204310_SE_ICRA.pdf",
-     "filed_at": "2026-10-21T20:43:30+05:30"
-    }
-   ],
-   "price_change_pct": -2.0,
-   "volume_multiple": 1.0,
-   "price_date": "2026-10-22"
-  },
-  {
-   "id": "6fd3d4e085310d93d8501e6dc0b48c91917ec192",
-   "symbol": "PERSISTENT",
-   "company": "Persistent Systems Limited",
-   "category": "fund_raise",
-   "tier": "critical",
-   "first_at": "2026-10-21T19:16:46+05:30",
-   "last_at": "2026-10-21T19:59:41+05:30",
-   "headline": "Outcome of Committee Meeting held on October 21, 2026",
-   "summary": "Persistent Systems approved a QIP issue at a floor price of INR 5,550 per share, raising up to USD 450 million (INR 42,646.10 million)…",
-   "results": null,
-   "profile": null,
-   "documents": [
-    {
-     "title": "Outcome of Committee Meeting held on October 21, 2026",
-     "url": "https://nsearchives.nseindia.com/corporate/PERSISTENTUSER1_21102026191632_PersistentSEOutcomeQIPissueopeningOct212026V3signed.pdf",
-     "filed_at": "2026-10-21T19:16:46+05:30"
-    },
-    {
-     "title": "Issue of Securities",
-     "url": "https://nsearchives.nseindia.com/corporate/PERSISTENTUSER1_21102026192219_PersistentSEOutcomeQIPissueopeningOct212026V3signed.pdf",
-     "filed_at": "2026-10-21T19:22:58+05:30"
-    },
-    {
-     "title": "Outcome of Committee Meeting held on October 21, 2026",
-     "url": "https://nsearchives.nseindia.com/corporate/PERSISTENTUSER1_21102026195926_PersistentUpdateonSEOutcomeQIPissueopeningOct212026signed.pdf",
-     "filed_at": "2026-10-21T19:59:41+05:30"
-    }
-   ],
-   "price_change_pct": -2.0,
-   "volume_multiple": 1.1,
-   "price_date": "2026-10-22"
-  },
-  {
-   "id": "2b800c5b734ddbc0b491a45a360add7cfe3317d8",
-   "symbol": "DIXON",
-   "company": "Dixon Technologies (India) Limited",
-   "category": "unclassified",
-   "tier": "routine",
-   "first_at": "2026-10-21T18:41:55+05:30",
-   "last_at": "2026-10-21T18:41:55+05:30",
-   "headline": "Giving of guarantees or indemnity or becoming a surety for any third party",
-   "summary": null,
-   "results": null,
-   "profile": null,
-   "documents": [
-    {
-     "title": "Giving of guarantees or indemnity or becoming a surety for any third party",
-     "url": "https://nsearchives.nseindia.com/corporate/DIXON_21102026184143_Regulation30GuaranteeQuanta21102026.pdf",
-     "filed_at": "2026-10-21T18:41:55+05:30"
-    }
-   ],
-   "price_change_pct": -0.8,
-   "volume_multiple": 1.0,
-   "price_date": "2026-10-22"
-  },
-  {
-   "id": "731f59ec0701ffd54c32066bd6a1b37efbe95c3c",
-   "symbol": "KPITTECH",
-   "company": "KPIT Technologies Limited",
-   "category": "earnings_call",
-   "tier": "routine",
-   "first_at": "2026-10-21T17:31:30+05:30",
-   "last_at": "2026-10-21T17:31:30+05:30",
-   "headline": "Post Earnings Conference Call of the Company is scheduled on Wednesday, October 28, 2026, at 17:30 Hrs. (IST). The details of the said call are enclosed",
-   "summary": null,
-   "results": null,
-   "profile": null,
-   "documents": [
-    {
-     "title": "Post Earnings Conference Call of the Company is scheduled on Wednesday, October 28, 2026, at 17:30 Hrs. (IST). The details of the said call are enclosed",
-     "url": "https://nsearchives.nseindia.com/corporate/KPITTECH_21102026173055_KPIT_Earnings_Call_Intimation_Signed.pdf",
-     "filed_at": "2026-10-21T17:31:30+05:30"
-    }
-   ],
-   "price_change_pct": -1.3,
-   "volume_multiple": 0.6,
    "price_date": "2026-10-22"
   }
  ]
