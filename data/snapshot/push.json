@@ -1,6 +1,53 @@
 {
- "as_of": "2026-12-21T14:43:13.957109+05:30",
+ "as_of": "2026-12-21T17:29:06.384969+05:30",
  "announcements": [
+  {
+   "announcement": {
+    "id": "1a35c2dcc53d29772d9ef903c463c2765fca5e20",
+    "symbol": "TITAN",
+    "company": "Titan Company Limited",
+    "filed_at": "2026-12-21T15:13:16+05:30",
+    "subject": "Titan Company Limited has informed the Exchange about General Updates",
+    "body": "",
+    "attachment_url": "https://nsearchives.nseindia.in/corporate/TITAN_21122026151247_SEintimation21Dec2026.pdf",
+    "raw_category": "General Updates",
+    "source": "nse"
+   },
+   "category": "unclassified",
+   "tier": "routine",
+   "summary": null,
+   "results": null,
+   "profile": null
+  },
+  {
+   "announcement": {
+    "id": "5c0f5e562916bb461f98fad069b38ab6aeeb6266",
+    "symbol": "BAJFINANCE",
+    "company": "Bajaj Finance Limited",
+    "filed_at": "2026-12-21T15:04:39+05:30",
+    "subject": "Bajaj Finance Limited has informed the Exchange regarding Appointment of Rajeev Kumar as President - Credit Risk and Underwriting (Commercial Business) of the company w.e.f. December 21, 2026.",
+    "body": "",
+    "attachment_url": "https://nsearchives.nseindia.in/corporate/BAJFINANCE_21122026150354_Change_in_SMT_Appoitment_Rajeev_Kumar.pdf",
+    "raw_category": "Appointment",
+    "source": "nse"
+   },
+   "category": "management_change",
+   "tier": "critical",
+   "summary": null,
+   "results": null,
+   "profile": {
+    "name": "Shri Rajeev Kumar",
+    "role": "President – Credit Risk & Underwriting (Commercial Business)",
+    "change": "appointed",
+    "effective_date": "21 December 2026",
+    "background": "Shri Rajeev Kumar is a senior credit and risk professional with over 20 years of experience across HDFC Bank and State Bank of India. He has led large wholesale credit portfolios across Large Corporates, MSME, Large-ticket Infrastructure, Transportation and Healthcare Finance.",
+    "prior_roles": [
+     "HDFC Bank",
+     "State Bank of India",
+     "NBFC/PSU portfolio"
+    ]
+   }
+  },
   {
    "announcement": {
     "id": "e4d145a95d084647448bcd0d3fcfc9409bcda465",
