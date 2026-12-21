@@ -1,6 +1,42 @@
 {
- "as_of": "2026-12-21T17:29:06.384969+05:30",
+ "as_of": "2026-12-22T02:39:40.580145+05:30",
  "announcements": [
+  {
+   "announcement": {
+    "id": "af475a7e4218372f484e67dfd4c5fc386212da57",
+    "symbol": "IRCTC",
+    "company": "Indian Railway Catering And Tourism Corporation Limited",
+    "filed_at": "2026-12-21T19:11:23+05:30",
+    "subject": "Indian Railway Catering And Tourism Corporation Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015",
+    "body": "",
+    "attachment_url": "https://nsearchives.nseindia.in/corporate/IRCTC_21122026191056_BoardMeetingandtradingwindowclosurenotice.pdf",
+    "raw_category": "Trading Window",
+    "source": "nse"
+   },
+   "category": "unclassified",
+   "tier": "routine",
+   "summary": null,
+   "results": null,
+   "profile": null
+  },
+  {
+   "announcement": {
+    "id": "c0a818af492790527bbb7c2b7f99fb42250d1f5c",
+    "symbol": "IRCTC",
+    "company": "Indian Railway Catering And Tourism Corporation Limited",
+    "filed_at": "2026-12-21T19:08:48+05:30",
+    "subject": "Indian Railway Catering And Tourism Corporation Limited has informed the Exchange that Record date for the purpose of Interim Dividend for FY 2026-27 is 01-Jan-2027 for determining eligibility of shareholders for payment of the said Interim Dividend, if declared by the Board of Directors in its meeting scheduled to be held on 28.12.2026.",
+    "body": "",
+    "attachment_url": "https://nsearchives.nseindia.in/corporate/IRCTC_21122026190630_BoardMeetingandtradingwindowclosurenotice.pdf",
+    "raw_category": "Record Date",
+    "source": "nse"
+   },
+   "category": "dividend",
+   "tier": "routine",
+   "summary": null,
+   "results": null,
+   "profile": null
+  },
   {
    "announcement": {
     "id": "1a35c2dcc53d29772d9ef903c463c2765fca5e20",
@@ -7390,24 +7426,6 @@
    "category": "investor_meetings",
    "tier": "routine",
    "summary": null,
-   "results": null,
-   "profile": null
-  },
-  {
-   "announcement": {
-    "id": "746ea8271ce253b6d4d020c68df99f19afc4ef48",
-    "symbol": "PERSISTENT",
-    "company": "Persistent Systems Limited",
-    "filed_at": "2026-10-22T23:01:42+05:30",
-    "subject": "Persistent Systems Limited has informed the Exchange about Credit Rating",
-    "body": "",
-    "attachment_url": "https://nsearchives.nseindia.com/corporate/PERSISTENTUSER1_22102026230112_PSLCreditRatingIntimationICRA22102026Sd.pdf",
-    "raw_category": "Credit Rating",
-    "source": "nse"
-   },
-   "category": "credit_rating",
-   "tier": "notable",
-   "summary": "ICRA continued the company's [ICRA]AA+ issuer rating and assigned [ICRA]A1+ to a new INR 1,000 crore Commercial Paper programme, while…",
    "results": null,
    "profile": null
   }
