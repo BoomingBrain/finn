@@ -1,6 +1,24 @@
 {
- "as_of": "2026-12-20T23:26:01.565335+05:30",
+ "as_of": "2026-12-21T14:43:13.957109+05:30",
  "announcements": [
+  {
+   "announcement": {
+    "id": "e4d145a95d084647448bcd0d3fcfc9409bcda465",
+    "symbol": "LT",
+    "company": "Larsen & Toubro Limited",
+    "filed_at": "2026-12-21T14:39:24+05:30",
+    "subject": "Larsen & Toubro Limited has informed the Exchange about Scheme of Amalgamation - Notice to Equity Shareholders and Creditors of Larsen & Toubro Limited",
+    "body": "",
+    "attachment_url": "https://nsearchives.nseindia.in/corporate/PAM_21122026143807_SEIntimation211226.pdf",
+    "raw_category": "Amalgamation/Merger",
+    "source": "nse"
+   },
+   "category": "M&A",
+   "tier": "critical",
+   "summary": "L&T Power Development Limited, a wholly-owned subsidiary, is being merged into Larsen & Toubro Limited under Sections 230-232 of the…",
+   "results": null,
+   "profile": null
+  },
   {
    "announcement": {
     "id": "f626c21a7b68fc06f16d14dd5549b27a2f6c3a29",
@@ -7343,42 +7361,6 @@
    "category": "credit_rating",
    "tier": "notable",
    "summary": "ICRA continued the company's [ICRA]AA+ issuer rating and assigned [ICRA]A1+ to a new INR 1,000 crore Commercial Paper programme, while…",
-   "results": null,
-   "profile": null
-  },
-  {
-   "announcement": {
-    "id": "4ba0b9f9b99c4fbec474f6db39033a16a0e9f6b5",
-    "symbol": "HDFCBANK",
-    "company": "HDFC Bank Limited",
-    "filed_at": "2026-10-22T13:57:50+05:30",
-    "subject": "HDFC Bank Limited has informed the Exchange regarding Allotment of 9138522 Shares.",
-    "body": "",
-    "attachment_url": "https://nsearchives.nseindia.com/corporate/HDFCBANK_22102026135701_SELetterESOP22102026.pdf",
-    "raw_category": "ESOP/ESOS/ESPS",
-    "source": "nse"
-   },
-   "category": "unclassified",
-   "tier": "routine",
-   "summary": null,
-   "results": null,
-   "profile": null
-  },
-  {
-   "announcement": {
-    "id": "e2696debcec18e1713afed7c7cf0a952e4a246d5",
-    "symbol": "HDFCBANK",
-    "company": "HDFC Bank Limited",
-    "filed_at": "2026-10-22T11:55:18+05:30",
-    "subject": "HDFC Bank Limited has informed the Exchange about Copy of Newspaper Publication",
-    "body": "",
-    "attachment_url": "https://nsearchives.nseindia.com/corporate/HDFCBANK3_22102026115451_PB_adv_22102026.pdf",
-    "raw_category": "Copy of Newspaper Publication",
-    "source": "nse"
-   },
-   "category": "unclassified",
-   "tier": "routine",
-   "summary": null,
    "results": null,
    "profile": null
   }

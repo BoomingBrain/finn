@@ -1,6 +1,29 @@
 {
- "as_of": "2026-12-20T23:26:01.565335+05:30",
+ "as_of": "2026-12-21T14:43:13.957109+05:30",
  "events": [
+  {
+   "id": "e4d145a95d084647448bcd0d3fcfc9409bcda465",
+   "symbol": "LT",
+   "company": "Larsen & Toubro Limited",
+   "category": "M&A",
+   "tier": "critical",
+   "first_at": "2026-12-21T14:39:24+05:30",
+   "last_at": "2026-12-21T14:39:24+05:30",
+   "headline": "Scheme of Amalgamation - Notice to Equity Shareholders and Creditors of Larsen & Toubro Limited",
+   "summary": "L&T Power Development Limited, a wholly-owned subsidiary, is being merged into Larsen & Toubro Limited under Sections 230-232 of the…",
+   "results": null,
+   "profile": null,
+   "documents": [
+    {
+     "title": "Scheme of Amalgamation - Notice to Equity Shareholders and Creditors of Larsen & Toubro Limited",
+     "url": "https://nsearchives.nseindia.in/corporate/PAM_21122026143807_SEIntimation211226.pdf",
+     "filed_at": "2026-12-21T14:39:24+05:30"
+    }
+   ],
+   "price_change_pct": null,
+   "volume_multiple": null,
+   "price_date": null
+  },
   {
    "id": "3a0123aa8a0ca92edce716305621769f63945aa8",
    "symbol": "IRCTC",
@@ -7694,34 +7717,6 @@
    "price_change_pct": -0.2,
    "volume_multiple": 1.7,
    "price_date": "2026-10-23"
-  },
-  {
-   "id": "e2696debcec18e1713afed7c7cf0a952e4a246d5",
-   "symbol": "HDFCBANK",
-   "company": "HDFC Bank Limited",
-   "category": "unclassified",
-   "tier": "routine",
-   "first_at": "2026-10-22T11:55:18+05:30",
-   "last_at": "2026-10-22T13:57:50+05:30",
-   "headline": "Copy of Newspaper Publication",
-   "summary": null,
-   "results": null,
-   "profile": null,
-   "documents": [
-    {
-     "title": "Copy of Newspaper Publication",
-     "url": "https://nsearchives.nseindia.com/corporate/HDFCBANK3_22102026115451_PB_adv_22102026.pdf",
-     "filed_at": "2026-10-22T11:55:18+05:30"
-    },
-    {
-     "title": "Allotment of 9138522 Shares",
-     "url": "https://nsearchives.nseindia.com/corporate/HDFCBANK_22102026135701_SELetterESOP22102026.pdf",
-     "filed_at": "2026-10-22T13:57:50+05:30"
-    }
-   ],
-   "price_change_pct": -1.8,
-   "volume_multiple": 2.0,
-   "price_date": "2026-10-22"
   }
  ]
 }
