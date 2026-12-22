@@ -1,6 +1,57 @@
 {
- "as_of": "2026-12-22T17:16:14.220862+05:30",
+ "as_of": "2026-12-23T00:57:33.086854+05:30",
  "events": [
+  {
+   "id": "583350fe6477f9bd62ddf3d80f986495ef950a11",
+   "symbol": "RELIANCE",
+   "company": "Reliance Industries Limited",
+   "category": "credit_rating",
+   "tier": "notable",
+   "first_at": "2026-12-22T21:35:01+05:30",
+   "last_at": "2026-12-22T21:35:01+05:30",
+   "headline": "Credit Rating",
+   "summary": "India Ratings reaffirmed the company's bank loan facilities rating of IND AAA with Stable Outlook and Commercial Paper rating of IND A1+…",
+   "results": null,
+   "profile": null,
+   "documents": [
+    {
+     "title": "Credit Rating",
+     "url": "https://nsearchives.nseindia.in/corporate/Bparekh_22122026213401_RIL_SELetter_22122026.pdf",
+     "filed_at": "2026-12-22T21:35:01+05:30"
+    }
+   ],
+   "price_change_pct": null,
+   "volume_multiple": null,
+   "price_date": null
+  },
+  {
+   "id": "e4d145a95d084647448bcd0d3fcfc9409bcda465",
+   "symbol": "LT",
+   "company": "Larsen & Toubro Limited",
+   "category": "M&A",
+   "tier": "critical",
+   "first_at": "2026-12-21T14:39:24+05:30",
+   "last_at": "2026-12-22T17:16:48+05:30",
+   "headline": "Scheme of Amalgamation - Notice to Equity Shareholders and Creditors of Larsen & Toubro Limited",
+   "summary": "L&T Power Development Limited, a wholly-owned subsidiary, is being merged into Larsen & Toubro Limited under Sections 230-232 of the…",
+   "results": null,
+   "profile": null,
+   "documents": [
+    {
+     "title": "Scheme of Amalgamation - Notice to Equity Shareholders and Creditors of Larsen & Toubro Limited",
+     "url": "https://nsearchives.nseindia.in/corporate/PAM_21122026143807_SEIntimation211226.pdf",
+     "filed_at": "2026-12-21T14:39:24+05:30"
+    },
+    {
+     "title": "Acquisition",
+     "url": "https://nsearchives.nseindia.in/corporate/AB_22122026171520_Reg30IntimationSPA.pdf",
+     "filed_at": "2026-12-22T17:16:48+05:30"
+    }
+   ],
+   "price_change_pct": -0.8,
+   "volume_multiple": 0.8,
+   "price_date": "2026-12-21"
+  },
   {
    "id": "65448a14e7bd8d9e6f132c017f7cd6f9c287fd94",
    "symbol": "BHARTIARTL",
@@ -20,9 +71,9 @@
      "filed_at": "2026-12-22T11:33:59+05:30"
     }
    ],
-   "price_change_pct": -1.3,
-   "volume_multiple": 1.2,
-   "price_date": "2026-12-22"
+   "price_change_pct": null,
+   "volume_multiple": null,
+   "price_date": null
   },
   {
    "id": "af475a7e4218372f484e67dfd4c5fc386212da57",
@@ -43,9 +94,9 @@
      "filed_at": "2026-12-21T19:11:23+05:30"
     }
    ],
-   "price_change_pct": -0.9,
-   "volume_multiple": 1.0,
-   "price_date": "2026-12-22"
+   "price_change_pct": null,
+   "volume_multiple": null,
+   "price_date": null
   },
   {
    "id": "c0a818af492790527bbb7c2b7f99fb42250d1f5c",
@@ -66,9 +117,9 @@
      "filed_at": "2026-12-21T19:08:48+05:30"
     }
    ],
-   "price_change_pct": -0.9,
-   "volume_multiple": 1.0,
-   "price_date": "2026-12-22"
+   "price_change_pct": null,
+   "volume_multiple": null,
+   "price_date": null
   },
   {
    "id": "1a35c2dcc53d29772d9ef903c463c2765fca5e20",
@@ -125,29 +176,6 @@
    ],
    "price_change_pct": -0.3,
    "volume_multiple": 0.6,
-   "price_date": "2026-12-21"
-  },
-  {
-   "id": "e4d145a95d084647448bcd0d3fcfc9409bcda465",
-   "symbol": "LT",
-   "company": "Larsen & Toubro Limited",
-   "category": "M&A",
-   "tier": "critical",
-   "first_at": "2026-12-21T14:39:24+05:30",
-   "last_at": "2026-12-21T14:39:24+05:30",
-   "headline": "Scheme of Amalgamation - Notice to Equity Shareholders and Creditors of Larsen & Toubro Limited",
-   "summary": "L&T Power Development Limited, a wholly-owned subsidiary, is being merged into Larsen & Toubro Limited under Sections 230-232 of the…",
-   "results": null,
-   "profile": null,
-   "documents": [
-    {
-     "title": "Scheme of Amalgamation - Notice to Equity Shareholders and Creditors of Larsen & Toubro Limited",
-     "url": "https://nsearchives.nseindia.in/corporate/PAM_21122026143807_SEIntimation211226.pdf",
-     "filed_at": "2026-12-21T14:39:24+05:30"
-    }
-   ],
-   "price_change_pct": -0.8,
-   "volume_multiple": 0.8,
    "price_date": "2026-12-21"
   },
   {
@@ -7519,23 +7547,18 @@
    "price_date": "2026-10-26"
   },
   {
-   "id": "c678aa6ee01e10fbb59ecbc40bf0703e50ed289d",
+   "id": "1d9b1509c64dd0fbd89181ba9b5a69c7da976d2f",
    "symbol": "INFY",
    "company": "Infosys Limited",
    "category": "results",
    "tier": "critical",
-   "first_at": "2026-10-23T20:07:11+05:30",
+   "first_at": "2026-10-24T19:43:00+05:30",
    "last_at": "2026-10-24T19:43:00+05:30",
-   "headline": "Report of auditors on financial statements for the quarter and half year ended September 30, 2026 withUDIN",
+   "headline": "Copy of Newspaper Publication",
    "summary": null,
    "results": null,
    "profile": null,
    "documents": [
-    {
-     "title": "Report of auditors on financial statements for the quarter and half year ended September 30, 2026 withUDIN",
-     "url": "https://nsearchives.nseindia.com/corporate/Infosys_23102026200652_SE_filing_Auditors_report_with_UDIN.pdf",
-     "filed_at": "2026-10-23T20:07:11+05:30"
-    },
     {
      "title": "Copy of Newspaper Publication",
      "url": "https://nsearchives.nseindia.com/corporate/Infosys_24102026194244_Financials_newspaper_ad_SE_filing.pdf",
@@ -7544,144 +7567,6 @@
    ],
    "price_change_pct": 1.1,
    "volume_multiple": 1.7,
-   "price_date": "2026-10-26"
-  },
-  {
-   "id": "400a0de1ee45ff762bf558322ac98691b53e153b",
-   "symbol": "HDFCBANK",
-   "company": "HDFC Bank Limited",
-   "category": "earnings_call",
-   "tier": "routine",
-   "first_at": "2026-10-23T22:50:22+05:30",
-   "last_at": "2026-10-23T22:50:22+05:30",
-   "headline": "Transcript",
-   "summary": null,
-   "results": null,
-   "profile": null,
-   "documents": [
-    {
-     "title": "Transcript",
-     "url": "https://nsearchives.nseindia.com/corporate/HDFCBANK_23102026224657_SEintimationTranscriptofearningscall17oct2026.pdf",
-     "filed_at": "2026-10-23T22:50:22+05:30"
-    }
-   ],
-   "price_change_pct": -0.7,
-   "volume_multiple": 0.8,
-   "price_date": "2026-10-26"
-  },
-  {
-   "id": "4faa0285f4ed18fe86eeb020ac4fe87a1b4513ce",
-   "symbol": "PERSISTENT",
-   "company": "Persistent Systems Limited",
-   "category": "earnings_call",
-   "tier": "routine",
-   "first_at": "2026-10-23T20:43:45+05:30",
-   "last_at": "2026-10-23T20:43:45+05:30",
-   "headline": "Transcript",
-   "summary": null,
-   "results": null,
-   "profile": null,
-   "documents": [
-    {
-     "title": "Transcript",
-     "url": "https://nsearchives.nseindia.com/corporate/PERSISTENTUSER1_23102026204328_PSLTranscriptSubmissionOctober2026Sd.pdf",
-     "filed_at": "2026-10-23T20:43:45+05:30"
-    }
-   ],
-   "price_change_pct": 2.1,
-   "volume_multiple": 0.6,
-   "price_date": "2026-10-26"
-  },
-  {
-   "id": "b085c85a039258cc8bdd582cd9478a1e926e0769",
-   "symbol": "TITAN",
-   "company": "Titan Company Limited",
-   "category": "earnings_call",
-   "tier": "routine",
-   "first_at": "2026-10-23T19:58:53+05:30",
-   "last_at": "2026-10-23T19:58:53+05:30",
-   "headline": "Earnings call for Q2 and half year ended FY 2026-27",
-   "summary": null,
-   "results": null,
-   "profile": null,
-   "documents": [
-    {
-     "title": "Earnings call for Q2 and half year ended FY 2026-27",
-     "url": "https://nsearchives.nseindia.com/corporate/TITAN_23102026195704_SEQ2FY27EarningCall.pdf",
-     "filed_at": "2026-10-23T19:58:53+05:30"
-    }
-   ],
-   "price_change_pct": 0.5,
-   "volume_multiple": 0.5,
-   "price_date": "2026-10-26"
-  },
-  {
-   "id": "118c80c5f227c3e09ddedf598ebf9d3b70269ff9",
-   "symbol": "TRENT",
-   "company": "Trent Limited",
-   "category": "M&A",
-   "tier": "critical",
-   "first_at": "2026-10-23T19:48:20+05:30",
-   "last_at": "2026-10-23T19:48:20+05:30",
-   "headline": "Nahar Retail Trading Services Limited ( Nahar ), a wholly owned subsidiary of the Company, has entered into a binding term sheet dated 22nd October 2026 with TreBits Investment Trust, a Small and Medium Real Estate Investment Trust registered with the Securities and Exchange Board of India (the Trust ), in relation to the proposed divestment of its entire shareholding (100%) in its wholly owned subsidiary, Netria Property Holdings Limited",
-   "summary": "Nahar Retail Trading Services entered a binding term sheet on 22 Oct 2026 to sell its entire 100% stake in Netria Property Holdings…",
-   "results": null,
-   "profile": null,
-   "documents": [
-    {
-     "title": "Nahar Retail Trading Services Limited ( Nahar ), a wholly owned subsidiary of the Company, has entered into a binding term sheet dated 22nd October 2026 with TreBits Investment Trust, a Small and Medium Real Estate Investment Trust registered with the Securities and Exchange Board of India (the Trust ), in relation to the proposed divestment of its entire shareholding (100%) in its wholly owned subsidiary, Netria Property Holdings Limited",
-     "url": "https://nsearchives.nseindia.com/corporate/TRENT_23102026194710_Reg30DivestmentofstepdownsubsidiaryofNahar.pdf",
-     "filed_at": "2026-10-23T19:48:20+05:30"
-    }
-   ],
-   "price_change_pct": 1.0,
-   "volume_multiple": 0.7,
-   "price_date": "2026-10-26"
-  },
-  {
-   "id": "f42cbfa2ddbc340ec14a1a7f01a12fe2d94cc1a4",
-   "symbol": "DIXON",
-   "company": "Dixon Technologies (India) Limited",
-   "category": "investor_meetings",
-   "tier": "routine",
-   "first_at": "2026-10-23T18:10:54+05:30",
-   "last_at": "2026-10-23T18:10:54+05:30",
-   "headline": "Schedule of meet",
-   "summary": null,
-   "results": null,
-   "profile": null,
-   "documents": [
-    {
-     "title": "Schedule of meet",
-     "url": "https://nsearchives.nseindia.com/corporate/DIXON_23102026181003_Q2ResultsConferenceCallIntimation30102026.pdf",
-     "filed_at": "2026-10-23T18:10:54+05:30"
-    }
-   ],
-   "price_change_pct": -0.3,
-   "volume_multiple": 0.9,
-   "price_date": "2026-10-26"
-  },
-  {
-   "id": "dcdb025483531f12e9d5e7799ea00b3c4f9da5fc",
-   "symbol": "SUNPHARMA",
-   "company": "Sun Pharmaceutical Industries Limited",
-   "category": "press_release",
-   "tier": "notable",
-   "first_at": "2026-10-23T18:01:41+05:30",
-   "last_at": "2026-10-23T18:01:41+05:30",
-   "headline": "A press release dated October 23, 2026",
-   "summary": "Sun Pharma's UNLOXCYT achieved 34% CR in locally advanced and 17-21% CR in metastatic aCSCC patients, with durable responses (69-82% at 2…",
-   "results": null,
-   "profile": null,
-   "documents": [
-    {
-     "title": "A press release dated October 23, 2026",
-     "url": "https://nsearchives.nseindia.com/corporate/SUNSEC_23102026180028_SE_Intimation_of_Press_Release_-_ESMO.pdf",
-     "filed_at": "2026-10-23T18:01:41+05:30"
-    }
-   ],
-   "price_change_pct": -0.5,
-   "volume_multiple": 1.0,
    "price_date": "2026-10-26"
   }
  ]
