@@ -1,6 +1,24 @@
 {
- "as_of": "2026-12-22T03:20:36.063383+05:30",
+ "as_of": "2026-12-22T13:31:58.024229+05:30",
  "announcements": [
+  {
+   "announcement": {
+    "id": "65448a14e7bd8d9e6f132c017f7cd6f9c287fd94",
+    "symbol": "BHARTIARTL",
+    "company": "Bharti Airtel Limited",
+    "filed_at": "2026-12-22T11:33:59+05:30",
+    "subject": "Bharti Airtel Limited has informed the Exchange regarding a press release dated December 22, 2026, titled \"Airtel launches virtual IPTV service, eliminating the need for a set-top box\".",
+    "body": "",
+    "attachment_url": "https://nsearchives.nseindia.in/corporate/BHARTIARTL_22122026113333_BhartiAirtelSTXdisclosure.pdf",
+    "raw_category": "Press Release",
+    "source": "nse"
+   },
+   "category": "press_release",
+   "tier": "notable",
+   "summary": "Airtel launched a virtual IPTV service on Android Smart TVs via Airtel Wi-Fi, eliminating the need for a set-top box, with plans starting…",
+   "results": null,
+   "profile": null
+  },
   {
    "announcement": {
     "id": "af475a7e4218372f484e67dfd4c5fc386212da57",
