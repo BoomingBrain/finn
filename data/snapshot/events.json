@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-22T13:31:58.024229+05:30",
+ "as_of": "2026-12-22T17:16:14.220862+05:30",
  "events": [
   {
    "id": "65448a14e7bd8d9e6f132c017f7cd6f9c287fd94",
@@ -20,9 +20,9 @@
      "filed_at": "2026-12-22T11:33:59+05:30"
     }
    ],
-   "price_change_pct": null,
-   "volume_multiple": null,
-   "price_date": null
+   "price_change_pct": -1.3,
+   "volume_multiple": 1.2,
+   "price_date": "2026-12-22"
   },
   {
    "id": "af475a7e4218372f484e67dfd4c5fc386212da57",
@@ -43,9 +43,9 @@
      "filed_at": "2026-12-21T19:11:23+05:30"
     }
    ],
-   "price_change_pct": null,
-   "volume_multiple": null,
-   "price_date": null
+   "price_change_pct": -0.9,
+   "volume_multiple": 1.0,
+   "price_date": "2026-12-22"
   },
   {
    "id": "c0a818af492790527bbb7c2b7f99fb42250d1f5c",
@@ -66,9 +66,9 @@
      "filed_at": "2026-12-21T19:08:48+05:30"
     }
    ],
-   "price_change_pct": null,
-   "volume_multiple": null,
-   "price_date": null
+   "price_change_pct": -0.9,
+   "volume_multiple": 1.0,
+   "price_date": "2026-12-22"
   },
   {
    "id": "1a35c2dcc53d29772d9ef903c463c2765fca5e20",
@@ -7519,63 +7519,18 @@
    "price_date": "2026-10-26"
   },
   {
-   "id": "7f17738c92c4e7dcfc28c32a812dcc92d9891e2f",
+   "id": "c678aa6ee01e10fbb59ecbc40bf0703e50ed289d",
    "symbol": "INFY",
    "company": "Infosys Limited",
    "category": "results",
    "tier": "critical",
-   "first_at": "2026-10-23T16:08:26+05:30",
+   "first_at": "2026-10-23T20:07:11+05:30",
    "last_at": "2026-10-24T19:43:00+05:30",
-   "headline": "Financial Results for the quarter and half year ended September 30, 2026 and declaration of interim dividend",
+   "headline": "Report of auditors on financial statements for the quarter and half year ended September 30, 2026 withUDIN",
    "summary": null,
-   "results": {
-    "status": "ok",
-    "layout": "corporate",
-    "basis": "consolidated",
-    "period_end": "2026-09-30",
-    "metrics": {
-     "Revenue": {
-      "current": 49244.0,
-      "prev_q": 48211.0,
-      "year_ago": 44490.0,
-      "qoq_pct": 2.1,
-      "yoy_pct": 10.7
-     },
-     "EBITDA": {
-      "current": 11689.0,
-      "prev_q": 11409.0,
-      "year_ago": 10535.0,
-      "qoq_pct": 2.5,
-      "yoy_pct": 11.0
-     },
-     "PBT": {
-      "current": 11063.0,
-      "prev_q": 11028.0,
-      "year_ago": 10229.0,
-      "qoq_pct": 0.3,
-      "yoy_pct": 8.2
-     },
-     "PAT": {
-      "current": 7838.0,
-      "prev_q": 7775.0,
-      "year_ago": 7375.0,
-      "qoq_pct": 0.8,
-      "yoy_pct": 6.3
-     }
-    },
-    "not_applicable": [],
-    "missing": [],
-    "verified": true,
-    "mismatches": [],
-    "unit": "₹ Cr"
-   },
+   "results": null,
    "profile": null,
    "documents": [
-    {
-     "title": "Financial Results for the quarter and half year ended September 30, 2026 and declaration of interim dividend",
-     "url": "https://nsearchives.nseindia.com/corporate/Infosys_23102026160704_BM_Outcome_Oct232026_1.pdf",
-     "filed_at": "2026-10-23T16:08:26+05:30"
-    },
     {
      "title": "Report of auditors on financial statements for the quarter and half year ended September 30, 2026 withUDIN",
      "url": "https://nsearchives.nseindia.com/corporate/Infosys_23102026200652_SE_filing_Auditors_report_with_UDIN.pdf",
@@ -7728,98 +7683,6 @@
    "price_change_pct": -0.5,
    "volume_multiple": 1.0,
    "price_date": "2026-10-26"
-  },
-  {
-   "id": "9bf0df347787a52efb9c7bf23a1de5ff3f984ee3",
-   "symbol": "TRENT",
-   "company": "Trent Limited",
-   "category": "unclassified",
-   "tier": "routine",
-   "first_at": "2026-10-23T16:34:41+05:30",
-   "last_at": "2026-10-23T16:34:41+05:30",
-   "headline": "Reminder letter for transfer of equity shares to the Investor Education and Protection Fund ( IEPF )",
-   "summary": null,
-   "results": null,
-   "profile": null,
-   "documents": [
-    {
-     "title": "Reminder letter for transfer of equity shares to the Investor Education and Protection Fund ( IEPF )",
-     "url": "https://nsearchives.nseindia.com/corporate/TRENT_23102026163319_Reg30Reminderlettertoshareholder2026.pdf",
-     "filed_at": "2026-10-23T16:34:41+05:30"
-    }
-   ],
-   "price_change_pct": 1.0,
-   "volume_multiple": 0.7,
-   "price_date": "2026-10-26"
-  },
-  {
-   "id": "21a84141aa5a216665ee6d5de71f564186cce517",
-   "symbol": "INFY",
-   "company": "Infosys Limited",
-   "category": "dividend",
-   "tier": "notable",
-   "first_at": "2026-10-23T16:10:52+05:30",
-   "last_at": "2026-10-23T16:10:52+05:30",
-   "headline": "Record date for the purpose of Dividend is 03-Nov-2026",
-   "summary": "Infosys declared an interim dividend of ₹26 per share with record date November 3, 2026 and payout date November 11, 2026.",
-   "results": null,
-   "profile": null,
-   "documents": [
-    {
-     "title": "Record date for the purpose of Dividend is 03-Nov-2026",
-     "url": "https://nsearchives.nseindia.com/corporate/Infosys_23102026160926_BM_Outcome_Oct232026_1.pdf",
-     "filed_at": "2026-10-23T16:10:52+05:30"
-    }
-   ],
-   "price_change_pct": 1.1,
-   "volume_multiple": 1.7,
-   "price_date": "2026-10-26"
-  },
-  {
-   "id": "511fcd78acc89cf3b90dae1c3497c6fe669d358c",
-   "symbol": "BAJFINANCE",
-   "company": "Bajaj Finance Limited",
-   "category": "earnings_call",
-   "tier": "routine",
-   "first_at": "2026-10-23T14:53:17+05:30",
-   "last_at": "2026-10-23T14:53:17+05:30",
-   "headline": "Transcript",
-   "summary": null,
-   "results": null,
-   "profile": null,
-   "documents": [
-    {
-     "title": "Transcript",
-     "url": "https://nsearchives.nseindia.com/corporate/BAJFINANCE_23102026145254_BFL_Investor_Call_outcome_Transcript_for_filing.pdf",
-     "filed_at": "2026-10-23T14:53:17+05:30"
-    }
-   ],
-   "price_change_pct": -1.4,
-   "volume_multiple": 0.7,
-   "price_date": "2026-10-23"
-  },
-  {
-   "id": "4bcca4ad49539b6b9524034082bebed56a591b7c",
-   "symbol": "POLYCAB",
-   "company": "Polycab India Limited",
-   "category": "investor_meetings",
-   "tier": "routine",
-   "first_at": "2026-10-23T14:34:30+05:30",
-   "last_at": "2026-10-23T14:34:30+05:30",
-   "headline": "Analyst(s)/Investor(s) meet",
-   "summary": null,
-   "results": null,
-   "profile": null,
-   "documents": [
-    {
-     "title": "Analyst(s)/Investor(s) meet",
-     "url": "https://nsearchives.nseindia.com/corporate/POLYCAB_23102026143418_Intimationtostockexchange.pdf",
-     "filed_at": "2026-10-23T14:34:30+05:30"
-    }
-   ],
-   "price_change_pct": -3.0,
-   "volume_multiple": 0.6,
-   "price_date": "2026-10-23"
   }
  ]
 }
