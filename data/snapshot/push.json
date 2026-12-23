@@ -1,6 +1,60 @@
 {
- "as_of": "2026-12-23T17:08:20.198828+05:30",
+ "as_of": "2026-12-24T00:37:49.303841+05:30",
  "announcements": [
+  {
+   "announcement": {
+    "id": "594c8b703365accfad368a989ad1e14fd425e2c1",
+    "symbol": "RELIANCE",
+    "company": "Reliance Industries Limited",
+    "filed_at": "2026-12-23T20:40:47+05:30",
+    "subject": "Pursuant to the inter-se transfer of 78,55,68,919 shares amongst the promoters, Network18 Media & Investments Limited has become a direct subsidiary of the Company.",
+    "body": "",
+    "attachment_url": "https://nsearchives.nseindia.in/corporate/kavinavora_23122026203937_SE_23122026.pdf",
+    "raw_category": "General Updates",
+    "source": "nse"
+   },
+   "category": "M&A",
+   "tier": "critical",
+   "summary": "Reliance transferred 78.56 crore shares among promoters, making Network18 a direct subsidiary.",
+   "results": null,
+   "profile": null
+  },
+  {
+   "announcement": {
+    "id": "e1f915a258b90ad747e7174cedc55fa273a41d67",
+    "symbol": "TITAN",
+    "company": "Titan Company Limited",
+    "filed_at": "2026-12-23T19:04:44+05:30",
+    "subject": "Titan Company Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015",
+    "body": "",
+    "attachment_url": "https://nsearchives.nseindia.in/corporate/TITAN_23122026190413_Trading_Window_Closure_Q3FY27.pdf",
+    "raw_category": "Trading Window",
+    "source": "nse"
+   },
+   "category": "unclassified",
+   "tier": "routine",
+   "summary": null,
+   "results": null,
+   "profile": null
+  },
+  {
+   "announcement": {
+    "id": "fe672720db56955d7b073e3a13c158f349d9605e",
+    "symbol": "DMART",
+    "company": "Avenue Supermarts Limited",
+    "filed_at": "2026-12-23T17:45:26+05:30",
+    "subject": "Avenue Supermarts Limited has informed the Exchange regarding Store Opening",
+    "body": "",
+    "attachment_url": "https://nsearchives.nseindia.in/corporate/DMART_23122026174426_ASLInitmationStoreOpening23122026.pdf",
+    "raw_category": "Updates",
+    "source": "nse"
+   },
+   "category": "press_release",
+   "tier": "notable",
+   "summary": "Avenue Supermarts opened a new store in Arcot, Ranipet, Tamil Nadu, taking its total store count to 524.",
+   "results": null,
+   "profile": null
+  },
   {
    "announcement": {
     "id": "b402111f95e7536e48fb3a8b5032f822909a897b",
@@ -7242,60 +7296,6 @@
    "category": "fund_raise",
    "tier": "notable",
    "summary": "Sun Pharma allotted 781,600 unsecured NCDs with aggregate face value of INR 7,816 crore (Series A: 200,300 debentures at 8.05% p.a.…",
-   "results": null,
-   "profile": null
-  },
-  {
-   "announcement": {
-    "id": "1571fd36f09b6531fbcd1f9ef664d99e153eb856",
-    "symbol": "HDFCBANK",
-    "company": "HDFC Bank Limited",
-    "filed_at": "2026-10-24T22:27:22+05:30",
-    "subject": "HDFC Bank Limited has informed the Exchange regarding Grant of 1302379 Options.",
-    "body": "",
-    "attachment_url": "https://nsearchives.nseindia.com/corporate/HDFCBANK_24102026222634_SE_Intimation_grant_of_ESOPs.pdf",
-    "raw_category": "ESOP/ESOS/ESPS",
-    "source": "nse"
-   },
-   "category": "unclassified",
-   "tier": "routine",
-   "summary": null,
-   "results": null,
-   "profile": null
-  },
-  {
-   "announcement": {
-    "id": "9a18fb760f074fa37c3a40ebce359fd44554b2c9",
-    "symbol": "RELIANCE",
-    "company": "Reliance Industries Limited",
-    "filed_at": "2026-10-24T21:48:04+05:30",
-    "subject": "Initial Public Offer of Jio Platforms Limited",
-    "body": "",
-    "attachment_url": "https://nsearchives.nseindia.com/corporate/PVIVINMA_24102026214355_RIL_SE_241026.pdf",
-    "raw_category": "General Updates",
-    "source": "nse"
-   },
-   "category": "fund_raise",
-   "tier": "critical",
-   "summary": "Jio Platforms IPO finalized issue price at ₹1,119 per share for 27 crore fresh equity shares, opened Oct 21 and closed Oct 23, 2026.",
-   "results": null,
-   "profile": null
-  },
-  {
-   "announcement": {
-    "id": "1d9b1509c64dd0fbd89181ba9b5a69c7da976d2f",
-    "symbol": "INFY",
-    "company": "Infosys Limited",
-    "filed_at": "2026-10-24T19:43:00+05:30",
-    "subject": "Infosys Limited has informed the Exchange about Copy of Newspaper Publication",
-    "body": "",
-    "attachment_url": "https://nsearchives.nseindia.com/corporate/Infosys_24102026194244_Financials_newspaper_ad_SE_filing.pdf",
-    "raw_category": "Copy of Newspaper Publication",
-    "source": "nse"
-   },
-   "category": "results",
-   "tier": "critical",
-   "summary": null,
    "results": null,
    "profile": null
   }

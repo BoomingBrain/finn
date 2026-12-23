@@ -1,6 +1,75 @@
 {
- "as_of": "2026-12-23T17:08:20.198828+05:30",
+ "as_of": "2026-12-24T00:37:49.303841+05:30",
  "events": [
+  {
+   "id": "594c8b703365accfad368a989ad1e14fd425e2c1",
+   "symbol": "RELIANCE",
+   "company": "Reliance Industries Limited",
+   "category": "M&A",
+   "tier": "critical",
+   "first_at": "2026-12-23T20:40:47+05:30",
+   "last_at": "2026-12-23T20:40:47+05:30",
+   "headline": "Pursuant to the inter-se transfer of 78,55,68,919 shares amongst the promoters, Network18 Media & Investments Limited has become a direct subsidiary of the Company",
+   "summary": "Reliance transferred 78.56 crore shares among promoters, making Network18 a direct subsidiary.",
+   "results": null,
+   "profile": null,
+   "documents": [
+    {
+     "title": "Pursuant to the inter-se transfer of 78,55,68,919 shares amongst the promoters, Network18 Media & Investments Limited has become a direct subsidiary of the Company",
+     "url": "https://nsearchives.nseindia.in/corporate/kavinavora_23122026203937_SE_23122026.pdf",
+     "filed_at": "2026-12-23T20:40:47+05:30"
+    }
+   ],
+   "price_change_pct": null,
+   "volume_multiple": null,
+   "price_date": null
+  },
+  {
+   "id": "e1f915a258b90ad747e7174cedc55fa273a41d67",
+   "symbol": "TITAN",
+   "company": "Titan Company Limited",
+   "category": "unclassified",
+   "tier": "routine",
+   "first_at": "2026-12-23T19:04:44+05:30",
+   "last_at": "2026-12-23T19:04:44+05:30",
+   "headline": "The Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015",
+   "summary": null,
+   "results": null,
+   "profile": null,
+   "documents": [
+    {
+     "title": "The Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015",
+     "url": "https://nsearchives.nseindia.in/corporate/TITAN_23122026190413_Trading_Window_Closure_Q3FY27.pdf",
+     "filed_at": "2026-12-23T19:04:44+05:30"
+    }
+   ],
+   "price_change_pct": null,
+   "volume_multiple": null,
+   "price_date": null
+  },
+  {
+   "id": "fe672720db56955d7b073e3a13c158f349d9605e",
+   "symbol": "DMART",
+   "company": "Avenue Supermarts Limited",
+   "category": "press_release",
+   "tier": "notable",
+   "first_at": "2026-12-23T17:45:26+05:30",
+   "last_at": "2026-12-23T17:45:26+05:30",
+   "headline": "Store Opening",
+   "summary": "Avenue Supermarts opened a new store in Arcot, Ranipet, Tamil Nadu, taking its total store count to 524.",
+   "results": null,
+   "profile": null,
+   "documents": [
+    {
+     "title": "Store Opening",
+     "url": "https://nsearchives.nseindia.in/corporate/DMART_23122026174426_ASLInitmationStoreOpening23122026.pdf",
+     "filed_at": "2026-12-23T17:45:26+05:30"
+    }
+   ],
+   "price_change_pct": null,
+   "volume_multiple": null,
+   "price_date": null
+  },
   {
    "id": "b402111f95e7536e48fb3a8b5032f822909a897b",
    "symbol": "KPITTECH",
@@ -71,9 +140,9 @@
      "filed_at": "2026-12-23T10:09:10+05:30"
     }
    ],
-   "price_change_pct": -1.1,
-   "volume_multiple": 0.4,
-   "price_date": "2026-12-23"
+   "price_change_pct": null,
+   "volume_multiple": null,
+   "price_date": null
   },
   {
    "id": "583350fe6477f9bd62ddf3d80f986495ef950a11",
@@ -94,9 +163,9 @@
      "filed_at": "2026-12-22T21:35:01+05:30"
     }
    ],
-   "price_change_pct": 0.0,
-   "volume_multiple": 0.4,
-   "price_date": "2026-12-23"
+   "price_change_pct": null,
+   "volume_multiple": null,
+   "price_date": null
   },
   {
    "id": "e4d145a95d084647448bcd0d3fcfc9409bcda465",
@@ -7572,75 +7641,6 @@
    ],
    "price_change_pct": -0.5,
    "volume_multiple": 1.0,
-   "price_date": "2026-10-26"
-  },
-  {
-   "id": "1571fd36f09b6531fbcd1f9ef664d99e153eb856",
-   "symbol": "HDFCBANK",
-   "company": "HDFC Bank Limited",
-   "category": "unclassified",
-   "tier": "routine",
-   "first_at": "2026-10-24T22:27:22+05:30",
-   "last_at": "2026-10-24T22:27:22+05:30",
-   "headline": "Grant of 1302379 Options",
-   "summary": null,
-   "results": null,
-   "profile": null,
-   "documents": [
-    {
-     "title": "Grant of 1302379 Options",
-     "url": "https://nsearchives.nseindia.com/corporate/HDFCBANK_24102026222634_SE_Intimation_grant_of_ESOPs.pdf",
-     "filed_at": "2026-10-24T22:27:22+05:30"
-    }
-   ],
-   "price_change_pct": -0.7,
-   "volume_multiple": 0.8,
-   "price_date": "2026-10-26"
-  },
-  {
-   "id": "9a18fb760f074fa37c3a40ebce359fd44554b2c9",
-   "symbol": "RELIANCE",
-   "company": "Reliance Industries Limited",
-   "category": "fund_raise",
-   "tier": "critical",
-   "first_at": "2026-10-24T21:48:04+05:30",
-   "last_at": "2026-10-24T21:48:04+05:30",
-   "headline": "Initial Public Offer of Jio Platforms Limited",
-   "summary": "Jio Platforms IPO finalized issue price at ₹1,119 per share for 27 crore fresh equity shares, opened Oct 21 and closed Oct 23, 2026.",
-   "results": null,
-   "profile": null,
-   "documents": [
-    {
-     "title": "Initial Public Offer of Jio Platforms Limited",
-     "url": "https://nsearchives.nseindia.com/corporate/PVIVINMA_24102026214355_RIL_SE_241026.pdf",
-     "filed_at": "2026-10-24T21:48:04+05:30"
-    }
-   ],
-   "price_change_pct": 1.0,
-   "volume_multiple": 0.5,
-   "price_date": "2026-10-26"
-  },
-  {
-   "id": "1d9b1509c64dd0fbd89181ba9b5a69c7da976d2f",
-   "symbol": "INFY",
-   "company": "Infosys Limited",
-   "category": "results",
-   "tier": "critical",
-   "first_at": "2026-10-24T19:43:00+05:30",
-   "last_at": "2026-10-24T19:43:00+05:30",
-   "headline": "Copy of Newspaper Publication",
-   "summary": null,
-   "results": null,
-   "profile": null,
-   "documents": [
-    {
-     "title": "Copy of Newspaper Publication",
-     "url": "https://nsearchives.nseindia.com/corporate/Infosys_24102026194244_Financials_newspaper_ad_SE_filing.pdf",
-     "filed_at": "2026-10-24T19:43:00+05:30"
-    }
-   ],
-   "price_change_pct": 1.1,
-   "volume_multiple": 1.7,
    "price_date": "2026-10-26"
   }
  ]
