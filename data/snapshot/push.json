@@ -1,6 +1,60 @@
 {
- "as_of": "2026-12-23T13:26:16.216900+05:30",
+ "as_of": "2026-12-23T17:08:20.198828+05:30",
  "announcements": [
+  {
+   "announcement": {
+    "id": "b402111f95e7536e48fb3a8b5032f822909a897b",
+    "symbol": "KPITTECH",
+    "company": "KPIT Technologies Limited",
+    "filed_at": "2026-12-23T16:54:38+05:30",
+    "subject": "KPIT Technologies Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015",
+    "body": "",
+    "attachment_url": "https://nsearchives.nseindia.in/corporate/KPITTECH_23122026165332_TWCDecember312026signed.pdf",
+    "raw_category": "Trading Window",
+    "source": "nse"
+   },
+   "category": "unclassified",
+   "tier": "routine",
+   "summary": null,
+   "results": null,
+   "profile": null
+  },
+  {
+   "announcement": {
+    "id": "e9afeff6a1c69d480f4353ce6cdb78471946edf2",
+    "symbol": "LT",
+    "company": "Larsen & Toubro Limited",
+    "filed_at": "2026-12-23T15:50:28+05:30",
+    "subject": "Larsen & Toubro Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015",
+    "body": "",
+    "attachment_url": "https://nsearchives.nseindia.in/corporate/PAM_23122026154915_FixedClosedPeriodDec26.pdf",
+    "raw_category": "Trading Window",
+    "source": "nse"
+   },
+   "category": "unclassified",
+   "tier": "routine",
+   "summary": null,
+   "results": null,
+   "profile": null
+  },
+  {
+   "announcement": {
+    "id": "acc4e946d3d3b6ec2465eb9ff891965bb5195a24",
+    "symbol": "LT",
+    "company": "Larsen & Toubro Limited",
+    "filed_at": "2026-12-23T15:46:50+05:30",
+    "subject": "Larsen & Toubro Limited has informed the Exchange about Copy of Newspaper Publication",
+    "body": "",
+    "attachment_url": "https://nsearchives.nseindia.in/corporate/PAM_23122026154601_NewspaperAdvt231226.pdf",
+    "raw_category": "Copy of Newspaper Publication",
+    "source": "nse"
+   },
+   "category": "unclassified",
+   "tier": "routine",
+   "summary": null,
+   "results": null,
+   "profile": null
+  },
   {
    "announcement": {
     "id": "4c26cd4fa12f77cbd4e6a6d8b43862227ab693ec",

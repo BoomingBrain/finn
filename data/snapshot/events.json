@@ -1,6 +1,57 @@
 {
- "as_of": "2026-12-23T13:26:16.216900+05:30",
+ "as_of": "2026-12-23T17:08:20.198828+05:30",
  "events": [
+  {
+   "id": "b402111f95e7536e48fb3a8b5032f822909a897b",
+   "symbol": "KPITTECH",
+   "company": "KPIT Technologies Limited",
+   "category": "unclassified",
+   "tier": "routine",
+   "first_at": "2026-12-23T16:54:38+05:30",
+   "last_at": "2026-12-23T16:54:38+05:30",
+   "headline": "The Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015",
+   "summary": null,
+   "results": null,
+   "profile": null,
+   "documents": [
+    {
+     "title": "The Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015",
+     "url": "https://nsearchives.nseindia.in/corporate/KPITTECH_23122026165332_TWCDecember312026signed.pdf",
+     "filed_at": "2026-12-23T16:54:38+05:30"
+    }
+   ],
+   "price_change_pct": null,
+   "volume_multiple": null,
+   "price_date": null
+  },
+  {
+   "id": "acc4e946d3d3b6ec2465eb9ff891965bb5195a24",
+   "symbol": "LT",
+   "company": "Larsen & Toubro Limited",
+   "category": "unclassified",
+   "tier": "routine",
+   "first_at": "2026-12-23T15:46:50+05:30",
+   "last_at": "2026-12-23T15:50:28+05:30",
+   "headline": "Copy of Newspaper Publication",
+   "summary": null,
+   "results": null,
+   "profile": null,
+   "documents": [
+    {
+     "title": "Copy of Newspaper Publication",
+     "url": "https://nsearchives.nseindia.in/corporate/PAM_23122026154601_NewspaperAdvt231226.pdf",
+     "filed_at": "2026-12-23T15:46:50+05:30"
+    },
+    {
+     "title": "The Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015",
+     "url": "https://nsearchives.nseindia.in/corporate/PAM_23122026154915_FixedClosedPeriodDec26.pdf",
+     "filed_at": "2026-12-23T15:50:28+05:30"
+    }
+   ],
+   "price_change_pct": null,
+   "volume_multiple": null,
+   "price_date": null
+  },
   {
    "id": "4c26cd4fa12f77cbd4e6a6d8b43862227ab693ec",
    "symbol": "INFY",
@@ -20,9 +71,9 @@
      "filed_at": "2026-12-23T10:09:10+05:30"
     }
    ],
-   "price_change_pct": null,
-   "volume_multiple": null,
-   "price_date": null
+   "price_change_pct": -1.1,
+   "volume_multiple": 0.4,
+   "price_date": "2026-12-23"
   },
   {
    "id": "583350fe6477f9bd62ddf3d80f986495ef950a11",
@@ -43,9 +94,9 @@
      "filed_at": "2026-12-22T21:35:01+05:30"
     }
    ],
-   "price_change_pct": null,
-   "volume_multiple": null,
-   "price_date": null
+   "price_change_pct": 0.0,
+   "volume_multiple": 0.4,
+   "price_date": "2026-12-23"
   },
   {
    "id": "e4d145a95d084647448bcd0d3fcfc9409bcda465",
@@ -117,9 +168,9 @@
      "filed_at": "2026-12-21T19:11:23+05:30"
     }
    ],
-   "price_change_pct": null,
-   "volume_multiple": null,
-   "price_date": null
+   "price_change_pct": -0.9,
+   "volume_multiple": 1.0,
+   "price_date": "2026-12-22"
   },
   {
    "id": "c0a818af492790527bbb7c2b7f99fb42250d1f5c",
@@ -140,9 +191,9 @@
      "filed_at": "2026-12-21T19:08:48+05:30"
     }
    ],
-   "price_change_pct": null,
-   "volume_multiple": null,
-   "price_date": null
+   "price_change_pct": -0.9,
+   "volume_multiple": 1.0,
+   "price_date": "2026-12-22"
   },
   {
    "id": "1a35c2dcc53d29772d9ef903c463c2765fca5e20",
