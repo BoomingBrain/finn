@@ -1,6 +1,29 @@
 {
- "as_of": "2026-12-23T01:31:23.547011+05:30",
+ "as_of": "2026-12-23T13:26:16.216900+05:30",
  "events": [
+  {
+   "id": "4c26cd4fa12f77cbd4e6a6d8b43862227ab693ec",
+   "symbol": "INFY",
+   "company": "Infosys Limited",
+   "category": "unclassified",
+   "tier": "routine",
+   "first_at": "2026-12-23T10:09:10+05:30",
+   "last_at": "2026-12-23T10:09:10+05:30",
+   "headline": "General Updates",
+   "summary": null,
+   "results": null,
+   "profile": null,
+   "documents": [
+    {
+     "title": "General Updates",
+     "url": "https://nsearchives.nseindia.in/corporate/Infosys_23122026100625_Reg30Disclosure_Optimum_V4.pdf",
+     "filed_at": "2026-12-23T10:09:10+05:30"
+    }
+   ],
+   "price_change_pct": null,
+   "volume_multiple": null,
+   "price_date": null
+  },
   {
    "id": "583350fe6477f9bd62ddf3d80f986495ef950a11",
    "symbol": "RELIANCE",
@@ -71,9 +94,9 @@
      "filed_at": "2026-12-22T11:33:59+05:30"
     }
    ],
-   "price_change_pct": null,
-   "volume_multiple": null,
-   "price_date": null
+   "price_change_pct": -1.3,
+   "volume_multiple": 1.2,
+   "price_date": "2026-12-22"
   },
   {
    "id": "af475a7e4218372f484e67dfd4c5fc386212da57",
