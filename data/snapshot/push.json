@@ -1,6 +1,24 @@
 {
- "as_of": "2026-12-24T13:26:24.016836+05:30",
+ "as_of": "2026-12-24T17:11:34.215715+05:30",
  "announcements": [
+  {
+   "announcement": {
+    "id": "fed8767e61a7fb3b38d27b5185ed96e4cb3b8387",
+    "symbol": "ASIANPAINT",
+    "company": "Asian Paints Limited",
+    "filed_at": "2026-12-24T16:09:24+05:30",
+    "subject": "This is to inform that SEBI vide its Circular dated 30th January 2026, has decided to open a special window for a period of one year from 5th February 2026 to 4th February 2027 to facilitate transfer and dematerialisation of physical shares of the Company. Pursuant to the said Circular, please find attached copies of notice given to the investors of the Company.",
+    "body": "",
+    "attachment_url": "https://nsearchives.nseindia.in/corporate/ASIANPAINT_24122026160748_SEIntimationSigned.pdf",
+    "raw_category": "Copy of Newspaper Publication",
+    "source": "nse"
+   },
+   "category": "unclassified",
+   "tier": "routine",
+   "summary": null,
+   "results": null,
+   "profile": null
+  },
   {
    "announcement": {
     "id": "9ea099bdedb4f1a5280eb1ee7e0fde5e67b35992",

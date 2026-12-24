@@ -1,6 +1,29 @@
 {
- "as_of": "2026-12-24T13:26:24.016836+05:30",
+ "as_of": "2026-12-24T17:11:34.215715+05:30",
  "events": [
+  {
+   "id": "fed8767e61a7fb3b38d27b5185ed96e4cb3b8387",
+   "symbol": "ASIANPAINT",
+   "company": "Asian Paints Limited",
+   "category": "unclassified",
+   "tier": "routine",
+   "first_at": "2026-12-24T16:09:24+05:30",
+   "last_at": "2026-12-24T16:09:24+05:30",
+   "headline": "This is to inform that SEBI vide its Circular dated 30th January 2026, has decided to open a special window for a period of one year from 5th February 2026 to 4th February 2027 to facilitate transfer and dematerialisation of physical shares of the Company. Pursuant to the said Circular, please find attached copies of notice given to the investors of the Company",
+   "summary": null,
+   "results": null,
+   "profile": null,
+   "documents": [
+    {
+     "title": "This is to inform that SEBI vide its Circular dated 30th January 2026, has decided to open a special window for a period of one year from 5th February 2026 to 4th February 2027 to facilitate transfer and dematerialisation of physical shares of the Company. Pursuant to the said Circular, please find attached copies of notice given to the investors of the Company",
+     "url": "https://nsearchives.nseindia.in/corporate/ASIANPAINT_24122026160748_SEIntimationSigned.pdf",
+     "filed_at": "2026-12-24T16:09:24+05:30"
+    }
+   ],
+   "price_change_pct": null,
+   "volume_multiple": null,
+   "price_date": null
+  },
   {
    "id": "9ea099bdedb4f1a5280eb1ee7e0fde5e67b35992",
    "symbol": "HDFCBANK",
@@ -20,9 +43,9 @@
      "filed_at": "2026-12-24T12:43:55+05:30"
     }
    ],
-   "price_change_pct": null,
-   "volume_multiple": null,
-   "price_date": null
+   "price_change_pct": -0.6,
+   "volume_multiple": 0.6,
+   "price_date": "2026-12-24"
   },
   {
    "id": "594c8b703365accfad368a989ad1e14fd425e2c1",
@@ -43,9 +66,9 @@
      "filed_at": "2026-12-23T20:40:47+05:30"
     }
    ],
-   "price_change_pct": null,
-   "volume_multiple": null,
-   "price_date": null
+   "price_change_pct": -0.5,
+   "volume_multiple": 0.6,
+   "price_date": "2026-12-24"
   },
   {
    "id": "e1f915a258b90ad747e7174cedc55fa273a41d67",
@@ -66,9 +89,9 @@
      "filed_at": "2026-12-23T19:04:44+05:30"
     }
    ],
-   "price_change_pct": null,
-   "volume_multiple": null,
-   "price_date": null
+   "price_change_pct": -1.4,
+   "volume_multiple": 0.3,
+   "price_date": "2026-12-24"
   },
   {
    "id": "fe672720db56955d7b073e3a13c158f349d9605e",
@@ -89,9 +112,9 @@
      "filed_at": "2026-12-23T17:45:26+05:30"
     }
    ],
-   "price_change_pct": null,
-   "volume_multiple": null,
-   "price_date": null
+   "price_change_pct": -1.0,
+   "volume_multiple": 0.7,
+   "price_date": "2026-12-24"
   },
   {
    "id": "b402111f95e7536e48fb3a8b5032f822909a897b",
@@ -112,9 +135,9 @@
      "filed_at": "2026-12-23T16:54:38+05:30"
     }
    ],
-   "price_change_pct": null,
-   "volume_multiple": null,
-   "price_date": null
+   "price_change_pct": -0.9,
+   "volume_multiple": 0.5,
+   "price_date": "2026-12-24"
   },
   {
    "id": "acc4e946d3d3b6ec2465eb9ff891965bb5195a24",
@@ -140,9 +163,9 @@
      "filed_at": "2026-12-23T15:50:28+05:30"
     }
    ],
-   "price_change_pct": null,
-   "volume_multiple": null,
-   "price_date": null
+   "price_change_pct": -1.5,
+   "volume_multiple": 0.6,
+   "price_date": "2026-12-24"
   },
   {
    "id": "4c26cd4fa12f77cbd4e6a6d8b43862227ab693ec",
