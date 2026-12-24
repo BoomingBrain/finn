@@ -1,6 +1,29 @@
 {
- "as_of": "2026-12-24T01:12:12.245319+05:30",
+ "as_of": "2026-12-24T13:26:24.016836+05:30",
  "events": [
+  {
+   "id": "9ea099bdedb4f1a5280eb1ee7e0fde5e67b35992",
+   "symbol": "HDFCBANK",
+   "company": "HDFC Bank Limited",
+   "category": "unclassified",
+   "tier": "routine",
+   "first_at": "2026-12-24T12:43:55+05:30",
+   "last_at": "2026-12-24T12:43:55+05:30",
+   "headline": "Allotment of 242242 Shares",
+   "summary": null,
+   "results": null,
+   "profile": null,
+   "documents": [
+    {
+     "title": "Allotment of 242242 Shares",
+     "url": "https://nsearchives.nseindia.in/corporate/HDFCBANK_24122026124024_SELetterESOP24122026.pdf",
+     "filed_at": "2026-12-24T12:43:55+05:30"
+    }
+   ],
+   "price_change_pct": null,
+   "volume_multiple": null,
+   "price_date": null
+  },
   {
    "id": "594c8b703365accfad368a989ad1e14fd425e2c1",
    "symbol": "RELIANCE",
@@ -140,9 +163,9 @@
      "filed_at": "2026-12-23T10:09:10+05:30"
     }
    ],
-   "price_change_pct": null,
-   "volume_multiple": null,
-   "price_date": null
+   "price_change_pct": -1.1,
+   "volume_multiple": 0.4,
+   "price_date": "2026-12-23"
   },
   {
    "id": "583350fe6477f9bd62ddf3d80f986495ef950a11",
@@ -163,9 +186,9 @@
      "filed_at": "2026-12-22T21:35:01+05:30"
     }
    ],
-   "price_change_pct": null,
-   "volume_multiple": null,
-   "price_date": null
+   "price_change_pct": 0.0,
+   "volume_multiple": 0.4,
+   "price_date": "2026-12-23"
   },
   {
    "id": "e4d145a95d084647448bcd0d3fcfc9409bcda465",
