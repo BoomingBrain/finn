@@ -1,6 +1,78 @@
 {
- "as_of": "2026-12-24T17:11:34.215715+05:30",
+ "as_of": "2026-12-25T00:25:41.371926+05:30",
  "announcements": [
+  {
+   "announcement": {
+    "id": "99f9701a99973b73b4b2a2db6d7c6f66d9648cd0",
+    "symbol": "BHARTIARTL",
+    "company": "Bharti Airtel Limited",
+    "filed_at": "2026-12-24T22:57:39+05:30",
+    "subject": "Bharti Airtel Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015",
+    "body": "",
+    "attachment_url": "https://nsearchives.nseindia.in/corporate/BHARTIARTL_24122026225619_Intimation.pdf",
+    "raw_category": "Trading Window",
+    "source": "nse"
+   },
+   "category": "unclassified",
+   "tier": "routine",
+   "summary": null,
+   "results": null,
+   "profile": null
+  },
+  {
+   "announcement": {
+    "id": "1274df641d8ce3363a7025dd27e271e8f1f5d328",
+    "symbol": "PERSISTENT",
+    "company": "Persistent Systems Limited",
+    "filed_at": "2026-12-24T22:22:46+05:30",
+    "subject": "Persistent Systems Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015",
+    "body": "",
+    "attachment_url": "https://nsearchives.nseindia.in/corporate/PERSISTENTUSER1_24122026222224_PSLIntimationofclosureoftradingwindowsigned.pdf",
+    "raw_category": "Trading Window",
+    "source": "nse"
+   },
+   "category": "unclassified",
+   "tier": "routine",
+   "summary": null,
+   "results": null,
+   "profile": null
+  },
+  {
+   "announcement": {
+    "id": "dec94d6e3e1229f854dc78e91efd3fa810f2950b",
+    "symbol": "INFY",
+    "company": "Infosys Limited",
+    "filed_at": "2026-12-24T20:59:19+05:30",
+    "subject": "Infosys Limited has informed the Exchange about stepdown majority owned subsidiary Stater Belgium N.V./S.A. has entered into a joint venture agreement with HypoPass CV.",
+    "body": "",
+    "attachment_url": "https://nsearchives.nseindia.in/corporate/Infosys_24122026205900_SE_Intimation_24122026_Hypopass.pdf",
+    "raw_category": "General Updates",
+    "source": "nse"
+   },
+   "category": "M&A",
+   "tier": "critical",
+   "summary": "Infosys' stepdown subsidiary Stater Belgium entered a JV with Belgian co-op HypoPass CV, investing EUR 25,000 for 10% shareholding to…",
+   "results": null,
+   "profile": null
+  },
+  {
+   "announcement": {
+    "id": "920127958d24f0b1a1291b74c45956b286cf96a4",
+    "symbol": "DMART",
+    "company": "Avenue Supermarts Limited",
+    "filed_at": "2026-12-24T18:03:41+05:30",
+    "subject": "Avenue Supermarts Limited has informed the Exchange regarding Store Opening",
+    "body": "",
+    "attachment_url": "https://nsearchives.nseindia.in/corporate/DMART_24122026180254_ASLInitmationStoreOpening24122026.pdf",
+    "raw_category": "Updates",
+    "source": "nse"
+   },
+   "category": "press_release",
+   "tier": "notable",
+   "summary": "Avenue Supermarts opened a new store at Hatkesh, Mira Road, Thane (Maharashtra), taking its total store count to 525.",
+   "results": null,
+   "profile": null
+  },
   {
    "announcement": {
     "id": "fed8767e61a7fb3b38d27b5185ed96e4cb3b8387",

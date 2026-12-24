@@ -1,6 +1,103 @@
 {
- "as_of": "2026-12-24T17:11:34.215715+05:30",
+ "as_of": "2026-12-25T00:25:41.371926+05:30",
  "events": [
+  {
+   "id": "99f9701a99973b73b4b2a2db6d7c6f66d9648cd0",
+   "symbol": "BHARTIARTL",
+   "company": "Bharti Airtel Limited",
+   "category": "unclassified",
+   "tier": "routine",
+   "first_at": "2026-12-24T22:57:39+05:30",
+   "last_at": "2026-12-24T22:57:39+05:30",
+   "headline": "The Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015",
+   "summary": null,
+   "results": null,
+   "profile": null,
+   "documents": [
+    {
+     "title": "The Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015",
+     "url": "https://nsearchives.nseindia.in/corporate/BHARTIARTL_24122026225619_Intimation.pdf",
+     "filed_at": "2026-12-24T22:57:39+05:30"
+    }
+   ],
+   "price_change_pct": null,
+   "volume_multiple": null,
+   "price_date": null
+  },
+  {
+   "id": "1274df641d8ce3363a7025dd27e271e8f1f5d328",
+   "symbol": "PERSISTENT",
+   "company": "Persistent Systems Limited",
+   "category": "unclassified",
+   "tier": "routine",
+   "first_at": "2026-12-24T22:22:46+05:30",
+   "last_at": "2026-12-24T22:22:46+05:30",
+   "headline": "The Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015",
+   "summary": null,
+   "results": null,
+   "profile": null,
+   "documents": [
+    {
+     "title": "The Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015",
+     "url": "https://nsearchives.nseindia.in/corporate/PERSISTENTUSER1_24122026222224_PSLIntimationofclosureoftradingwindowsigned.pdf",
+     "filed_at": "2026-12-24T22:22:46+05:30"
+    }
+   ],
+   "price_change_pct": null,
+   "volume_multiple": null,
+   "price_date": null
+  },
+  {
+   "id": "dec94d6e3e1229f854dc78e91efd3fa810f2950b",
+   "symbol": "INFY",
+   "company": "Infosys Limited",
+   "category": "M&A",
+   "tier": "critical",
+   "first_at": "2026-12-24T20:59:19+05:30",
+   "last_at": "2026-12-24T20:59:19+05:30",
+   "headline": "Stepdown majority owned subsidiary Stater Belgium N.V./S.A. has entered into a joint venture agreement with HypoPass CV",
+   "summary": "Infosys' stepdown subsidiary Stater Belgium entered a JV with Belgian co-op HypoPass CV, investing EUR 25,000 for 10% shareholding to…",
+   "results": null,
+   "profile": null,
+   "documents": [
+    {
+     "title": "Stepdown majority owned subsidiary Stater Belgium N.V./S.A. has entered into a joint venture agreement with HypoPass CV",
+     "url": "https://nsearchives.nseindia.in/corporate/Infosys_24122026205900_SE_Intimation_24122026_Hypopass.pdf",
+     "filed_at": "2026-12-24T20:59:19+05:30"
+    }
+   ],
+   "price_change_pct": null,
+   "volume_multiple": null,
+   "price_date": null
+  },
+  {
+   "id": "fe672720db56955d7b073e3a13c158f349d9605e",
+   "symbol": "DMART",
+   "company": "Avenue Supermarts Limited",
+   "category": "press_release",
+   "tier": "notable",
+   "first_at": "2026-12-23T17:45:26+05:30",
+   "last_at": "2026-12-24T18:03:41+05:30",
+   "headline": "Store Opening",
+   "summary": "Avenue Supermarts opened a new store in Arcot, Ranipet, Tamil Nadu, taking its total store count to 524.",
+   "results": null,
+   "profile": null,
+   "documents": [
+    {
+     "title": "Store Opening",
+     "url": "https://nsearchives.nseindia.in/corporate/DMART_23122026174426_ASLInitmationStoreOpening23122026.pdf",
+     "filed_at": "2026-12-23T17:45:26+05:30"
+    },
+    {
+     "title": "Store Opening",
+     "url": "https://nsearchives.nseindia.in/corporate/DMART_24122026180254_ASLInitmationStoreOpening24122026.pdf",
+     "filed_at": "2026-12-24T18:03:41+05:30"
+    }
+   ],
+   "price_change_pct": null,
+   "volume_multiple": null,
+   "price_date": null
+  },
   {
    "id": "fed8767e61a7fb3b38d27b5185ed96e4cb3b8387",
    "symbol": "ASIANPAINT",
@@ -43,9 +140,9 @@
      "filed_at": "2026-12-24T12:43:55+05:30"
     }
    ],
-   "price_change_pct": -0.6,
-   "volume_multiple": 0.6,
-   "price_date": "2026-12-24"
+   "price_change_pct": null,
+   "volume_multiple": null,
+   "price_date": null
   },
   {
    "id": "594c8b703365accfad368a989ad1e14fd425e2c1",
@@ -66,9 +163,9 @@
      "filed_at": "2026-12-23T20:40:47+05:30"
     }
    ],
-   "price_change_pct": -0.5,
-   "volume_multiple": 0.6,
-   "price_date": "2026-12-24"
+   "price_change_pct": null,
+   "volume_multiple": null,
+   "price_date": null
   },
   {
    "id": "e1f915a258b90ad747e7174cedc55fa273a41d67",
@@ -89,32 +186,9 @@
      "filed_at": "2026-12-23T19:04:44+05:30"
     }
    ],
-   "price_change_pct": -1.4,
-   "volume_multiple": 0.3,
-   "price_date": "2026-12-24"
-  },
-  {
-   "id": "fe672720db56955d7b073e3a13c158f349d9605e",
-   "symbol": "DMART",
-   "company": "Avenue Supermarts Limited",
-   "category": "press_release",
-   "tier": "notable",
-   "first_at": "2026-12-23T17:45:26+05:30",
-   "last_at": "2026-12-23T17:45:26+05:30",
-   "headline": "Store Opening",
-   "summary": "Avenue Supermarts opened a new store in Arcot, Ranipet, Tamil Nadu, taking its total store count to 524.",
-   "results": null,
-   "profile": null,
-   "documents": [
-    {
-     "title": "Store Opening",
-     "url": "https://nsearchives.nseindia.in/corporate/DMART_23122026174426_ASLInitmationStoreOpening23122026.pdf",
-     "filed_at": "2026-12-23T17:45:26+05:30"
-    }
-   ],
-   "price_change_pct": -1.0,
-   "volume_multiple": 0.7,
-   "price_date": "2026-12-24"
+   "price_change_pct": null,
+   "volume_multiple": null,
+   "price_date": null
   },
   {
    "id": "b402111f95e7536e48fb3a8b5032f822909a897b",
@@ -135,9 +209,9 @@
      "filed_at": "2026-12-23T16:54:38+05:30"
     }
    ],
-   "price_change_pct": -0.9,
-   "volume_multiple": 0.5,
-   "price_date": "2026-12-24"
+   "price_change_pct": null,
+   "volume_multiple": null,
+   "price_date": null
   },
   {
    "id": "acc4e946d3d3b6ec2465eb9ff891965bb5195a24",
@@ -163,9 +237,9 @@
      "filed_at": "2026-12-23T15:50:28+05:30"
     }
    ],
-   "price_change_pct": -1.5,
-   "volume_multiple": 0.6,
-   "price_date": "2026-12-24"
+   "price_change_pct": null,
+   "volume_multiple": null,
+   "price_date": null
   },
   {
    "id": "4c26cd4fa12f77cbd4e6a6d8b43862227ab693ec",
