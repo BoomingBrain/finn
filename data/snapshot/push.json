@@ -1,6 +1,24 @@
 {
- "as_of": "2026-12-25T13:42:01.749916+05:30",
+ "as_of": "2026-12-25T17:08:28.762407+05:30",
  "announcements": [
+  {
+   "announcement": {
+    "id": "13d19ccee7acc00d29ccd8d54b5874ebc1fc128e",
+    "symbol": "ASIANPAINT",
+    "company": "Asian Paints Limited",
+    "filed_at": "2026-12-25T15:22:13+05:30",
+    "subject": "An Order passed under Sections 73 and 122 of both, the Central Goods and Services Tax Act, 2017, Integrated Goods and Services Tax Act, 2017 and the corresponding provisions of the Punjab Goods and Services Tax Act, 2017 ( Acts ) for FY 2022-23 confirming demand of tax amounting to Rs. 4,79,19,948/- alongwith applicable interest and penalty of Rs. 47,91,995/-",
+    "body": "",
+    "attachment_url": "https://nsearchives.nseindia.in/corporate/ASIANPAINT_25122026152138_Reg30IntimationPenaltyOrderSigned.pdf",
+    "raw_category": "Action(s) taken or orders passed",
+    "source": "nse"
+   },
+   "category": "litigation",
+   "tier": "critical",
+   "summary": "GST order dated 24 Dec 2026 confirms tax demand of Rs. 4.79 crore plus Rs. 47.92 lakh interest/penalty for FY 2022-23, primarily due to…",
+   "results": null,
+   "profile": null
+  },
   {
    "announcement": {
     "id": "99f9701a99973b73b4b2a2db6d7c6f66d9648cd0",

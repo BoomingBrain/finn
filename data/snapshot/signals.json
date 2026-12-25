@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-25T13:42:01.749916+05:30",
+ "as_of": "2026-12-25T17:08:28.762407+05:30",
  "names": {
   "RELIANCE": "Reliance Industries",
   "HDFCBANK": "HDFC Bank",
@@ -3643,12 +3643,6 @@
   ],
   "DMART": [
    {
-    "date": "2026-09-25",
-    "close": 3834.199951171875,
-    "change_pct": 1.23,
-    "volume_multiple": 0.7
-   },
-   {
     "date": "2026-09-28",
     "close": 3803.5,
     "change_pct": -0.8,
@@ -4001,6 +3995,12 @@
     "close": 3466.0,
     "change_pct": 0.2,
     "volume_multiple": 0.46
+   },
+   {
+    "date": "2026-12-24",
+    "close": 3430.0,
+    "change_pct": -1.04,
+    "volume_multiple": 0.68
    }
   ],
   "POLYCAB": [
@@ -5815,12 +5815,6 @@
   ],
   "DEEPAKNTR": [
    {
-    "date": "2026-09-25",
-    "close": 1587.0999755859375,
-    "change_pct": -0.86,
-    "volume_multiple": 0.24
-   },
-   {
     "date": "2026-09-28",
     "close": 1550.800048828125,
     "change_pct": -2.29,
@@ -6173,15 +6167,15 @@
     "close": 1604.699951171875,
     "change_pct": 1.45,
     "volume_multiple": 0.7
+   },
+   {
+    "date": "2026-12-24",
+    "close": 1570.0999755859375,
+    "change_pct": -2.16,
+    "volume_multiple": 0.65
    }
   ],
   "KPITTECH": [
-   {
-    "date": "2026-09-25",
-    "close": 519.4000244140625,
-    "change_pct": 0.49,
-    "volume_multiple": 0.72
-   },
    {
     "date": "2026-09-28",
     "close": 509.0,
@@ -6535,6 +6529,12 @@
     "close": 552.7999877929688,
     "change_pct": -1.13,
     "volume_multiple": 0.34
+   },
+   {
+    "date": "2026-12-24",
+    "close": 548.0,
+    "change_pct": -0.87,
+    "volume_multiple": 0.49
    }
   ]
  }
