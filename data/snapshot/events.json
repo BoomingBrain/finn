@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-25T17:08:28.762407+05:30",
+ "as_of": "2026-12-26T00:19:57.857268+05:30",
  "events": [
   {
    "id": "13d19ccee7acc00d29ccd8d54b5874ebc1fc128e",
@@ -7664,103 +7664,6 @@
    ],
    "price_change_pct": -1.1,
    "volume_multiple": 1.3,
-   "price_date": "2026-10-27"
-  },
-  {
-   "id": "bd24e3d3149ab25817f0190a9990da17e4c4aa09",
-   "symbol": "PERSISTENT",
-   "company": "Persistent Systems Limited",
-   "category": "fund_raise",
-   "tier": "critical",
-   "first_at": "2026-10-26T19:30:09+05:30",
-   "last_at": "2026-10-26T23:25:38+05:30",
-   "headline": "Outcome of Committee Meeting held on October 26, 2026",
-   "summary": "Special Committee approved closure of QIP issue, allotment of 7,683,981 equity shares at INR 5,550 each (3.66% discount to floor price of…",
-   "results": null,
-   "profile": null,
-   "documents": [
-    {
-     "title": "Outcome of Committee Meeting held on October 26, 2026",
-     "url": "https://nsearchives.nseindia.com/corporate/PERSISTENTUSER1_26102026192958_PersistentSEOutcomeQIPissueclosingOct262026signed.pdf",
-     "filed_at": "2026-10-26T19:30:09+05:30"
-    },
-    {
-     "title": "Allotment of 7683981 securities pursuant to Qualified Institution Placement at its meeting held on October 26, 2026",
-     "url": "https://nsearchives.nseindia.com/corporate/PERSISTENTUSER1_26102026232529_PersistentSEOutcomeAllotmentofsharesOct262026IIFLSigned.pdf",
-     "filed_at": "2026-10-26T23:25:38+05:30"
-    }
-   ],
-   "price_change_pct": -0.3,
-   "volume_multiple": 1.3,
-   "price_date": "2026-10-27"
-  },
-  {
-   "id": "e50bb6d079b4279f7950b06d2d1088efebe8950a",
-   "symbol": "PERSISTENT",
-   "company": "Persistent Systems Limited",
-   "category": "postal_ballot",
-   "tier": "routine",
-   "first_at": "2026-10-26T23:21:37+05:30",
-   "last_at": "2026-10-26T23:21:37+05:30",
-   "headline": "Outcome of Committee Meeting held on October 26, 2026",
-   "summary": null,
-   "results": null,
-   "profile": null,
-   "documents": [
-    {
-     "title": "Outcome of Committee Meeting held on October 26, 2026",
-     "url": "https://nsearchives.nseindia.com/corporate/PERSISTENTUSER1_26102026232129_PersistentSEOutcomeAllotmentofsharesOct262026IIFLSigned.pdf",
-     "filed_at": "2026-10-26T23:21:37+05:30"
-    }
-   ],
-   "price_change_pct": -0.3,
-   "volume_multiple": 1.3,
-   "price_date": "2026-10-27"
-  },
-  {
-   "id": "dc75cd5c2871336362c7d50fe05da61b19954bd6",
-   "symbol": "BAJFINANCE",
-   "company": "Bajaj Finance Limited",
-   "category": "investor_meetings",
-   "tier": "routine",
-   "first_at": "2026-10-26T19:26:31+05:30",
-   "last_at": "2026-10-26T19:26:31+05:30",
-   "headline": "Schedule of meet",
-   "summary": null,
-   "results": null,
-   "profile": null,
-   "documents": [
-    {
-     "title": "Schedule of meet",
-     "url": "https://nsearchives.nseindia.com/corporate/BAJFINANCE_26102026192457_BSENSE_Intimation_Investor_meet.pdf",
-     "filed_at": "2026-10-26T19:26:31+05:30"
-    }
-   ],
-   "price_change_pct": -0.7,
-   "volume_multiple": 0.8,
-   "price_date": "2026-10-27"
-  },
-  {
-   "id": "5c344172a52fbd869fb2ba66f4436b78305ed89b",
-   "symbol": "BHARTIARTL",
-   "company": "Bharti Airtel Limited",
-   "category": "unclassified",
-   "tier": "routine",
-   "first_at": "2026-10-26T19:01:02+05:30",
-   "last_at": "2026-10-26T19:01:02+05:30",
-   "headline": "Certificate under Regulation 74(5) of SEBI (Depositories and Participants) Regulations, 2018 for the period from July 01, 2026 to September 30, 2026",
-   "summary": null,
-   "results": null,
-   "profile": null,
-   "documents": [
-    {
-     "title": "Certificate under Regulation 74(5) of SEBI (Depositories and Participants) Regulations, 2018 for the period from July 01, 2026 to September 30, 2026",
-     "url": "https://nsearchives.nseindia.com/corporate/BHARTIARTL_26102026190028_BhartiAirtelReg74_5_disclosure.pdf",
-     "filed_at": "2026-10-26T19:01:02+05:30"
-    }
-   ],
-   "price_change_pct": 3.2,
-   "volume_multiple": 1.6,
    "price_date": "2026-10-27"
   }
  ]
