@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-25T01:10:01.724282+05:30",
+ "as_of": "2026-12-25T13:42:01.749916+05:30",
  "announcements": [
   {
    "announcement": {
@@ -7386,24 +7386,6 @@
    "category": "unclassified",
    "tier": "routine",
    "summary": null,
-   "results": null,
-   "profile": null
-  },
-  {
-   "announcement": {
-    "id": "6f3deb1c3c25e6486cc82f9b025b5352598e4aff",
-    "symbol": "SUNPHARMA",
-    "company": "Sun Pharmaceutical Industries Limited",
-    "filed_at": "2026-10-26T12:30:34+05:30",
-    "subject": "Sun Pharmaceutical Industries Limited has informed the Exchange regarding allotment of 781600 securities pursuant to Non Convertible Securities at its meeting held on October 26, 2026",
-    "body": "",
-    "attachment_url": "https://nsearchives.nseindia.com/corporate/SUNSEC_26102026122925_SE_Intimation_of_allotment_of_NCDs_26_Oct_2026.pdf",
-    "raw_category": "Allotment of Securities",
-    "source": "nse"
-   },
-   "category": "fund_raise",
-   "tier": "notable",
-   "summary": "Sun Pharma allotted 781,600 unsecured NCDs with aggregate face value of INR 7,816 crore (Series A: 200,300 debentures at 8.05% p.a.…",
    "results": null,
    "profile": null
   }

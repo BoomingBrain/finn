@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-25T01:10:01.724282+05:30",
+ "as_of": "2026-12-25T13:42:01.749916+05:30",
  "events": [
   {
    "id": "99f9701a99973b73b4b2a2db6d7c6f66d9648cd0",
@@ -140,9 +140,9 @@
      "filed_at": "2026-12-24T12:43:55+05:30"
     }
    ],
-   "price_change_pct": null,
-   "volume_multiple": null,
-   "price_date": null
+   "price_change_pct": -0.6,
+   "volume_multiple": 0.6,
+   "price_date": "2026-12-24"
   },
   {
    "id": "594c8b703365accfad368a989ad1e14fd425e2c1",
@@ -163,9 +163,9 @@
      "filed_at": "2026-12-23T20:40:47+05:30"
     }
    ],
-   "price_change_pct": null,
-   "volume_multiple": null,
-   "price_date": null
+   "price_change_pct": -0.5,
+   "volume_multiple": 0.6,
+   "price_date": "2026-12-24"
   },
   {
    "id": "e1f915a258b90ad747e7174cedc55fa273a41d67",
@@ -186,9 +186,9 @@
      "filed_at": "2026-12-23T19:04:44+05:30"
     }
    ],
-   "price_change_pct": null,
-   "volume_multiple": null,
-   "price_date": null
+   "price_change_pct": -1.4,
+   "volume_multiple": 0.3,
+   "price_date": "2026-12-24"
   },
   {
    "id": "b402111f95e7536e48fb3a8b5032f822909a897b",
@@ -237,9 +237,9 @@
      "filed_at": "2026-12-23T15:50:28+05:30"
     }
    ],
-   "price_change_pct": null,
-   "volume_multiple": null,
-   "price_date": null
+   "price_change_pct": -1.5,
+   "volume_multiple": 0.6,
+   "price_date": "2026-12-24"
   },
   {
    "id": "4c26cd4fa12f77cbd4e6a6d8b43862227ab693ec",
@@ -7739,29 +7739,6 @@
    "price_change_pct": 3.2,
    "volume_multiple": 1.6,
    "price_date": "2026-10-27"
-  },
-  {
-   "id": "6f3deb1c3c25e6486cc82f9b025b5352598e4aff",
-   "symbol": "SUNPHARMA",
-   "company": "Sun Pharmaceutical Industries Limited",
-   "category": "fund_raise",
-   "tier": "notable",
-   "first_at": "2026-10-26T12:30:34+05:30",
-   "last_at": "2026-10-26T12:30:34+05:30",
-   "headline": "Allotment of 781600 securities pursuant to Non Convertible Securities at its meeting held on October 26, 2026",
-   "summary": "Sun Pharma allotted 781,600 unsecured NCDs with aggregate face value of INR 7,816 crore (Series A: 200,300 debentures at 8.05% p.a.…",
-   "results": null,
-   "profile": null,
-   "documents": [
-    {
-     "title": "Allotment of 781600 securities pursuant to Non Convertible Securities at its meeting held on October 26, 2026",
-     "url": "https://nsearchives.nseindia.com/corporate/SUNSEC_26102026122925_SE_Intimation_of_allotment_of_NCDs_26_Oct_2026.pdf",
-     "filed_at": "2026-10-26T12:30:34+05:30"
-    }
-   ],
-   "price_change_pct": -0.5,
-   "volume_multiple": 1.0,
-   "price_date": "2026-10-26"
   }
  ]
 }
