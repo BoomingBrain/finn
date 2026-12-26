@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-26T00:57:31.346590+05:30",
+ "as_of": "2026-12-26T19:59:09.872579+05:30",
  "events": [
   {
    "id": "13d19ccee7acc00d29ccd8d54b5874ebc1fc128e",
@@ -6362,32 +6362,27 @@
    "price_date": "2026-11-02"
   },
   {
-   "id": "ff8ff37786072fe4fa748307ea0ec26546c5be1f",
+   "id": "2aa8f1081d3cbf8c2ac606b963d0652faefb85c5",
    "symbol": "INFY",
    "company": "Infosys Limited",
    "category": "press_release",
    "tier": "notable",
-   "first_at": "2026-10-29T15:05:32+05:30",
+   "first_at": "2026-10-30T18:50:50+05:30",
    "last_at": "2026-10-30T18:50:50+05:30",
-   "headline": "Winners of Qorus-Infosys Finacle Banking Innovation Awards 2026 Announced",
-   "summary": "Infosys Finacle and Qorus announced 37 winners across 10 innovation categories from 538 projects submitted by 206 institutions in 68…",
+   "headline": "Infosys Announces Expansion of Pocharam Development Center in Hyderabad",
+   "summary": "Infosys inaugurated a new 1.1 million sq. ft. software development block at its Pocharam campus in Hyderabad, adding 10,000 seats to…",
    "results": null,
    "profile": null,
    "documents": [
-    {
-     "title": "Winners of Qorus-Infosys Finacle Banking Innovation Awards 2026 Announced",
-     "url": "https://nsearchives.nseindia.com/corporate/INFY_29102026150417_PR_29102026.pdf",
-     "filed_at": "2026-10-29T15:05:32+05:30"
-    },
     {
      "title": "Infosys Announces Expansion of Pocharam Development Center in Hyderabad",
      "url": "https://nsearchives.nseindia.com/corporate/INFY_30102026185037_PR_30102026.pdf",
      "filed_at": "2026-10-30T18:50:50+05:30"
     }
    ],
-   "price_change_pct": 2.1,
+   "price_change_pct": -2.0,
    "volume_multiple": 0.8,
-   "price_date": "2026-10-29"
+   "price_date": "2026-11-02"
   },
   {
    "id": "33e91d0abe3d376c3bac24895cad40b9dbbcdacd",
@@ -6922,6 +6917,34 @@
    "price_date": "2026-10-29"
   },
   {
+   "id": "67fecf4b84d1987df0607cea83bbf71975755a6b",
+   "symbol": "INFY",
+   "company": "Infosys Limited",
+   "category": "press_release",
+   "tier": "notable",
+   "first_at": "2026-10-28T17:31:34+05:30",
+   "last_at": "2026-10-29T15:05:32+05:30",
+   "headline": "Canada s UNI Financial Cooperation Advances Branch Modernization with Infosys Finacle Universal Banker",
+   "summary": "Infosys Finacle Universal Banker deployed across all UNI Financial Cooperation branches in Atlantic Canada, enabling unified teller…",
+   "results": null,
+   "profile": null,
+   "documents": [
+    {
+     "title": "Canada s UNI Financial Cooperation Advances Branch Modernization with Infosys Finacle Universal Banker",
+     "url": "https://nsearchives.nseindia.com/corporate/Infosys_28102026173120_PR_28102026.pdf",
+     "filed_at": "2026-10-28T17:31:34+05:30"
+    },
+    {
+     "title": "Winners of Qorus-Infosys Finacle Banking Innovation Awards 2026 Announced",
+     "url": "https://nsearchives.nseindia.com/corporate/INFY_29102026150417_PR_29102026.pdf",
+     "filed_at": "2026-10-29T15:05:32+05:30"
+    }
+   ],
+   "price_change_pct": 2.1,
+   "volume_multiple": 0.8,
+   "price_date": "2026-10-29"
+  },
+  {
    "id": "b573120c4de2b72051103bbd7bee2089c89943f4",
    "symbol": "ASIANPAINT",
    "company": "Asian Paints Limited",
@@ -7087,32 +7110,27 @@
    "price_date": "2026-10-29"
   },
   {
-   "id": "11a84a66e29dee121fdefc6b4064a66f35b7ccc4",
+   "id": "8b2632bd8ddb14a0d9edb273b7274b89681adceb",
    "symbol": "LT",
    "company": "Larsen & Toubro Limited",
    "category": "unclassified",
    "tier": "routine",
-   "first_at": "2026-10-27T13:29:18+05:30",
+   "first_at": "2026-10-28T19:47:25+05:30",
    "last_at": "2026-10-28T19:47:25+05:30",
-   "headline": "Allotment of 21098 securities pursuant to ESOP/ESPS at its meeting held on October 27, 2026",
+   "headline": "Copy of Newspaper Publication",
    "summary": null,
    "results": null,
    "profile": null,
    "documents": [
-    {
-     "title": "Allotment of 21098 securities pursuant to ESOP/ESPS at its meeting held on October 27, 2026",
-     "url": "https://nsearchives.nseindia.com/corporate/PAM_27102026132854_ESOPAllotment27102026.pdf",
-     "filed_at": "2026-10-27T13:29:18+05:30"
-    },
     {
      "title": "Copy of Newspaper Publication",
      "url": "https://nsearchives.nseindia.com/corporate/PAM_28102026194657_NewspaperAdvtSep2026.pdf",
      "filed_at": "2026-10-28T19:47:25+05:30"
     }
    ],
-   "price_change_pct": -0.4,
+   "price_change_pct": 0.9,
    "volume_multiple": 0.8,
-   "price_date": "2026-10-27"
+   "price_date": "2026-10-29"
   },
   {
    "id": "2d7dcfae35cc409d9945ed4e7dcafb101eb531ac",
@@ -7138,12 +7156,12 @@
    "price_date": "2026-10-29"
   },
   {
-   "id": "011425abbd31bc8ad417a093ddbd6f272e59b97e",
+   "id": "495d4df25a8aea4daf5d2ffb58fa2a5452da3d9c",
    "symbol": "POLYCAB",
    "company": "Polycab India Limited",
    "category": "investor_meetings",
    "tier": "routine",
-   "first_at": "2026-10-27T19:04:27+05:30",
+   "first_at": "2026-10-28T17:43:39+05:30",
    "last_at": "2026-10-28T17:43:39+05:30",
    "headline": "Analyst(s)/Investor(s) meet",
    "summary": null,
@@ -7152,18 +7170,13 @@
    "documents": [
     {
      "title": "Analyst(s)/Investor(s) meet",
-     "url": "https://nsearchives.nseindia.com/corporate/POLYCAB_27102026190410_Intimationtostockexchange.pdf",
-     "filed_at": "2026-10-27T19:04:27+05:30"
-    },
-    {
-     "title": "Analyst(s)/Investor(s) meet",
      "url": "https://nsearchives.nseindia.com/corporate/POLYCAB_28102026174326_Intimationtostockexchange.pdf",
      "filed_at": "2026-10-28T17:43:39+05:30"
     }
    ],
-   "price_change_pct": -0.5,
+   "price_change_pct": 0.8,
    "volume_multiple": 0.6,
-   "price_date": "2026-10-28"
+   "price_date": "2026-10-29"
   },
   {
    "id": "44d470db8c209968fe27cb807e8c5de186ec6510",
@@ -7187,34 +7200,6 @@
    "price_change_pct": 2.1,
    "volume_multiple": 0.8,
    "price_date": "2026-10-29"
-  },
-  {
-   "id": "51dcac7edbd121fe3dc2c13abf82b415c7ea0015",
-   "symbol": "INFY",
-   "company": "Infosys Limited",
-   "category": "press_release",
-   "tier": "notable",
-   "first_at": "2026-10-27T16:38:30+05:30",
-   "last_at": "2026-10-28T17:31:34+05:30",
-   "headline": "Infosys Successfully Delivers Syngenta s Global SAP S/4HANA Transformation for Crop Protection Business",
-   "summary": "Infosys and Syngenta successfully implemented CP Core, a unified SAP S/4HANA platform replacing multiple ERPs for over 10,000 employees…",
-   "results": null,
-   "profile": null,
-   "documents": [
-    {
-     "title": "Infosys Successfully Delivers Syngenta s Global SAP S/4HANA Transformation for Crop Protection Business",
-     "url": "https://nsearchives.nseindia.com/corporate/Infosys_27102026163727_PR_27102026.pdf",
-     "filed_at": "2026-10-27T16:38:30+05:30"
-    },
-    {
-     "title": "Canada s UNI Financial Cooperation Advances Branch Modernization with Infosys Finacle Universal Banker",
-     "url": "https://nsearchives.nseindia.com/corporate/Infosys_28102026173120_PR_28102026.pdf",
-     "filed_at": "2026-10-28T17:31:34+05:30"
-    }
-   ],
-   "price_change_pct": -3.4,
-   "volume_multiple": 1.0,
-   "price_date": "2026-10-28"
   },
   {
    "id": "56e335589edb811fa948dab73cbffe1f17501d9a",
@@ -7263,34 +7248,6 @@
    "price_date": "2026-10-28"
   },
   {
-   "id": "8a7ea3c8f0b1ab6677d87d7030b2e7b7dc056136",
-   "symbol": "KPITTECH",
-   "company": "KPIT Technologies Limited",
-   "category": "unclassified",
-   "tier": "routine",
-   "first_at": "2026-10-27T19:45:47+05:30",
-   "last_at": "2026-10-28T13:28:05+05:30",
-   "headline": "The grant of 54,100 Options to the eligible employees covered under the KPIT Technologies Limited - Restricted Stock Unit Plan 2022",
-   "summary": null,
-   "results": null,
-   "profile": null,
-   "documents": [
-    {
-     "title": "The grant of 54,100 Options to the eligible employees covered under the KPIT Technologies Limited - Restricted Stock Unit Plan 2022",
-     "url": "https://nsearchives.nseindia.com/corporate/KPITTECH_27102026194517_NRC_Outcome_October_2026_S.pdf",
-     "filed_at": "2026-10-27T19:45:47+05:30"
-    },
-    {
-     "title": "Issue of Letter of Comfort in favor of KPIT Technologies (UK) Limited, a wholly-owned subsidiary of the Company",
-     "url": "https://nsearchives.nseindia.com/corporate/KPITTECH_28102026132739_1_Outcome.pdf",
-     "filed_at": "2026-10-28T13:28:05+05:30"
-    }
-   ],
-   "price_change_pct": 3.9,
-   "volume_multiple": 3.0,
-   "price_date": "2026-10-28"
-  },
-  {
    "id": "c95a5fca41bb77726f4bf01579772cbd3b860ccf",
    "symbol": "KPITTECH",
    "company": "KPIT Technologies Limited",
@@ -7317,6 +7274,29 @@
     {
      "title": "Appointment of Independent Director, Mr. Anant Talaulicar - Chairman of the Board, on the Board of KPIT Technologies Inc., material subsidiary of the Company w.e.f. October 28, 2026",
      "url": "https://nsearchives.nseindia.com/corporate/KPITTECH_28102026132119_1_Outcome.pdf",
+     "filed_at": "2026-10-28T13:28:05+05:30"
+    }
+   ],
+   "price_change_pct": 3.9,
+   "volume_multiple": 3.0,
+   "price_date": "2026-10-28"
+  },
+  {
+   "id": "219ea4651b8bf04d0ca15811d17be77739babcd6",
+   "symbol": "KPITTECH",
+   "company": "KPIT Technologies Limited",
+   "category": "unclassified",
+   "tier": "routine",
+   "first_at": "2026-10-28T13:28:05+05:30",
+   "last_at": "2026-10-28T13:28:05+05:30",
+   "headline": "Issue of Letter of Comfort in favor of KPIT Technologies (UK) Limited, a wholly-owned subsidiary of the Company",
+   "summary": null,
+   "results": null,
+   "profile": null,
+   "documents": [
+    {
+     "title": "Issue of Letter of Comfort in favor of KPIT Technologies (UK) Limited, a wholly-owned subsidiary of the Company",
+     "url": "https://nsearchives.nseindia.com/corporate/KPITTECH_28102026132739_1_Outcome.pdf",
      "filed_at": "2026-10-28T13:28:05+05:30"
     }
    ],
@@ -7468,23 +7448,18 @@
    "price_date": "2026-10-28"
   },
   {
-   "id": "553ebd16025578eb87c93585c29d9b97699ad52d",
+   "id": "f42b3ecabf2b965731cd8ada28c4f9821d404ed2",
    "symbol": "RELIANCE",
    "company": "Reliance Industries Limited",
    "category": "results",
    "tier": "routine",
-   "first_at": "2026-10-27T19:17:10+05:30",
+   "first_at": "2026-10-27T22:11:29+05:30",
    "last_at": "2026-10-27T22:11:29+05:30",
-   "headline": "The meeting of the Board of Directors of the Company is scheduled on October 30, 2026, inter alia, to consider and approve a. the standalone and consolidated unaudited financial results of the Company for the quarter and half year ended September 30, 2026; and b. raising of funds by way of issuance of listed, secured / unsecured, redeemable non-convertible debentures on private placement basis, in one or more tranches. The Company will hold an analyst meet, post the Board Meeting, to discuss the financial results for the quarter and half year ended September 30, 2026",
+   "headline": "Trading in equity shares of Jio Platforms Limited (JPL) will commence from October 28, 2026.Further, a meeting of board of directors of JPL is scheduled to be held on Friday, October 30, 2026, inter alia, to consider and approve the standalone and consolidated unaudited financial results of JPL for the quarter and half year ended September 30, 2026",
    "summary": null,
    "results": null,
    "profile": null,
    "documents": [
-    {
-     "title": "The meeting of the Board of Directors of the Company is scheduled on October 30, 2026, inter alia, to consider and approve a. the standalone and consolidated unaudited financial results of the Company for the quarter and half year ended September 30, 2026; and b. raising of funds by way of issuance of listed, secured / unsecured, redeemable non-convertible debentures on private placement basis, in one or more tranches. The Company will hold an analyst meet, post the Board Meeting, to discuss the financial results for the quarter and half year ended September 30, 2026",
-     "url": "https://nsearchives.nseindia.com/corporate/kavinavora_27102026191700_SE_27102026.pdf",
-     "filed_at": "2026-10-27T19:17:10+05:30"
-    },
     {
      "title": "Trading in equity shares of Jio Platforms Limited (JPL) will commence from October 28, 2026.Further, a meeting of board of directors of JPL is scheduled to be held on Friday, October 30, 2026, inter alia, to consider and approve the standalone and consolidated unaudited financial results of JPL for the quarter and half year ended September 30, 2026",
      "url": "https://nsearchives.nseindia.com/corporate/kavinavora_27102026220855_RIL_SELETTER_271026.pdf",
@@ -7494,177 +7469,6 @@
    "price_change_pct": -3.2,
    "volume_multiple": 1.5,
    "price_date": "2026-10-28"
-  },
-  {
-   "id": "8291ed2860f0d59ffd38848e9f3c9b2df293cec3",
-   "symbol": "POLYCAB",
-   "company": "Polycab India Limited",
-   "category": "unclassified",
-   "tier": "routine",
-   "first_at": "2026-10-27T18:42:35+05:30",
-   "last_at": "2026-10-27T18:42:35+05:30",
-   "headline": "Certificate under SEBI (Depositories and Participants) Regulations, 2018",
-   "summary": null,
-   "results": null,
-   "profile": null,
-   "documents": [
-    {
-     "title": "Certificate under SEBI (Depositories and Participants) Regulations, 2018",
-     "url": "https://nsearchives.nseindia.com/corporate/POLYCAB_27102026184209_IntimationtoStockExchange.pdf",
-     "filed_at": "2026-10-27T18:42:35+05:30"
-    }
-   ],
-   "price_change_pct": -0.5,
-   "volume_multiple": 0.6,
-   "price_date": "2026-10-28"
-  },
-  {
-   "id": "3f8c76fa9d26ff69a2a18240c092428f9d807b27",
-   "symbol": "LT",
-   "company": "Larsen & Toubro Limited",
-   "category": "results",
-   "tier": "critical",
-   "first_at": "2026-10-27T17:13:09+05:30",
-   "last_at": "2026-10-27T18:37:19+05:30",
-   "headline": "The consolidated and standalone un-audited financial results of the Company for the quarter and half-year ended September 30, 2026",
-   "summary": null,
-   "results": {
-    "status": "ok",
-    "layout": "corporate",
-    "basis": "consolidated",
-    "period_end": "2026-09-30",
-    "metrics": {
-     "Revenue": {
-      "current": 78749.94,
-      "prev_q": 67941.74,
-      "year_ago": 67983.53,
-      "qoq_pct": 15.9,
-      "yoy_pct": 15.8
-     },
-     "EBITDA": {
-      "current": 6844.65,
-      "prev_q": 6116.48,
-      "year_ago": 6806.41,
-      "qoq_pct": 11.9,
-      "yoy_pct": 0.6
-     },
-     "PBT": {
-      "current": 7641.06,
-      "prev_q": 6922.26,
-      "year_ago": 6336.11,
-      "qoq_pct": 10.4,
-      "yoy_pct": 20.6
-     },
-     "PAT": {
-      "current": 5940.15,
-      "prev_q": 4988.03,
-      "year_ago": 4678.01,
-      "qoq_pct": 19.1,
-      "yoy_pct": 27.0
-     }
-    },
-    "not_applicable": [],
-    "missing": [],
-    "verified": true,
-    "mismatches": [],
-    "unit": "₹ Cr"
-   },
-   "profile": null,
-   "documents": [
-    {
-     "title": "The consolidated and standalone un-audited financial results of the Company for the quarter and half-year ended September 30, 2026",
-     "url": "https://nsearchives.nseindia.com/corporate/PAM_27102026171156_LTSep2026.pdf",
-     "filed_at": "2026-10-27T17:13:09+05:30"
-    },
-    {
-     "title": "Analyst Presentation.- Q2 / H1 FY27",
-     "url": "https://nsearchives.nseindia.com/corporate/PAM_27102026183653_AnalystPresentationSep2026.pdf",
-     "filed_at": "2026-10-27T18:37:19+05:30"
-    }
-   ],
-   "price_change_pct": 3.7,
-   "volume_multiple": 3.2,
-   "price_date": "2026-10-28"
-  },
-  {
-   "id": "6b3edde301af782b9c468bd8e5cddb927cd3ad38",
-   "symbol": "DMART",
-   "company": "Avenue Supermarts Limited",
-   "category": "litigation",
-   "tier": "critical",
-   "first_at": "2026-10-27T17:14:06+05:30",
-   "last_at": "2026-10-27T17:14:06+05:30",
-   "headline": "Action(s) initiated or orders passed",
-   "summary": "Gujarat International Finance Tec-City Company Limited imposed a penalty of Rs. 55.75 lakhs on Avenue Supermarts Limited for…",
-   "results": null,
-   "profile": null,
-   "documents": [
-    {
-     "title": "Action(s) initiated or orders passed",
-     "url": "https://nsearchives.nseindia.com/corporate/DMART_27102026171345_ASLInitmationReg30_27102026.pdf",
-     "filed_at": "2026-10-27T17:14:06+05:30"
-    }
-   ],
-   "price_change_pct": -2.1,
-   "volume_multiple": 1.7,
-   "price_date": "2026-10-28"
-  },
-  {
-   "id": "d6f7fe61da824412f8f79c42c7660ffc403f5541",
-   "symbol": "LT",
-   "company": "Larsen & Toubro Limited",
-   "category": "press_release",
-   "tier": "notable",
-   "first_at": "2026-10-27T10:16:48+05:30",
-   "last_at": "2026-10-27T10:16:48+05:30",
-   "headline": "Bagging/Receiving of orders/contracts",
-   "summary": "L&T Transportation Infrastructure secured major Design & Build orders for Dhaka Metro Line 1: CP09 (Track Works & Electrical Systems) and…",
-   "results": null,
-   "profile": null,
-   "documents": [
-    {
-     "title": "Bagging/Receiving of orders/contracts",
-     "url": "https://nsearchives.nseindia.com/corporate/PAM_27102026101631_PressRelease27102026.pdf",
-     "filed_at": "2026-10-27T10:16:48+05:30"
-    }
-   ],
-   "price_change_pct": -0.4,
-   "volume_multiple": 0.8,
-   "price_date": "2026-10-27"
-  },
-  {
-   "id": "43b47a2e28df4c3f68827bb13b7273986064f7f2",
-   "symbol": "HDFCBANK",
-   "company": "HDFC Bank Limited",
-   "category": "management_change",
-   "tier": "critical",
-   "first_at": "2026-10-27T08:02:54+05:30",
-   "last_at": "2026-10-27T08:02:54+05:30",
-   "headline": "Change in Managing Director and Chief Executive Officer of the Bank",
-   "summary": null,
-   "results": null,
-   "profile": {
-    "name": "Mr. Anup Bagchi",
-    "role": "Managing Director and Chief Executive Officer",
-    "change": "appointed",
-    "effective_date": "October 27, 2026",
-    "background": "Anup Bagchi has extensive experience in the banking sector, having held various leadership roles at HDFC Bank prior to his appointment as MD & CEO.",
-    "prior_roles": [
-     "Deputy Managing Director",
-     "Executive Director",
-     "Chief Financial Officer"
-    ]
-   },
-   "documents": [
-    {
-     "title": "Change in Managing Director and Chief Executive Officer of the Bank",
-     "url": "https://nsearchives.nseindia.com/corporate/HDFCBANK_27102026080232_SEIntimation_appt_of_AB.pdf",
-     "filed_at": "2026-10-27T08:02:54+05:30"
-    }
-   ],
-   "price_change_pct": -1.1,
-   "volume_multiple": 1.3,
-   "price_date": "2026-10-27"
   }
  ]
 }
