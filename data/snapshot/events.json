@@ -1,6 +1,29 @@
 {
- "as_of": "2026-12-26T19:59:09.872579+05:30",
+ "as_of": "2026-12-26T23:51:56.075403+05:30",
  "events": [
+  {
+   "id": "8155955654869900dd1f5f3f66afb86bc640fe85",
+   "symbol": "SUNPHARMA",
+   "company": "Sun Pharmaceutical Industries Limited",
+   "category": "unclassified",
+   "tier": "routine",
+   "first_at": "2026-12-26T20:28:37+05:30",
+   "last_at": "2026-12-26T20:28:37+05:30",
+   "headline": "The Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015",
+   "summary": null,
+   "results": null,
+   "profile": null,
+   "documents": [
+    {
+     "title": "The Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015",
+     "url": "https://nsearchives.nseindia.in/corporate/SUNSEC_26122026202703_SEintimationforCTW.pdf",
+     "filed_at": "2026-12-26T20:28:37+05:30"
+    }
+   ],
+   "price_change_pct": null,
+   "volume_multiple": null,
+   "price_date": null
+  },
   {
    "id": "13d19ccee7acc00d29ccd8d54b5874ebc1fc128e",
    "symbol": "ASIANPAINT",
@@ -7399,75 +7422,6 @@
    ],
    "price_change_pct": -0.5,
    "volume_multiple": 0.6,
-   "price_date": "2026-10-28"
-  },
-  {
-   "id": "20fe1f5c11018740cb1b7b3cd39a9811998c86e7",
-   "symbol": "INFY",
-   "company": "Infosys Limited",
-   "category": "investor_meetings",
-   "tier": "routine",
-   "first_at": "2026-10-27T22:53:15+05:30",
-   "last_at": "2026-10-27T22:53:15+05:30",
-   "headline": "Investor Conference",
-   "summary": null,
-   "results": null,
-   "profile": null,
-   "documents": [
-    {
-     "title": "Investor Conference",
-     "url": "https://nsearchives.nseindia.com/corporate/Infosys_27102026225301_SE_filing_Investor_Conference_27102026.pdf",
-     "filed_at": "2026-10-27T22:53:15+05:30"
-    }
-   ],
-   "price_change_pct": -3.4,
-   "volume_multiple": 1.0,
-   "price_date": "2026-10-28"
-  },
-  {
-   "id": "fb7ed8a231d208b027e86f43882fee448afc98bb",
-   "symbol": "LT",
-   "company": "Larsen & Toubro Limited",
-   "category": "earnings_call",
-   "tier": "routine",
-   "first_at": "2026-10-27T22:13:16+05:30",
-   "last_at": "2026-10-27T22:13:16+05:30",
-   "headline": "Link of Recording",
-   "summary": null,
-   "results": null,
-   "profile": null,
-   "documents": [
-    {
-     "title": "Link of Recording",
-     "url": "https://nsearchives.nseindia.com/corporate/PAM_27102026221257_Intimation27102026.pdf",
-     "filed_at": "2026-10-27T22:13:16+05:30"
-    }
-   ],
-   "price_change_pct": 3.7,
-   "volume_multiple": 3.2,
-   "price_date": "2026-10-28"
-  },
-  {
-   "id": "f42b3ecabf2b965731cd8ada28c4f9821d404ed2",
-   "symbol": "RELIANCE",
-   "company": "Reliance Industries Limited",
-   "category": "results",
-   "tier": "routine",
-   "first_at": "2026-10-27T22:11:29+05:30",
-   "last_at": "2026-10-27T22:11:29+05:30",
-   "headline": "Trading in equity shares of Jio Platforms Limited (JPL) will commence from October 28, 2026.Further, a meeting of board of directors of JPL is scheduled to be held on Friday, October 30, 2026, inter alia, to consider and approve the standalone and consolidated unaudited financial results of JPL for the quarter and half year ended September 30, 2026",
-   "summary": null,
-   "results": null,
-   "profile": null,
-   "documents": [
-    {
-     "title": "Trading in equity shares of Jio Platforms Limited (JPL) will commence from October 28, 2026.Further, a meeting of board of directors of JPL is scheduled to be held on Friday, October 30, 2026, inter alia, to consider and approve the standalone and consolidated unaudited financial results of JPL for the quarter and half year ended September 30, 2026",
-     "url": "https://nsearchives.nseindia.com/corporate/kavinavora_27102026220855_RIL_SELETTER_271026.pdf",
-     "filed_at": "2026-10-27T22:11:29+05:30"
-    }
-   ],
-   "price_change_pct": -3.2,
-   "volume_multiple": 1.5,
    "price_date": "2026-10-28"
   }
  ]

@@ -1,6 +1,24 @@
 {
- "as_of": "2026-12-26T19:59:09.872579+05:30",
+ "as_of": "2026-12-26T23:51:56.075403+05:30",
  "announcements": [
+  {
+   "announcement": {
+    "id": "8155955654869900dd1f5f3f66afb86bc640fe85",
+    "symbol": "SUNPHARMA",
+    "company": "Sun Pharmaceutical Industries Limited",
+    "filed_at": "2026-12-26T20:28:37+05:30",
+    "subject": "Sun Pharmaceutical Industries Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015",
+    "body": "",
+    "attachment_url": "https://nsearchives.nseindia.in/corporate/SUNSEC_26122026202703_SEintimationforCTW.pdf",
+    "raw_category": "Trading Window",
+    "source": "nse"
+   },
+   "category": "unclassified",
+   "tier": "routine",
+   "summary": null,
+   "results": null,
+   "profile": null
+  },
   {
    "announcement": {
     "id": "13d19ccee7acc00d29ccd8d54b5874ebc1fc128e",
@@ -7011,60 +7029,6 @@
    "category": "litigation",
    "tier": "critical",
    "summary": "NCLAT ordered MSCI to halt Polycab's delisting pending appeal outcome on October 27, 2026.",
-   "results": null,
-   "profile": null
-  },
-  {
-   "announcement": {
-    "id": "20fe1f5c11018740cb1b7b3cd39a9811998c86e7",
-    "symbol": "INFY",
-    "company": "Infosys Limited",
-    "filed_at": "2026-10-27T22:53:15+05:30",
-    "subject": "Infosys Limited has informed the Exchange regarding ' Investor Conference'.",
-    "body": "",
-    "attachment_url": "https://nsearchives.nseindia.com/corporate/Infosys_27102026225301_SE_filing_Investor_Conference_27102026.pdf",
-    "raw_category": "Updates",
-    "source": "nse"
-   },
-   "category": "investor_meetings",
-   "tier": "routine",
-   "summary": null,
-   "results": null,
-   "profile": null
-  },
-  {
-   "announcement": {
-    "id": "fb7ed8a231d208b027e86f43882fee448afc98bb",
-    "symbol": "LT",
-    "company": "Larsen & Toubro Limited",
-    "filed_at": "2026-10-27T22:13:16+05:30",
-    "subject": "Larsen & Toubro Limited has informed the Exchange about Link of Recording",
-    "body": "",
-    "attachment_url": "https://nsearchives.nseindia.com/corporate/PAM_27102026221257_Intimation27102026.pdf",
-    "raw_category": "Analysts/Institutional Investor Meet/Con. Call Updates",
-    "source": "nse"
-   },
-   "category": "earnings_call",
-   "tier": "routine",
-   "summary": null,
-   "results": null,
-   "profile": null
-  },
-  {
-   "announcement": {
-    "id": "f42b3ecabf2b965731cd8ada28c4f9821d404ed2",
-    "symbol": "RELIANCE",
-    "company": "Reliance Industries Limited",
-    "filed_at": "2026-10-27T22:11:29+05:30",
-    "subject": "Trading in equity shares of Jio Platforms Limited (JPL) will commence from October 28, 2026.Further, a meeting of board of directors of JPL is scheduled to be held on Friday, October 30, 2026, inter alia, to consider and approve the standalone and consolidated unaudited financial results of JPL for the quarter and half year ended September 30, 2026.",
-    "body": "",
-    "attachment_url": "https://nsearchives.nseindia.com/corporate/kavinavora_27102026220855_RIL_SELETTER_271026.pdf",
-    "raw_category": "General Updates",
-    "source": "nse"
-   },
-   "category": "results",
-   "tier": "routine",
-   "summary": null,
    "results": null,
    "profile": null
   }
