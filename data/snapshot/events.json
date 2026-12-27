@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-26T23:51:56.075403+05:30",
+ "as_of": "2026-12-27T14:29:45.938243+05:30",
  "events": [
   {
    "id": "8155955654869900dd1f5f3f66afb86bc640fe85",
@@ -6844,77 +6844,27 @@
    "price_date": "2026-10-30"
   },
   {
-   "id": "dd5d9a3f1e0f688137ba7cc0dbe6f34991ce80b5",
+   "id": "c3203ec726ab2f81a19dedf98c3854c28d3e0fc1",
    "symbol": "KPITTECH",
    "company": "KPIT Technologies Limited",
    "category": "results",
    "tier": "critical",
-   "first_at": "2026-10-28T12:52:46+05:30",
+   "first_at": "2026-10-29T15:33:13+05:30",
    "last_at": "2026-10-29T15:33:13+05:30",
-   "headline": "The financial results for the period ended September 30, 2026",
+   "headline": "Copy of Newspaper Publication of Unaudited Consolidated Financial Results for the quarter and half year ended September 30, 2026",
    "summary": null,
-   "results": {
-    "status": "ok",
-    "layout": "corporate",
-    "basis": "consolidated",
-    "period_end": "2026-09-30",
-    "metrics": {
-     "Revenue": {
-      "current": 1690.97,
-      "prev_q": 1674.99,
-      "year_ago": 1587.71,
-      "qoq_pct": 1.0,
-      "yoy_pct": 6.5
-     },
-     "EBITDA": {
-      "current": 267.26,
-      "prev_q": 257.45,
-      "year_ago": 297.94,
-      "qoq_pct": 3.8,
-      "yoy_pct": -10.3
-     },
-     "PBT": {
-      "current": 168.04,
-      "prev_q": 160.3,
-      "year_ago": 230.56,
-      "qoq_pct": 4.8,
-      "yoy_pct": -27.1
-     },
-     "PAT": {
-      "current": 120.66,
-      "prev_q": 116.41,
-      "year_ago": 169.09,
-      "qoq_pct": 3.7,
-      "yoy_pct": -28.6
-     }
-    },
-    "not_applicable": [],
-    "missing": [],
-    "verified": true,
-    "mismatches": [],
-    "unit": "₹ Cr"
-   },
+   "results": null,
    "profile": null,
    "documents": [
-    {
-     "title": "The financial results for the period ended September 30, 2026",
-     "url": "https://nsearchives.nseindia.com/corporate/KPITTECH_28102026124748_Outcome_NSE.pdf",
-     "filed_at": "2026-10-28T12:52:46+05:30"
-    },
-    {
-     "title": "Outcome of Board Meeting held on October 28, 2026",
-     "url": "https://nsearchives.nseindia.com/corporate/KPITTECH_28102026125528_1_Outcome.pdf",
-     "filed_at": "2026-10-28T12:57:10+05:30"
-    },
     {
      "title": "Copy of Newspaper Publication of Unaudited Consolidated Financial Results for the quarter and half year ended September 30, 2026",
      "url": "https://nsearchives.nseindia.com/corporate/KPITTECH_29102026153248_Newspaper_Publication_Signed.pdf",
      "filed_at": "2026-10-29T15:33:13+05:30"
     }
    ],
-   "price_change_pct": 3.9,
-   "volume_multiple": 3.0,
-   "price_date": "2026-10-28"
+   "price_change_pct": -2.5,
+   "volume_multiple": 0.5,
+   "price_date": "2026-10-30"
   },
   {
    "id": "f4bed4694744b865c8252c28c780094d507a8867",
@@ -7246,183 +7196,6 @@
    "price_change_pct": 2.2,
    "volume_multiple": 1.2,
    "price_date": "2026-10-29"
-  },
-  {
-   "id": "e5ebb46ce6a6fd9a2d6a83ddc471e7fd740a2742",
-   "symbol": "TITAN",
-   "company": "Titan Company Limited",
-   "category": "M&A",
-   "tier": "notable",
-   "first_at": "2026-10-28T13:49:00+05:30",
-   "last_at": "2026-10-28T13:49:00+05:30",
-   "headline": "The Company has incorporated Titan Company Canada Inc. as its wholly owned subsidiary",
-   "summary": "Titan Company incorporated Titan Company Canada Inc. as a wholly owned subsidiary with 5000 CAD share capital to retail jewellery and…",
-   "results": null,
-   "profile": null,
-   "documents": [
-    {
-     "title": "The Company has incorporated Titan Company Canada Inc. as its wholly owned subsidiary",
-     "url": "https://nsearchives.nseindia.com/corporate/TITAN_28102026134838_SEIntimation_-_Canada_Incorporation.pdf",
-     "filed_at": "2026-10-28T13:49:00+05:30"
-    }
-   ],
-   "price_change_pct": -0.6,
-   "volume_multiple": 0.7,
-   "price_date": "2026-10-28"
-  },
-  {
-   "id": "c95a5fca41bb77726f4bf01579772cbd3b860ccf",
-   "symbol": "KPITTECH",
-   "company": "KPIT Technologies Limited",
-   "category": "management_change",
-   "tier": "critical",
-   "first_at": "2026-10-28T13:28:05+05:30",
-   "last_at": "2026-10-28T13:28:05+05:30",
-   "headline": "Appointment of Independent Director, Mr. Anant Talaulicar - Chairman of the Board, on the Board of KPIT Technologies Inc., material subsidiary of the Company w.e.f. October 28, 2026",
-   "summary": null,
-   "results": null,
-   "profile": {
-    "name": "Mr. Anant Talaulicar",
-    "role": "Independent Director, Chairman of the Board",
-    "change": "appointed",
-    "effective_date": "October 28, 2026",
-    "background": "Holds a bachelor's degree in Mechanical Engineering from Mysore University, a master's degree from the University of Michigan in Ann Arbor and an MBA from Tulane University, USA. He was the Chairman and Managing Director of the Cummins Group in India from March 2004 through…",
-    "prior_roles": [
-     "Chairman and Managing Director of the Cummins Group in India",
-     "Member of the Cummins Inc. global leadership team",
-     "President of the Cummins Inc. Components Group"
-    ]
-   },
-   "documents": [
-    {
-     "title": "Appointment of Independent Director, Mr. Anant Talaulicar - Chairman of the Board, on the Board of KPIT Technologies Inc., material subsidiary of the Company w.e.f. October 28, 2026",
-     "url": "https://nsearchives.nseindia.com/corporate/KPITTECH_28102026132119_1_Outcome.pdf",
-     "filed_at": "2026-10-28T13:28:05+05:30"
-    }
-   ],
-   "price_change_pct": 3.9,
-   "volume_multiple": 3.0,
-   "price_date": "2026-10-28"
-  },
-  {
-   "id": "219ea4651b8bf04d0ca15811d17be77739babcd6",
-   "symbol": "KPITTECH",
-   "company": "KPIT Technologies Limited",
-   "category": "unclassified",
-   "tier": "routine",
-   "first_at": "2026-10-28T13:28:05+05:30",
-   "last_at": "2026-10-28T13:28:05+05:30",
-   "headline": "Issue of Letter of Comfort in favor of KPIT Technologies (UK) Limited, a wholly-owned subsidiary of the Company",
-   "summary": null,
-   "results": null,
-   "profile": null,
-   "documents": [
-    {
-     "title": "Issue of Letter of Comfort in favor of KPIT Technologies (UK) Limited, a wholly-owned subsidiary of the Company",
-     "url": "https://nsearchives.nseindia.com/corporate/KPITTECH_28102026132739_1_Outcome.pdf",
-     "filed_at": "2026-10-28T13:28:05+05:30"
-    }
-   ],
-   "price_change_pct": 3.9,
-   "volume_multiple": 3.0,
-   "price_date": "2026-10-28"
-  },
-  {
-   "id": "477b3af1891042206bf7437749059580d59c8f5c",
-   "symbol": "KPITTECH",
-   "company": "KPIT Technologies Limited",
-   "category": "M&A",
-   "tier": "notable",
-   "first_at": "2026-10-28T13:28:05+05:30",
-   "last_at": "2026-10-28T13:28:05+05:30",
-   "headline": "The Board of Directors of the Company approved the proposal of incorporation of a wholly owned subsidiary of the Company in Vietnam",
-   "summary": "Board approved incorporation of a wholly owned subsidiary in Vietnam to leverage skilled talent, strengthen customer engagements…",
-   "results": null,
-   "profile": null,
-   "documents": [
-    {
-     "title": "The Board of Directors of the Company approved the proposal of incorporation of a wholly owned subsidiary of the Company in Vietnam",
-     "url": "https://nsearchives.nseindia.com/corporate/KPITTECH_28102026132356_1_Outcome.pdf",
-     "filed_at": "2026-10-28T13:28:05+05:30"
-    },
-    {
-     "title": "The Board of Directors of the Company approved the Strike-off of Somit Solutions Limited, wholly owned step-down subsidiary of the Company",
-     "url": "https://nsearchives.nseindia.com/corporate/KPITTECH_28102026132555_1_Outcome.pdf",
-     "filed_at": "2026-10-28T13:28:05+05:30"
-    }
-   ],
-   "price_change_pct": 3.9,
-   "volume_multiple": 3.0,
-   "price_date": "2026-10-28"
-  },
-  {
-   "id": "6f2ee009e5e9a3086c4564cef1bbc362c3c6922c",
-   "symbol": "KPITTECH",
-   "company": "KPIT Technologies Limited",
-   "category": "investor_meetings",
-   "tier": "routine",
-   "first_at": "2026-10-28T13:15:54+05:30",
-   "last_at": "2026-10-28T13:15:54+05:30",
-   "headline": "The Investor Presentation",
-   "summary": null,
-   "results": null,
-   "profile": null,
-   "documents": [
-    {
-     "title": "The Investor Presentation",
-     "url": "https://nsearchives.nseindia.com/corporate/KPITTECH_28102026131505_Investor_Presentation_Sept_2026_Signed.pdf",
-     "filed_at": "2026-10-28T13:15:54+05:30"
-    }
-   ],
-   "price_change_pct": 3.9,
-   "volume_multiple": 3.0,
-   "price_date": "2026-10-28"
-  },
-  {
-   "id": "8dc1b05e81942535938b3fe21e71c93e28313fee",
-   "symbol": "IRCTC",
-   "company": "Indian Railway Catering And Tourism Corporation Limited",
-   "category": "litigation",
-   "tier": "critical",
-   "first_at": "2026-10-28T12:23:25+05:30",
-   "last_at": "2026-10-28T12:23:25+05:30",
-   "headline": "Board Comments on fines levied by the Exchanges for non-compliances of certain Regulations of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
-   "summary": "IRCTC was fined ₹10.23 lakh each by NSE and BSE for non-compliance with SEBI LODR Regulations 17(1), 18(1), 19(1)/(2), 20(2)/(2A) and…",
-   "results": null,
-   "profile": null,
-   "documents": [
-    {
-     "title": "Board Comments on fines levied by the Exchanges for non-compliances of certain Regulations of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
-     "url": "https://nsearchives.nseindia.com/corporate/IRCTC_28102026122246_BoardCommentonStockExchangepenalty.pdf",
-     "filed_at": "2026-10-28T12:23:25+05:30"
-    }
-   ],
-   "price_change_pct": -1.4,
-   "volume_multiple": 0.5,
-   "price_date": "2026-10-28"
-  },
-  {
-   "id": "bce618b1b00c1ce80485827dc260a8c0fe5606a6",
-   "symbol": "POLYCAB",
-   "company": "Polycab India Limited",
-   "category": "litigation",
-   "tier": "critical",
-   "first_at": "2026-10-28T10:24:43+05:30",
-   "last_at": "2026-10-28T10:24:43+05:30",
-   "headline": "On the update of NCLAT order dated October 27, 2026",
-   "summary": "NCLAT ordered MSCI to halt Polycab's delisting pending appeal outcome on October 27, 2026.",
-   "results": null,
-   "profile": null,
-   "documents": [
-    {
-     "title": "On the update of NCLAT order dated October 27, 2026",
-     "url": "https://nsearchives.nseindia.com/corporate/POLYCAB_28102026102430_StockExchangeintimation27102026.pdf",
-     "filed_at": "2026-10-28T10:24:43+05:30"
-    }
-   ],
-   "price_change_pct": -0.5,
-   "volume_multiple": 0.6,
-   "price_date": "2026-10-28"
   }
  ]
 }
