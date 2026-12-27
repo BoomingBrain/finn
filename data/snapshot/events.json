@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-27T14:29:45.938243+05:30",
+ "as_of": "2026-12-28T00:05:35.784975+05:30",
  "events": [
   {
    "id": "8155955654869900dd1f5f3f66afb86bc640fe85",
@@ -6385,27 +6385,32 @@
    "price_date": "2026-11-02"
   },
   {
-   "id": "2aa8f1081d3cbf8c2ac606b963d0652faefb85c5",
+   "id": "ff8ff37786072fe4fa748307ea0ec26546c5be1f",
    "symbol": "INFY",
    "company": "Infosys Limited",
    "category": "press_release",
    "tier": "notable",
-   "first_at": "2026-10-30T18:50:50+05:30",
+   "first_at": "2026-10-29T15:05:32+05:30",
    "last_at": "2026-10-30T18:50:50+05:30",
-   "headline": "Infosys Announces Expansion of Pocharam Development Center in Hyderabad",
-   "summary": "Infosys inaugurated a new 1.1 million sq. ft. software development block at its Pocharam campus in Hyderabad, adding 10,000 seats to…",
+   "headline": "Winners of Qorus-Infosys Finacle Banking Innovation Awards 2026 Announced",
+   "summary": "Infosys Finacle and Qorus announced 37 winners across 10 innovation categories from 538 projects submitted by 206 institutions in 68…",
    "results": null,
    "profile": null,
    "documents": [
+    {
+     "title": "Winners of Qorus-Infosys Finacle Banking Innovation Awards 2026 Announced",
+     "url": "https://nsearchives.nseindia.com/corporate/INFY_29102026150417_PR_29102026.pdf",
+     "filed_at": "2026-10-29T15:05:32+05:30"
+    },
     {
      "title": "Infosys Announces Expansion of Pocharam Development Center in Hyderabad",
      "url": "https://nsearchives.nseindia.com/corporate/INFY_30102026185037_PR_30102026.pdf",
      "filed_at": "2026-10-30T18:50:50+05:30"
     }
    ],
-   "price_change_pct": -2.0,
+   "price_change_pct": 2.1,
    "volume_multiple": 0.8,
-   "price_date": "2026-11-02"
+   "price_date": "2026-10-29"
   },
   {
    "id": "33e91d0abe3d376c3bac24895cad40b9dbbcdacd",
@@ -6890,34 +6895,6 @@
    "price_date": "2026-10-29"
   },
   {
-   "id": "67fecf4b84d1987df0607cea83bbf71975755a6b",
-   "symbol": "INFY",
-   "company": "Infosys Limited",
-   "category": "press_release",
-   "tier": "notable",
-   "first_at": "2026-10-28T17:31:34+05:30",
-   "last_at": "2026-10-29T15:05:32+05:30",
-   "headline": "Canada s UNI Financial Cooperation Advances Branch Modernization with Infosys Finacle Universal Banker",
-   "summary": "Infosys Finacle Universal Banker deployed across all UNI Financial Cooperation branches in Atlantic Canada, enabling unified teller…",
-   "results": null,
-   "profile": null,
-   "documents": [
-    {
-     "title": "Canada s UNI Financial Cooperation Advances Branch Modernization with Infosys Finacle Universal Banker",
-     "url": "https://nsearchives.nseindia.com/corporate/Infosys_28102026173120_PR_28102026.pdf",
-     "filed_at": "2026-10-28T17:31:34+05:30"
-    },
-    {
-     "title": "Winners of Qorus-Infosys Finacle Banking Innovation Awards 2026 Announced",
-     "url": "https://nsearchives.nseindia.com/corporate/INFY_29102026150417_PR_29102026.pdf",
-     "filed_at": "2026-10-29T15:05:32+05:30"
-    }
-   ],
-   "price_change_pct": 2.1,
-   "volume_multiple": 0.8,
-   "price_date": "2026-10-29"
-  },
-  {
    "id": "b573120c4de2b72051103bbd7bee2089c89943f4",
    "symbol": "ASIANPAINT",
    "company": "Asian Paints Limited",
@@ -7057,144 +7034,6 @@
    ],
    "price_change_pct": 0.8,
    "volume_multiple": 1.4,
-   "price_date": "2026-10-29"
-  },
-  {
-   "id": "6b97d8a9e9243035114f26d12cb8eca2b723baf8",
-   "symbol": "KPITTECH",
-   "company": "KPIT Technologies Limited",
-   "category": "earnings_call",
-   "tier": "routine",
-   "first_at": "2026-10-28T21:53:40+05:30",
-   "last_at": "2026-10-28T21:53:40+05:30",
-   "headline": "Link of Recording",
-   "summary": null,
-   "results": null,
-   "profile": null,
-   "documents": [
-    {
-     "title": "Link of Recording",
-     "url": "https://nsearchives.nseindia.com/corporate/KPITTECH_28102026215259_Earnings_call_Audio_Recording_Link_S.pdf",
-     "filed_at": "2026-10-28T21:53:40+05:30"
-    }
-   ],
-   "price_change_pct": -1.6,
-   "volume_multiple": 0.6,
-   "price_date": "2026-10-29"
-  },
-  {
-   "id": "8b2632bd8ddb14a0d9edb273b7274b89681adceb",
-   "symbol": "LT",
-   "company": "Larsen & Toubro Limited",
-   "category": "unclassified",
-   "tier": "routine",
-   "first_at": "2026-10-28T19:47:25+05:30",
-   "last_at": "2026-10-28T19:47:25+05:30",
-   "headline": "Copy of Newspaper Publication",
-   "summary": null,
-   "results": null,
-   "profile": null,
-   "documents": [
-    {
-     "title": "Copy of Newspaper Publication",
-     "url": "https://nsearchives.nseindia.com/corporate/PAM_28102026194657_NewspaperAdvtSep2026.pdf",
-     "filed_at": "2026-10-28T19:47:25+05:30"
-    }
-   ],
-   "price_change_pct": 0.9,
-   "volume_multiple": 0.8,
-   "price_date": "2026-10-29"
-  },
-  {
-   "id": "2d7dcfae35cc409d9945ed4e7dcafb101eb531ac",
-   "symbol": "BHARTIARTL",
-   "company": "Bharti Airtel Limited",
-   "category": "investor_meetings",
-   "tier": "routine",
-   "first_at": "2026-10-28T19:09:29+05:30",
-   "last_at": "2026-10-28T19:09:29+05:30",
-   "headline": "Schedule of meet",
-   "summary": null,
-   "results": null,
-   "profile": null,
-   "documents": [
-    {
-     "title": "Schedule of meet",
-     "url": "https://nsearchives.nseindia.com/corporate/BHARTIARTL_28102026185916_AirtelSTXEarningCallIntimation.pdf",
-     "filed_at": "2026-10-28T19:09:29+05:30"
-    }
-   ],
-   "price_change_pct": 1.2,
-   "volume_multiple": 0.7,
-   "price_date": "2026-10-29"
-  },
-  {
-   "id": "495d4df25a8aea4daf5d2ffb58fa2a5452da3d9c",
-   "symbol": "POLYCAB",
-   "company": "Polycab India Limited",
-   "category": "investor_meetings",
-   "tier": "routine",
-   "first_at": "2026-10-28T17:43:39+05:30",
-   "last_at": "2026-10-28T17:43:39+05:30",
-   "headline": "Analyst(s)/Investor(s) meet",
-   "summary": null,
-   "results": null,
-   "profile": null,
-   "documents": [
-    {
-     "title": "Analyst(s)/Investor(s) meet",
-     "url": "https://nsearchives.nseindia.com/corporate/POLYCAB_28102026174326_Intimationtostockexchange.pdf",
-     "filed_at": "2026-10-28T17:43:39+05:30"
-    }
-   ],
-   "price_change_pct": 0.8,
-   "volume_multiple": 0.6,
-   "price_date": "2026-10-29"
-  },
-  {
-   "id": "44d470db8c209968fe27cb807e8c5de186ec6510",
-   "symbol": "INFY",
-   "company": "Infosys Limited",
-   "category": "earnings_call",
-   "tier": "routine",
-   "first_at": "2026-10-28T17:38:42+05:30",
-   "last_at": "2026-10-28T17:38:42+05:30",
-   "headline": "Earnings Call Transcript",
-   "summary": null,
-   "results": null,
-   "profile": null,
-   "documents": [
-    {
-     "title": "Earnings Call Transcript",
-     "url": "https://nsearchives.nseindia.com/corporate/Infosys_28102026173824_SE_filing_Earnings_call_transcript.pdf",
-     "filed_at": "2026-10-28T17:38:42+05:30"
-    }
-   ],
-   "price_change_pct": 2.1,
-   "volume_multiple": 0.8,
-   "price_date": "2026-10-29"
-  },
-  {
-   "id": "56e335589edb811fa948dab73cbffe1f17501d9a",
-   "symbol": "TITAN",
-   "company": "Titan Company Limited",
-   "category": "unclassified",
-   "tier": "routine",
-   "first_at": "2026-10-28T17:26:00+05:30",
-   "last_at": "2026-10-28T17:26:00+05:30",
-   "headline": "Copy of Newspaper Publication",
-   "summary": null,
-   "results": null,
-   "profile": null,
-   "documents": [
-    {
-     "title": "Copy of Newspaper Publication",
-     "url": "https://nsearchives.nseindia.com/corporate/TITAN_28102026172546_SEnewspaperadlossofshares.pdf",
-     "filed_at": "2026-10-28T17:26:00+05:30"
-    }
-   ],
-   "price_change_pct": 2.2,
-   "volume_multiple": 1.2,
    "price_date": "2026-10-29"
   }
  ]
