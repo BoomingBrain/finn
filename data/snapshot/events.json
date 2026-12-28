@@ -1,6 +1,82 @@
 {
- "as_of": "2026-12-28T00:05:35.784975+05:30",
+ "as_of": "2026-12-28T12:30:03.193247+05:30",
  "events": [
+  {
+   "id": "5344539f1b2c91706cdbbdfdeaca9837f76444cc",
+   "symbol": "IRCTC",
+   "company": "Indian Railway Catering And Tourism Corporation Limited",
+   "category": "dividend",
+   "tier": "notable",
+   "first_at": "2026-12-28T12:25:38+05:30",
+   "last_at": "2026-12-28T12:25:38+05:30",
+   "headline": "Board of Directors at its meeting held on December 28, 2026, declared Interim Dividend of Rs. 6 per equity share",
+   "summary": "Board declared an interim dividend of Rs. 6 per equity share for FY 2026-27, with record date set for January 1, 2027.",
+   "results": null,
+   "profile": null,
+   "documents": [
+    {
+     "title": "Board of Directors at its meeting held on December 28, 2026, declared Interim Dividend of Rs. 6 per equity share",
+     "url": "https://nsearchives.nseindia.in/corporate/IRCTC_28122026122441_Outcome28122026.pdf",
+     "filed_at": "2026-12-28T12:25:38+05:30"
+    }
+   ],
+   "price_change_pct": null,
+   "volume_multiple": null,
+   "price_date": null
+  },
+  {
+   "id": "99f70269fe3ca40576d3fc2048c057912cddec15",
+   "symbol": "IRCTC",
+   "company": "Indian Railway Catering And Tourism Corporation Limited",
+   "category": "management_change",
+   "tier": "critical",
+   "first_at": "2026-12-28T10:18:02+05:30",
+   "last_at": "2026-12-28T10:18:02+05:30",
+   "headline": "Change in Management",
+   "summary": null,
+   "results": null,
+   "profile": {
+    "name": "Sh. Pradeep Kumar",
+    "role": "Chief Vigilance Officer",
+    "change": "resigned",
+    "effective_date": "27.12.2026",
+    "background": "No profile provided in the filing.",
+    "prior_roles": []
+   },
+   "documents": [
+    {
+     "title": "Change in Management",
+     "url": "https://nsearchives.nseindia.in/corporate/IRCTC_28122026101653_STXintimationCVOService.pdf",
+     "filed_at": "2026-12-28T10:18:02+05:30"
+    }
+   ],
+   "price_change_pct": null,
+   "volume_multiple": null,
+   "price_date": null
+  },
+  {
+   "id": "f7e4eecfcc4a7552278ee1345c2c674da4b9a184",
+   "symbol": "LT",
+   "company": "Larsen & Toubro Limited",
+   "category": "press_release",
+   "tier": "notable",
+   "first_at": "2026-12-28T09:47:45+05:30",
+   "last_at": "2026-12-28T09:47:45+05:30",
+   "headline": "A press release dated December 28, 2026, titled \"L&T s Vyoma.AI unveils LTN Compute (LTN) with NVIDIA",
+   "summary": "L&T's Vyoma.AI unveiled LTN Compute, an NVIDIA-backed AI compute platform planning a gigawatt-scale AI factory in India to support global…",
+   "results": null,
+   "profile": null,
+   "documents": [
+    {
+     "title": "A press release dated December 28, 2026, titled \"L&T s Vyoma.AI unveils LTN Compute (LTN) with NVIDIA",
+     "url": "https://nsearchives.nseindia.in/corporate/PAM_28122026094704_PressRelease28122026.pdf",
+     "filed_at": "2026-12-28T09:47:45+05:30"
+    }
+   ],
+   "price_change_pct": null,
+   "volume_multiple": null,
+   "price_date": null
+  },
   {
    "id": "8155955654869900dd1f5f3f66afb86bc640fe85",
    "symbol": "SUNPHARMA",
@@ -7011,29 +7087,6 @@
    ],
    "price_change_pct": 0.8,
    "volume_multiple": 3.7,
-   "price_date": "2026-10-29"
-  },
-  {
-   "id": "9ad9d96333dd670946a598d25ea98b38d3514022",
-   "symbol": "RELIANCE",
-   "company": "Reliance Industries Limited",
-   "category": "unclassified",
-   "tier": "routine",
-   "first_at": "2026-10-29T08:55:40+05:30",
-   "last_at": "2026-10-29T08:55:40+05:30",
-   "headline": "Disclosure under Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015 Voluntary strike off of Hamleys (Franchising) Limited",
-   "summary": null,
-   "results": null,
-   "profile": null,
-   "documents": [
-    {
-     "title": "Disclosure under Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015 Voluntary strike off of Hamleys (Franchising) Limited",
-     "url": "https://nsearchives.nseindia.com/corporate/kavinavora_29102026084603_SE_29102026.pdf",
-     "filed_at": "2026-10-29T08:55:40+05:30"
-    }
-   ],
-   "price_change_pct": 0.8,
-   "volume_multiple": 1.4,
    "price_date": "2026-10-29"
   }
  ]
