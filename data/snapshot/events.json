@@ -1,6 +1,199 @@
 {
- "as_of": "2026-12-28T12:30:03.193247+05:30",
+ "as_of": "2026-12-28T18:52:17.423861+05:30",
  "events": [
+  {
+   "id": "fe2b70ac3a7c57438645b97eb89a907ffaaf4423",
+   "symbol": "DMART",
+   "company": "Avenue Supermarts Limited",
+   "category": "fund_raise",
+   "tier": "notable",
+   "first_at": "2026-12-28T18:20:50+05:30",
+   "last_at": "2026-12-28T18:20:50+05:30",
+   "headline": "Allotment of Commercial Paper",
+   "summary": "Avenue Supermarts allotted unsecured Commercial Paper worth Rs. 300 crores on 28th December 2026, maturing on 26th March 2027 at 7.73%…",
+   "results": null,
+   "profile": null,
+   "documents": [
+    {
+     "title": "Allotment of Commercial Paper",
+     "url": "https://nsearchives.nseindia.in/corporate/DMART_28122026182029_CPAllotmentIntimation28122026.pdf",
+     "filed_at": "2026-12-28T18:20:50+05:30"
+    }
+   ],
+   "price_change_pct": null,
+   "volume_multiple": null,
+   "price_date": null
+  },
+  {
+   "id": "cf4d677ba0010fb6b771a19ad14a76e7f6e31c2d",
+   "symbol": "DMART",
+   "company": "Avenue Supermarts Limited",
+   "category": "litigation",
+   "tier": "critical",
+   "first_at": "2026-12-28T18:17:57+05:30",
+   "last_at": "2026-12-28T18:17:57+05:30",
+   "headline": "Action(s) initiated or orders passed",
+   "summary": "Company received a tax demand of Rs. 10.55 crores, interest of Rs. 8.41 crores, and penalty of Rs. 1.05 crores from Deputy Commissioner of…",
+   "results": null,
+   "profile": null,
+   "documents": [
+    {
+     "title": "Action(s) initiated or orders passed",
+     "url": "https://nsearchives.nseindia.in/corporate/DMART_28122026181735_ASLInitmationReg30_28122026_GST.pdf",
+     "filed_at": "2026-12-28T18:17:57+05:30"
+    }
+   ],
+   "price_change_pct": null,
+   "volume_multiple": null,
+   "price_date": null
+  },
+  {
+   "id": "f6888c8f472bd8fac84a954f845d6261e32c405c",
+   "symbol": "BHARTIARTL",
+   "company": "Bharti Airtel Limited",
+   "category": "litigation",
+   "tier": "critical",
+   "first_at": "2026-12-28T17:36:15+05:30",
+   "last_at": "2026-12-28T17:36:15+05:30",
+   "headline": "Action(s) taken or orders passed",
+   "summary": "Airtel received a Dec 28, 2026 notice from DoT imposing a penalty of Rs. 618,000 for alleged EMF self-certification norm violations, and…",
+   "results": null,
+   "profile": null,
+   "documents": [
+    {
+     "title": "Action(s) taken or orders passed",
+     "url": "https://nsearchives.nseindia.in/corporate/BHARTIARTL_28122026173254_BhartiAirtelReg30disclosure.pdf",
+     "filed_at": "2026-12-28T17:36:15+05:30"
+    }
+   ],
+   "price_change_pct": null,
+   "volume_multiple": null,
+   "price_date": null
+  },
+  {
+   "id": "619fb8e1c0a2b8f3ed063094312b5edf480e7bb2",
+   "symbol": "ITC",
+   "company": "ITC Limited",
+   "category": "unclassified",
+   "tier": "routine",
+   "first_at": "2026-12-28T16:49:29+05:30",
+   "last_at": "2026-12-28T16:49:29+05:30",
+   "headline": "The Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015",
+   "summary": null,
+   "results": null,
+   "profile": null,
+   "documents": [
+    {
+     "title": "The Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015",
+     "url": "https://nsearchives.nseindia.in/corporate/ITC_28122026164917_SEIntimation.pdf",
+     "filed_at": "2026-12-28T16:49:29+05:30"
+    }
+   ],
+   "price_change_pct": null,
+   "volume_multiple": null,
+   "price_date": null
+  },
+  {
+   "id": "2b0b698888b3e3192641278dd237ec35a819f3cb",
+   "symbol": "IRCTC",
+   "company": "Indian Railway Catering And Tourism Corporation Limited",
+   "category": "unclassified",
+   "tier": "routine",
+   "first_at": "2026-12-28T16:33:59+05:30",
+   "last_at": "2026-12-28T16:33:59+05:30",
+   "headline": "The Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015",
+   "summary": null,
+   "results": null,
+   "profile": null,
+   "documents": [
+    {
+     "title": "The Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015",
+     "url": "https://nsearchives.nseindia.in/corporate/IRCTC_28122026163320_TradingWindowClosureSTEX31122026.pdf",
+     "filed_at": "2026-12-28T16:33:59+05:30"
+    }
+   ],
+   "price_change_pct": null,
+   "volume_multiple": null,
+   "price_date": null
+  },
+  {
+   "id": "20bd12cea79255608dca2d276798ba8377e6c586",
+   "symbol": "DEEPAKNTR",
+   "company": "Deepak Nitrite Limited",
+   "category": "unclassified",
+   "tier": "routine",
+   "first_at": "2026-12-28T16:19:31+05:30",
+   "last_at": "2026-12-28T16:19:31+05:30",
+   "headline": "The Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015",
+   "summary": null,
+   "results": null,
+   "profile": null,
+   "documents": [
+    {
+     "title": "The Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015",
+     "url": "https://nsearchives.nseindia.in/corporate/DEEPAKNTR_28122026161854_NSE-TW-Letter-31-12-26.pdf",
+     "filed_at": "2026-12-28T16:19:31+05:30"
+    }
+   ],
+   "price_change_pct": null,
+   "volume_multiple": null,
+   "price_date": null
+  },
+  {
+   "id": "750b2df2458c91e14c7fc46d2601b7eb476e1031",
+   "symbol": "POLYCAB",
+   "company": "Polycab India Limited",
+   "category": "unclassified",
+   "tier": "routine",
+   "first_at": "2026-12-28T16:08:14+05:30",
+   "last_at": "2026-12-28T16:08:14+05:30",
+   "headline": "The Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015",
+   "summary": null,
+   "results": null,
+   "profile": null,
+   "documents": [
+    {
+     "title": "The Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015",
+     "url": "https://nsearchives.nseindia.in/corporate/POLYCAB_28122026160632_Intimation_Trading_Window_Closure.pdf",
+     "filed_at": "2026-12-28T16:08:14+05:30"
+    }
+   ],
+   "price_change_pct": null,
+   "volume_multiple": null,
+   "price_date": null
+  },
+  {
+   "id": "1fdc539016140d4d636a575e67c99629c7281832",
+   "symbol": "PERSISTENT",
+   "company": "Persistent Systems Limited",
+   "category": "management_change",
+   "tier": "critical",
+   "first_at": "2026-12-28T13:37:33+05:30",
+   "last_at": "2026-12-28T13:37:33+05:30",
+   "headline": "Appointment of Reappointment of Ms. Avani Davda as Non- Executive Independent Director of the company w.e.f. December 28, 2026",
+   "summary": null,
+   "results": null,
+   "profile": {
+    "name": "Ms. Avani Davda",
+    "role": "Independent Director",
+    "change": "appointed",
+    "effective_date": "December 28, 2026",
+    "background": "Ms. Davda is a distinguished business leader with broad experience across the consumer, retail and hospitality sectors. She is recognised for shaping premium brands, leading transformation and building differentiated consumer experiences at scale.",
+    "prior_roles": [
+     "business leader across consumer, retail and hospitality sectors"
+    ]
+   },
+   "documents": [
+    {
+     "title": "Appointment of Reappointment of Ms. Avani Davda as Non- Executive Independent Director of the company w.e.f. December 28, 2026",
+     "url": "https://nsearchives.nseindia.in/corporate/PERSISTENTUSER1_28122026133720_PSL_UpdateonthechangeinDirectorshipoftheCompanysigned.pdf",
+     "filed_at": "2026-12-28T13:37:33+05:30"
+    }
+   ],
+   "price_change_pct": 1.2,
+   "volume_multiple": 0.5,
+   "price_date": "2026-12-28"
+  },
   {
    "id": "5344539f1b2c91706cdbbdfdeaca9837f76444cc",
    "symbol": "IRCTC",
@@ -8,7 +201,7 @@
    "category": "dividend",
    "tier": "notable",
    "first_at": "2026-12-28T12:25:38+05:30",
-   "last_at": "2026-12-28T12:25:38+05:30",
+   "last_at": "2026-12-28T12:58:25+05:30",
    "headline": "Board of Directors at its meeting held on December 28, 2026, declared Interim Dividend of Rs. 6 per equity share",
    "summary": "Board declared an interim dividend of Rs. 6 per equity share for FY 2026-27, with record date set for January 1, 2027.",
    "results": null,
@@ -18,11 +211,44 @@
      "title": "Board of Directors at its meeting held on December 28, 2026, declared Interim Dividend of Rs. 6 per equity share",
      "url": "https://nsearchives.nseindia.in/corporate/IRCTC_28122026122441_Outcome28122026.pdf",
      "filed_at": "2026-12-28T12:25:38+05:30"
+    },
+    {
+     "title": "Record date for the purpose of Dividend is 01-Jan-2027",
+     "url": "https://nsearchives.nseindia.in/corporate/IRCTC_28122026123014_Outcome28122026.pdf",
+     "filed_at": "2026-12-28T12:30:32+05:30"
+    },
+    {
+     "title": "Communication regarding Tax Deducted at Source (TDS) on Interim Dividend for the Financial Year 2026-27",
+     "url": "https://nsearchives.nseindia.in/corporate/IRCTC_28122026125709_STXTDSDEC2026.pdf",
+     "filed_at": "2026-12-28T12:58:25+05:30"
     }
    ],
-   "price_change_pct": null,
-   "volume_multiple": null,
-   "price_date": null
+   "price_change_pct": -0.4,
+   "volume_multiple": 1.0,
+   "price_date": "2026-12-28"
+  },
+  {
+   "id": "4f28680e2b973300f5ec048c77aeb9115eef786b",
+   "symbol": "IRCTC",
+   "company": "Indian Railway Catering And Tourism Corporation Limited",
+   "category": "litigation",
+   "tier": "critical",
+   "first_at": "2026-12-28T12:34:15+05:30",
+   "last_at": "2026-12-28T12:34:15+05:30",
+   "headline": "General Updates",
+   "summary": "IRCTC informed exchanges that its Board noted fines of ₹12.15 lakh each from NSE and BSE for non-compliance with SEBI LODR regulations…",
+   "results": null,
+   "profile": null,
+   "documents": [
+    {
+     "title": "General Updates",
+     "url": "https://nsearchives.nseindia.in/corporate/IRCTC_28122026123359_BoardCommentonStockExchangepenalty.pdf",
+     "filed_at": "2026-12-28T12:34:15+05:30"
+    }
+   ],
+   "price_change_pct": -0.4,
+   "volume_multiple": 1.0,
+   "price_date": "2026-12-28"
   },
   {
    "id": "99f70269fe3ca40576d3fc2048c057912cddec15",
@@ -50,9 +276,9 @@
      "filed_at": "2026-12-28T10:18:02+05:30"
     }
    ],
-   "price_change_pct": null,
-   "volume_multiple": null,
-   "price_date": null
+   "price_change_pct": -0.4,
+   "volume_multiple": 1.0,
+   "price_date": "2026-12-28"
   },
   {
    "id": "f7e4eecfcc4a7552278ee1345c2c674da4b9a184",
@@ -73,9 +299,9 @@
      "filed_at": "2026-12-28T09:47:45+05:30"
     }
    ],
-   "price_change_pct": null,
-   "volume_multiple": null,
-   "price_date": null
+   "price_change_pct": 0.0,
+   "volume_multiple": 0.8,
+   "price_date": "2026-12-28"
   },
   {
    "id": "8155955654869900dd1f5f3f66afb86bc640fe85",
@@ -96,9 +322,9 @@
      "filed_at": "2026-12-26T20:28:37+05:30"
     }
    ],
-   "price_change_pct": null,
-   "volume_multiple": null,
-   "price_date": null
+   "price_change_pct": 0.9,
+   "volume_multiple": 0.6,
+   "price_date": "2026-12-28"
   },
   {
    "id": "13d19ccee7acc00d29ccd8d54b5874ebc1fc128e",
@@ -119,9 +345,9 @@
      "filed_at": "2026-12-25T15:22:13+05:30"
     }
    ],
-   "price_change_pct": null,
-   "volume_multiple": null,
-   "price_date": null
+   "price_change_pct": 0.3,
+   "volume_multiple": 0.3,
+   "price_date": "2026-12-28"
   },
   {
    "id": "99f9701a99973b73b4b2a2db6d7c6f66d9648cd0",
@@ -142,9 +368,9 @@
      "filed_at": "2026-12-24T22:57:39+05:30"
     }
    ],
-   "price_change_pct": null,
-   "volume_multiple": null,
-   "price_date": null
+   "price_change_pct": 0.3,
+   "volume_multiple": 0.6,
+   "price_date": "2026-12-28"
   },
   {
    "id": "1274df641d8ce3363a7025dd27e271e8f1f5d328",
@@ -165,9 +391,9 @@
      "filed_at": "2026-12-24T22:22:46+05:30"
     }
    ],
-   "price_change_pct": null,
-   "volume_multiple": null,
-   "price_date": null
+   "price_change_pct": 1.2,
+   "volume_multiple": 0.5,
+   "price_date": "2026-12-28"
   },
   {
    "id": "dec94d6e3e1229f854dc78e91efd3fa810f2950b",
@@ -188,9 +414,9 @@
      "filed_at": "2026-12-24T20:59:19+05:30"
     }
    ],
-   "price_change_pct": null,
-   "volume_multiple": null,
-   "price_date": null
+   "price_change_pct": 0.9,
+   "volume_multiple": 0.4,
+   "price_date": "2026-12-28"
   },
   {
    "id": "fe672720db56955d7b073e3a13c158f349d9605e",
@@ -239,9 +465,9 @@
      "filed_at": "2026-12-24T16:09:24+05:30"
     }
    ],
-   "price_change_pct": null,
-   "volume_multiple": null,
-   "price_date": null
+   "price_change_pct": 0.3,
+   "volume_multiple": 0.3,
+   "price_date": "2026-12-28"
   },
   {
    "id": "9ea099bdedb4f1a5280eb1ee7e0fde5e67b35992",
@@ -6364,32 +6590,27 @@
    "price_date": "2026-11-02"
   },
   {
-   "id": "f363596e48367be5f1962f7c6a9c2bba826f0229",
+   "id": "8ba6fd6a52be6ae09121c1652af822f3ae2d4180",
    "symbol": "BHARTIARTL",
    "company": "Bharti Airtel Limited",
    "category": "litigation",
    "tier": "critical",
-   "first_at": "2026-10-29T13:42:21+05:30",
+   "first_at": "2026-10-30T22:40:24+05:30",
    "last_at": "2026-10-30T22:40:24+05:30",
    "headline": "Action(s) taken or orders passed",
-   "summary": "DoT Karnataka imposed a penalty of Rs. 2.14 lakh on Bharti Airtel for alleged subscriber verification norm violations in August 2026, and…",
+   "summary": "TRAI levied a financial disincentive of INR 54.06 lakh on Bharti Airtel for alleged non-compliance with Telecom Commercial Communications…",
    "results": null,
    "profile": null,
    "documents": [
-    {
-     "title": "Action(s) taken or orders passed",
-     "url": "https://nsearchives.nseindia.com/corporate/BHARTIARTL_29102026134154_BhartiAirtelSTXIntimation.pdf",
-     "filed_at": "2026-10-29T13:42:21+05:30"
-    },
     {
      "title": "Action(s) taken or orders passed",
      "url": "https://nsearchives.nseindia.com/corporate/BHARTIARTL_30102026223927_BhartiAirtelSTXdisclosure.pdf",
      "filed_at": "2026-10-30T22:40:24+05:30"
     }
    ],
-   "price_change_pct": 1.2,
-   "volume_multiple": 0.7,
-   "price_date": "2026-10-29"
+   "price_change_pct": 0.8,
+   "volume_multiple": 0.8,
+   "price_date": "2026-11-02"
   },
   {
    "id": "3a3b30ab2988e07cb8fdbbfca35898cd4b0bfb2e",
@@ -6461,32 +6682,27 @@
    "price_date": "2026-11-02"
   },
   {
-   "id": "ff8ff37786072fe4fa748307ea0ec26546c5be1f",
+   "id": "2aa8f1081d3cbf8c2ac606b963d0652faefb85c5",
    "symbol": "INFY",
    "company": "Infosys Limited",
    "category": "press_release",
    "tier": "notable",
-   "first_at": "2026-10-29T15:05:32+05:30",
+   "first_at": "2026-10-30T18:50:50+05:30",
    "last_at": "2026-10-30T18:50:50+05:30",
-   "headline": "Winners of Qorus-Infosys Finacle Banking Innovation Awards 2026 Announced",
-   "summary": "Infosys Finacle and Qorus announced 37 winners across 10 innovation categories from 538 projects submitted by 206 institutions in 68…",
+   "headline": "Infosys Announces Expansion of Pocharam Development Center in Hyderabad",
+   "summary": "Infosys inaugurated a new 1.1 million sq. ft. software development block at its Pocharam campus in Hyderabad, adding 10,000 seats to…",
    "results": null,
    "profile": null,
    "documents": [
-    {
-     "title": "Winners of Qorus-Infosys Finacle Banking Innovation Awards 2026 Announced",
-     "url": "https://nsearchives.nseindia.com/corporate/INFY_29102026150417_PR_29102026.pdf",
-     "filed_at": "2026-10-29T15:05:32+05:30"
-    },
     {
      "title": "Infosys Announces Expansion of Pocharam Development Center in Hyderabad",
      "url": "https://nsearchives.nseindia.com/corporate/INFY_30102026185037_PR_30102026.pdf",
      "filed_at": "2026-10-30T18:50:50+05:30"
     }
    ],
-   "price_change_pct": 2.1,
+   "price_change_pct": -2.0,
    "volume_multiple": 0.8,
-   "price_date": "2026-10-29"
+   "price_date": "2026-11-02"
   },
   {
    "id": "33e91d0abe3d376c3bac24895cad40b9dbbcdacd",
@@ -6730,23 +6946,18 @@
    "price_date": "2026-10-30"
   },
   {
-   "id": "857e6075e28b0862e15c3e0b20a3683c9b5eaeff",
+   "id": "5dac31286d32e279e8388f4e84c95e4fd1ca9288",
    "symbol": "DEEPAKNTR",
    "company": "Deepak Nitrite Limited",
    "category": "results",
    "tier": "critical",
-   "first_at": "2026-10-29T18:41:23+05:30",
+   "first_at": "2026-10-29T22:14:44+05:30",
    "last_at": "2026-10-29T22:14:44+05:30",
-   "headline": "The financial results for the period ended September 30, 2026",
+   "headline": "General Updates- Q2 & H1 FY2027 Results Presentation",
    "summary": null,
    "results": null,
    "profile": null,
    "documents": [
-    {
-     "title": "The financial results for the period ended September 30, 2026",
-     "url": "https://nsearchives.nseindia.com/corporate/DEEPAKNTR_29102026183918_NSE-29-10-2026-bm-ufr.pdf",
-     "filed_at": "2026-10-29T18:41:23+05:30"
-    },
     {
      "title": "General Updates- Q2 & H1 FY2027 Results Presentation",
      "url": "https://nsearchives.nseindia.com/corporate/DEEPAKNTR_29102026221311_DNL_-_Q2_FY27_Results_Presentation_V2.pdf",
@@ -6779,315 +6990,6 @@
    "price_change_pct": 0.8,
    "volume_multiple": 1.7,
    "price_date": "2026-10-30"
-  },
-  {
-   "id": "c7ca99b8cb31cd61cec8bd446743998553978b6a",
-   "symbol": "DMART",
-   "company": "Avenue Supermarts Limited",
-   "category": "fund_raise",
-   "tier": "notable",
-   "first_at": "2026-10-29T17:40:50+05:30",
-   "last_at": "2026-10-29T17:40:50+05:30",
-   "headline": "Allotment of Commercial Paper of Rs. 200 crores",
-   "summary": "Avenue Supermarts allotted Rs. 200 crores of unsecured Commercial Paper due 11th December 2026 at 7.20% interest, rated ICRA A1+.",
-   "results": null,
-   "profile": null,
-   "documents": [
-    {
-     "title": "Allotment of Commercial Paper of Rs. 200 crores",
-     "url": "https://nsearchives.nseindia.com/corporate/DMART_29102026173942_CPAllotmentIntimation29102026.pdf",
-     "filed_at": "2026-10-29T17:40:50+05:30"
-    }
-   ],
-   "price_change_pct": 0.8,
-   "volume_multiple": 0.4,
-   "price_date": "2026-10-30"
-  },
-  {
-   "id": "3269790749d5bbcbf358626a643536814d6183b7",
-   "symbol": "ASIANPAINT",
-   "company": "Asian Paints Limited",
-   "category": "investor_meetings",
-   "tier": "routine",
-   "first_at": "2026-10-29T16:45:56+05:30",
-   "last_at": "2026-10-29T16:45:56+05:30",
-   "headline": "Investor Presentation",
-   "summary": null,
-   "results": null,
-   "profile": null,
-   "documents": [
-    {
-     "title": "Investor Presentation",
-     "url": "https://nsearchives.nseindia.com/corporate/ASIANPAINT_29102026164544_SEIntimation_Investor_Presentation_Q2FY26-27pdfsigned.pdf",
-     "filed_at": "2026-10-29T16:45:56+05:30"
-    }
-   ],
-   "price_change_pct": 0.8,
-   "volume_multiple": 1.7,
-   "price_date": "2026-10-30"
-  },
-  {
-   "id": "299b6b209492354dcc733fe5137a26f836976504",
-   "symbol": "TRENT",
-   "company": "Trent Limited",
-   "category": "management_change",
-   "tier": "critical",
-   "first_at": "2026-10-29T16:32:13+05:30",
-   "last_at": "2026-10-29T16:32:13+05:30",
-   "headline": "Retirement of Mr. Noel N Tata as the Chairman",
-   "summary": null,
-   "results": null,
-   "profile": {
-    "name": "Mr. Noel N. Tata",
-    "role": "Chairman and Director",
-    "change": "retired",
-    "effective_date": "close of business hours on 11th November 2026",
-    "background": "Mr. Tata has been associated with the Company since 1997 and has provided exemplary leadership and strategic direction throughout his tenure.",
-    "prior_roles": [
-     "Director and Chairman of the Company"
-    ]
-   },
-   "documents": [
-    {
-     "title": "Retirement of Mr. Noel N Tata as the Chairman",
-     "url": "https://nsearchives.nseindia.com/corporate/TRENT_29102026163122_AppointmentofDirector.pdf",
-     "filed_at": "2026-10-29T16:32:13+05:30"
-    },
-    {
-     "title": "Change in Director(s) of the company",
-     "url": "https://nsearchives.nseindia.com/corporate/TRENT_29102026163102_AppointmentofDirector.pdf",
-     "filed_at": "2026-10-29T16:32:13+05:30"
-    },
-    {
-     "title": "Appointment of Mr Rajiv Dube as Non- Executive Director of the company w.e.f. October 30, 2026",
-     "url": "https://nsearchives.nseindia.com/corporate/TRENT_29102026163044_AppointmentofDirector.pdf",
-     "filed_at": "2026-10-29T16:32:13+05:30"
-    },
-    {
-     "title": "Appointment of Mrs Kalpana Merchant as Non- Executive Independent Director of the company w.e.f. October 30, 2026",
-     "url": "https://nsearchives.nseindia.com/corporate/TRENT_29102026163140_AppointmentofDirector.pdf",
-     "filed_at": "2026-10-29T16:32:13+05:30"
-    }
-   ],
-   "price_change_pct": 5.4,
-   "volume_multiple": 3.9,
-   "price_date": "2026-10-30"
-  },
-  {
-   "id": "d4a678e1312a5fd98369a8fa76717fb23911cf17",
-   "symbol": "TRENT",
-   "company": "Trent Limited",
-   "category": "results",
-   "tier": "critical",
-   "first_at": "2026-10-29T16:08:05+05:30",
-   "last_at": "2026-10-29T16:21:37+05:30",
-   "headline": "Outcome of Board Meeting held today i.e. 29th October 2026",
-   "summary": null,
-   "results": null,
-   "profile": null,
-   "documents": [
-    {
-     "title": "Outcome of Board Meeting held today i.e. 29th October 2026",
-     "url": "https://nsearchives.nseindia.com/corporate/TRENT_29102026160446_DraftOutcomeofBM.pdf",
-     "filed_at": "2026-10-29T16:08:05+05:30"
-    },
-    {
-     "title": "A press release dated October 29, 2026, titled \"Press Release on Unaudited Financial Results (Standalone and Consolidated) for thesecond quarter and half-year ended 30th September 2026",
-     "url": "https://nsearchives.nseindia.com/corporate/TRENT_29102026162053_PressReleaseOct2026.pdf",
-     "filed_at": "2026-10-29T16:21:37+05:30"
-    }
-   ],
-   "price_change_pct": 5.4,
-   "volume_multiple": 3.9,
-   "price_date": "2026-10-30"
-  },
-  {
-   "id": "e2bd816f932a8db81c70126d0dab477ef3965289",
-   "symbol": "TRENT",
-   "company": "Trent Limited",
-   "category": "investor_meetings",
-   "tier": "routine",
-   "first_at": "2026-10-29T16:17:38+05:30",
-   "last_at": "2026-10-29T16:17:38+05:30",
-   "headline": "Investor Presentation",
-   "summary": null,
-   "results": null,
-   "profile": null,
-   "documents": [
-    {
-     "title": "Investor Presentation",
-     "url": "https://nsearchives.nseindia.com/corporate/TRENT_29102026161637_InvestorPresentationQ2FY27.pdf",
-     "filed_at": "2026-10-29T16:17:38+05:30"
-    }
-   ],
-   "price_change_pct": 5.4,
-   "volume_multiple": 3.9,
-   "price_date": "2026-10-30"
-  },
-  {
-   "id": "c3203ec726ab2f81a19dedf98c3854c28d3e0fc1",
-   "symbol": "KPITTECH",
-   "company": "KPIT Technologies Limited",
-   "category": "results",
-   "tier": "critical",
-   "first_at": "2026-10-29T15:33:13+05:30",
-   "last_at": "2026-10-29T15:33:13+05:30",
-   "headline": "Copy of Newspaper Publication of Unaudited Consolidated Financial Results for the quarter and half year ended September 30, 2026",
-   "summary": null,
-   "results": null,
-   "profile": null,
-   "documents": [
-    {
-     "title": "Copy of Newspaper Publication of Unaudited Consolidated Financial Results for the quarter and half year ended September 30, 2026",
-     "url": "https://nsearchives.nseindia.com/corporate/KPITTECH_29102026153248_Newspaper_Publication_Signed.pdf",
-     "filed_at": "2026-10-29T15:33:13+05:30"
-    }
-   ],
-   "price_change_pct": -2.5,
-   "volume_multiple": 0.5,
-   "price_date": "2026-10-30"
-  },
-  {
-   "id": "f4bed4694744b865c8252c28c780094d507a8867",
-   "symbol": "INFY",
-   "company": "Infosys Limited",
-   "category": "unclassified",
-   "tier": "routine",
-   "first_at": "2026-10-29T15:15:01+05:30",
-   "last_at": "2026-10-29T15:15:01+05:30",
-   "headline": "Copy of Newspaper Publication",
-   "summary": null,
-   "results": null,
-   "profile": null,
-   "documents": [
-    {
-     "title": "Copy of Newspaper Publication",
-     "url": "https://nsearchives.nseindia.com/corporate/INFY_29102026151445_SE_intimation_Newspaper_ad_2.pdf",
-     "filed_at": "2026-10-29T15:15:01+05:30"
-    }
-   ],
-   "price_change_pct": 2.1,
-   "volume_multiple": 0.8,
-   "price_date": "2026-10-29"
-  },
-  {
-   "id": "b573120c4de2b72051103bbd7bee2089c89943f4",
-   "symbol": "ASIANPAINT",
-   "company": "Asian Paints Limited",
-   "category": "press_release",
-   "tier": "notable",
-   "first_at": "2026-10-29T14:14:43+05:30",
-   "last_at": "2026-10-29T14:14:43+05:30",
-   "headline": "Please find enclosed the Press Release on the performance of the Company for the quarter and half year ended 30th September 2026",
-   "summary": "Board approved audited standalone and unaudited consolidated financial results for Q2 and H1 FY27, and an interim dividend of Rs. 5.75 per…",
-   "results": null,
-   "profile": null,
-   "documents": [
-    {
-     "title": "Please find enclosed the Press Release on the performance of the Company for the quarter and half year ended 30th September 2026",
-     "url": "https://nsearchives.nseindia.com/corporate/ASIANPAINT_29102026141409_OutcomeofBM29102026signed.pdf",
-     "filed_at": "2026-10-29T14:14:43+05:30"
-    }
-   ],
-   "price_change_pct": 0.8,
-   "volume_multiple": 3.7,
-   "price_date": "2026-10-29"
-  },
-  {
-   "id": "ab8a387faa308369f7a896ffbb86760ed4308aee",
-   "symbol": "ASIANPAINT",
-   "company": "Asian Paints Limited",
-   "category": "dividend",
-   "tier": "notable",
-   "first_at": "2026-10-29T14:12:34+05:30",
-   "last_at": "2026-10-29T14:12:34+05:30",
-   "headline": "The Board of Directors at their meeting held today i.e., 29th October 2026, has, inter alia, approved the payment of interim dividend of Rs. 5.75 (Rupees five and paise seventy-five only) per equity share of the face value of Re. 1 each for the financial year ending 31st March 2027",
-   "summary": "Board approved interim dividend of Rs. 5.75 per share (face value Re. 1) for FY ending 31 March 2027, record date 4 November 2026, payment…",
-   "results": null,
-   "profile": null,
-   "documents": [
-    {
-     "title": "The Board of Directors at their meeting held today i.e., 29th October 2026, has, inter alia, approved the payment of interim dividend of Rs. 5.75 (Rupees five and paise seventy-five only) per equity share of the face value of Re. 1 each for the financial year ending 31st March 2027",
-     "url": "https://nsearchives.nseindia.com/corporate/ASIANPAINT_29102026141215_OutcomeofBM29102026signed.pdf",
-     "filed_at": "2026-10-29T14:12:34+05:30"
-    }
-   ],
-   "price_change_pct": 0.8,
-   "volume_multiple": 3.7,
-   "price_date": "2026-10-29"
-  },
-  {
-   "id": "780fb9347a0736c396d110e6156495084f3804e7",
-   "symbol": "ASIANPAINT",
-   "company": "Asian Paints Limited",
-   "category": "results",
-   "tier": "critical",
-   "first_at": "2026-10-29T14:04:43+05:30",
-   "last_at": "2026-10-29T14:10:22+05:30",
-   "headline": "The financial results for the period ended September 30, 2026",
-   "summary": null,
-   "results": {
-    "status": "ok",
-    "layout": "corporate",
-    "basis": "consolidated",
-    "period_end": "2026-09-30",
-    "metrics": {
-     "Revenue": {
-      "current": 9976.51,
-      "prev_q": 10541.94,
-      "year_ago": 8531.27,
-      "qoq_pct": -5.4,
-      "yoy_pct": 16.9
-     },
-     "EBITDA": {
-      "current": 1599.06,
-      "prev_q": 2206.92,
-      "year_ago": 1541.68,
-      "qoq_pct": -27.5,
-      "yoy_pct": 3.7
-     },
-     "PBT": {
-      "current": 1477.78,
-      "prev_q": 2095.75,
-      "year_ago": 1391.52,
-      "qoq_pct": -29.5,
-      "yoy_pct": 6.2
-     },
-     "PAT": {
-      "current": 1085.35,
-      "prev_q": 1559.45,
-      "year_ago": 1018.23,
-      "qoq_pct": -30.4,
-      "yoy_pct": 6.6
-     }
-    },
-    "not_applicable": [],
-    "missing": [],
-    "verified": true,
-    "mismatches": [],
-    "unit": "₹ Cr"
-   },
-   "profile": null,
-   "documents": [
-    {
-     "title": "The financial results for the period ended September 30, 2026",
-     "url": "https://nsearchives.nseindia.com/corporate/ASIANPAINT_29102026140213_OutcomeofBM29102026signed.pdf",
-     "filed_at": "2026-10-29T14:04:43+05:30"
-    },
-    {
-     "title": "The Board of Directors at its meeting held today i.e., 29th October 2026, has, inter alia, approved the audited standalone and unaudited consolidated financial results of the Company for the quarter and half year ended 30th September 2026 and payment of interim dividend of Rs. 5.75 (Rupees five and paise seventy-five only) per equity share of the face value of Re. 1 each for the financial year ending 31st March 2027",
-     "url": "https://nsearchives.nseindia.com/corporate/ASIANPAINT_29102026140642_OutcomeofBM29102026signed.pdf",
-     "filed_at": "2026-10-29T14:08:00+05:30"
-    },
-    {
-     "title": "The Board of Directors at its meeting held today i.e., 29th October 2026, has, inter alia, approved the audited standalone and unaudited consolidated financial results of the Company for the quarter and half year ended 30th September 2026 and payment of interim dividend of Rs. 5.75 (Rupees five and paise seventy-five only) per equity share of the face value of Re. 1 each for the financial year ending 31st March 2027",
-     "url": "https://nsearchives.nseindia.com/corporate/ASIANPAINT_29102026140936_OutcomeofBM29102026signed.pdf",
-     "filed_at": "2026-10-29T14:10:22+05:30"
-    }
-   ],
-   "price_change_pct": 0.8,
-   "volume_multiple": 3.7,
-   "price_date": "2026-10-29"
   }
  ]
 }
