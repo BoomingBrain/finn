@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-28T18:52:17.423861+05:30",
+ "as_of": "2026-12-29T05:00:38.549603+05:30",
  "events": [
   {
    "id": "fe2b70ac3a7c57438645b97eb89a907ffaaf4423",
@@ -190,9 +190,9 @@
      "filed_at": "2026-12-28T13:37:33+05:30"
     }
    ],
-   "price_change_pct": 1.2,
-   "volume_multiple": 0.5,
-   "price_date": "2026-12-28"
+   "price_change_pct": null,
+   "volume_multiple": null,
+   "price_date": null
   },
   {
    "id": "5344539f1b2c91706cdbbdfdeaca9837f76444cc",
@@ -223,9 +223,9 @@
      "filed_at": "2026-12-28T12:58:25+05:30"
     }
    ],
-   "price_change_pct": -0.4,
-   "volume_multiple": 1.0,
-   "price_date": "2026-12-28"
+   "price_change_pct": null,
+   "volume_multiple": null,
+   "price_date": null
   },
   {
    "id": "4f28680e2b973300f5ec048c77aeb9115eef786b",
@@ -246,9 +246,9 @@
      "filed_at": "2026-12-28T12:34:15+05:30"
     }
    ],
-   "price_change_pct": -0.4,
-   "volume_multiple": 1.0,
-   "price_date": "2026-12-28"
+   "price_change_pct": null,
+   "volume_multiple": null,
+   "price_date": null
   },
   {
    "id": "99f70269fe3ca40576d3fc2048c057912cddec15",
@@ -276,9 +276,9 @@
      "filed_at": "2026-12-28T10:18:02+05:30"
     }
    ],
-   "price_change_pct": -0.4,
-   "volume_multiple": 1.0,
-   "price_date": "2026-12-28"
+   "price_change_pct": null,
+   "volume_multiple": null,
+   "price_date": null
   },
   {
    "id": "f7e4eecfcc4a7552278ee1345c2c674da4b9a184",
@@ -299,9 +299,9 @@
      "filed_at": "2026-12-28T09:47:45+05:30"
     }
    ],
-   "price_change_pct": 0.0,
-   "volume_multiple": 0.8,
-   "price_date": "2026-12-28"
+   "price_change_pct": null,
+   "volume_multiple": null,
+   "price_date": null
   },
   {
    "id": "8155955654869900dd1f5f3f66afb86bc640fe85",
@@ -322,9 +322,9 @@
      "filed_at": "2026-12-26T20:28:37+05:30"
     }
    ],
-   "price_change_pct": 0.9,
-   "volume_multiple": 0.6,
-   "price_date": "2026-12-28"
+   "price_change_pct": null,
+   "volume_multiple": null,
+   "price_date": null
   },
   {
    "id": "13d19ccee7acc00d29ccd8d54b5874ebc1fc128e",
@@ -345,9 +345,9 @@
      "filed_at": "2026-12-25T15:22:13+05:30"
     }
    ],
-   "price_change_pct": 0.3,
-   "volume_multiple": 0.3,
-   "price_date": "2026-12-28"
+   "price_change_pct": null,
+   "volume_multiple": null,
+   "price_date": null
   },
   {
    "id": "99f9701a99973b73b4b2a2db6d7c6f66d9648cd0",
@@ -368,9 +368,9 @@
      "filed_at": "2026-12-24T22:57:39+05:30"
     }
    ],
-   "price_change_pct": 0.3,
-   "volume_multiple": 0.6,
-   "price_date": "2026-12-28"
+   "price_change_pct": null,
+   "volume_multiple": null,
+   "price_date": null
   },
   {
    "id": "1274df641d8ce3363a7025dd27e271e8f1f5d328",
@@ -391,9 +391,9 @@
      "filed_at": "2026-12-24T22:22:46+05:30"
     }
    ],
-   "price_change_pct": 1.2,
-   "volume_multiple": 0.5,
-   "price_date": "2026-12-28"
+   "price_change_pct": null,
+   "volume_multiple": null,
+   "price_date": null
   },
   {
    "id": "dec94d6e3e1229f854dc78e91efd3fa810f2950b",
@@ -414,9 +414,9 @@
      "filed_at": "2026-12-24T20:59:19+05:30"
     }
    ],
-   "price_change_pct": 0.9,
-   "volume_multiple": 0.4,
-   "price_date": "2026-12-28"
+   "price_change_pct": null,
+   "volume_multiple": null,
+   "price_date": null
   },
   {
    "id": "fe672720db56955d7b073e3a13c158f349d9605e",
@@ -465,9 +465,9 @@
      "filed_at": "2026-12-24T16:09:24+05:30"
     }
    ],
-   "price_change_pct": 0.3,
-   "volume_multiple": 0.3,
-   "price_date": "2026-12-28"
+   "price_change_pct": null,
+   "volume_multiple": null,
+   "price_date": null
   },
   {
    "id": "9ea099bdedb4f1a5280eb1ee7e0fde5e67b35992",
@@ -6943,52 +6943,6 @@
    ],
    "price_change_pct": 0.9,
    "volume_multiple": 3.4,
-   "price_date": "2026-10-30"
-  },
-  {
-   "id": "5dac31286d32e279e8388f4e84c95e4fd1ca9288",
-   "symbol": "DEEPAKNTR",
-   "company": "Deepak Nitrite Limited",
-   "category": "results",
-   "tier": "critical",
-   "first_at": "2026-10-29T22:14:44+05:30",
-   "last_at": "2026-10-29T22:14:44+05:30",
-   "headline": "General Updates- Q2 & H1 FY2027 Results Presentation",
-   "summary": null,
-   "results": null,
-   "profile": null,
-   "documents": [
-    {
-     "title": "General Updates- Q2 & H1 FY2027 Results Presentation",
-     "url": "https://nsearchives.nseindia.com/corporate/DEEPAKNTR_29102026221311_DNL_-_Q2_FY27_Results_Presentation_V2.pdf",
-     "filed_at": "2026-10-29T22:14:44+05:30"
-    }
-   ],
-   "price_change_pct": 2.9,
-   "volume_multiple": 24.1,
-   "price_date": "2026-10-30"
-  },
-  {
-   "id": "9fd51fb7b1d71a5e57ce755e59ee6530b859dde7",
-   "symbol": "ASIANPAINT",
-   "company": "Asian Paints Limited",
-   "category": "earnings_call",
-   "tier": "routine",
-   "first_at": "2026-10-29T21:18:39+05:30",
-   "last_at": "2026-10-29T21:18:39+05:30",
-   "headline": "Link of Recording",
-   "summary": null,
-   "results": null,
-   "profile": null,
-   "documents": [
-    {
-     "title": "Link of Recording",
-     "url": "https://nsearchives.nseindia.com/corporate/ASIANPAINT_29102026211830_SE_intimation__Audio_Recording_Q2FY26-27signed.pdf",
-     "filed_at": "2026-10-29T21:18:39+05:30"
-    }
-   ],
-   "price_change_pct": 0.8,
-   "volume_multiple": 1.7,
    "price_date": "2026-10-30"
   }
  ]
