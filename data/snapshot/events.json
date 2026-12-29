@@ -1,6 +1,29 @@
 {
- "as_of": "2026-12-29T05:00:38.549603+05:30",
+ "as_of": "2026-12-29T15:14:52.534664+05:30",
  "events": [
+  {
+   "id": "b5e33e5cf67f557cc21b128383d25273851c256e",
+   "symbol": "ASIANPAINT",
+   "company": "Asian Paints Limited",
+   "category": "litigation",
+   "tier": "critical",
+   "first_at": "2026-12-29T13:41:11+05:30",
+   "last_at": "2026-12-29T13:41:11+05:30",
+   "headline": "An order has been passed under section 73 of the Central Goods and Services Act 2017 and Integrated Goods and Services Act, 2017, imposing penalty",
+   "summary": "Deputy Excise and Taxation Commissioner imposed a demand of Rs.1,00,57,645 tax, Rs.77,37,496 interest, and Rs.10,05,765 penalty for FY…",
+   "results": null,
+   "profile": null,
+   "documents": [
+    {
+     "title": "An order has been passed under section 73 of the Central Goods and Services Act 2017 and Integrated Goods and Services Act, 2017, imposing penalty",
+     "url": "https://nsearchives.nseindia.in/corporate/ASIANPAINT_29122026134034_Reg30IntimationPenaltyOrderHaryana_Signed.pdf",
+     "filed_at": "2026-12-29T13:41:11+05:30"
+    }
+   ],
+   "price_change_pct": null,
+   "volume_multiple": null,
+   "price_date": null
+  },
   {
    "id": "fe2b70ac3a7c57438645b97eb89a907ffaaf4423",
    "symbol": "DMART",
@@ -190,9 +213,9 @@
      "filed_at": "2026-12-28T13:37:33+05:30"
     }
    ],
-   "price_change_pct": null,
-   "volume_multiple": null,
-   "price_date": null
+   "price_change_pct": 1.2,
+   "volume_multiple": 0.5,
+   "price_date": "2026-12-28"
   },
   {
    "id": "5344539f1b2c91706cdbbdfdeaca9837f76444cc",
@@ -223,9 +246,9 @@
      "filed_at": "2026-12-28T12:58:25+05:30"
     }
    ],
-   "price_change_pct": null,
-   "volume_multiple": null,
-   "price_date": null
+   "price_change_pct": -0.4,
+   "volume_multiple": 1.0,
+   "price_date": "2026-12-28"
   },
   {
    "id": "4f28680e2b973300f5ec048c77aeb9115eef786b",
@@ -246,9 +269,9 @@
      "filed_at": "2026-12-28T12:34:15+05:30"
     }
    ],
-   "price_change_pct": null,
-   "volume_multiple": null,
-   "price_date": null
+   "price_change_pct": -0.4,
+   "volume_multiple": 1.0,
+   "price_date": "2026-12-28"
   },
   {
    "id": "99f70269fe3ca40576d3fc2048c057912cddec15",
@@ -276,9 +299,9 @@
      "filed_at": "2026-12-28T10:18:02+05:30"
     }
    ],
-   "price_change_pct": null,
-   "volume_multiple": null,
-   "price_date": null
+   "price_change_pct": -0.4,
+   "volume_multiple": 1.0,
+   "price_date": "2026-12-28"
   },
   {
    "id": "f7e4eecfcc4a7552278ee1345c2c674da4b9a184",
@@ -299,9 +322,9 @@
      "filed_at": "2026-12-28T09:47:45+05:30"
     }
    ],
-   "price_change_pct": null,
-   "volume_multiple": null,
-   "price_date": null
+   "price_change_pct": 0.0,
+   "volume_multiple": 0.8,
+   "price_date": "2026-12-28"
   },
   {
    "id": "8155955654869900dd1f5f3f66afb86bc640fe85",
@@ -322,9 +345,9 @@
      "filed_at": "2026-12-26T20:28:37+05:30"
     }
    ],
-   "price_change_pct": null,
-   "volume_multiple": null,
-   "price_date": null
+   "price_change_pct": 0.9,
+   "volume_multiple": 0.6,
+   "price_date": "2026-12-28"
   },
   {
    "id": "13d19ccee7acc00d29ccd8d54b5874ebc1fc128e",
@@ -345,9 +368,9 @@
      "filed_at": "2026-12-25T15:22:13+05:30"
     }
    ],
-   "price_change_pct": null,
-   "volume_multiple": null,
-   "price_date": null
+   "price_change_pct": 0.3,
+   "volume_multiple": 0.3,
+   "price_date": "2026-12-28"
   },
   {
    "id": "99f9701a99973b73b4b2a2db6d7c6f66d9648cd0",
@@ -368,9 +391,9 @@
      "filed_at": "2026-12-24T22:57:39+05:30"
     }
    ],
-   "price_change_pct": null,
-   "volume_multiple": null,
-   "price_date": null
+   "price_change_pct": 0.3,
+   "volume_multiple": 0.5,
+   "price_date": "2026-12-28"
   },
   {
    "id": "1274df641d8ce3363a7025dd27e271e8f1f5d328",
@@ -391,9 +414,9 @@
      "filed_at": "2026-12-24T22:22:46+05:30"
     }
    ],
-   "price_change_pct": null,
-   "volume_multiple": null,
-   "price_date": null
+   "price_change_pct": 1.2,
+   "volume_multiple": 0.5,
+   "price_date": "2026-12-28"
   },
   {
    "id": "dec94d6e3e1229f854dc78e91efd3fa810f2950b",
@@ -414,9 +437,9 @@
      "filed_at": "2026-12-24T20:59:19+05:30"
     }
    ],
-   "price_change_pct": null,
-   "volume_multiple": null,
-   "price_date": null
+   "price_change_pct": 0.9,
+   "volume_multiple": 0.4,
+   "price_date": "2026-12-28"
   },
   {
    "id": "fe672720db56955d7b073e3a13c158f349d9605e",
@@ -465,9 +488,9 @@
      "filed_at": "2026-12-24T16:09:24+05:30"
     }
    ],
-   "price_change_pct": null,
-   "volume_multiple": null,
-   "price_date": null
+   "price_change_pct": 0.3,
+   "volume_multiple": 0.3,
+   "price_date": "2026-12-28"
   },
   {
    "id": "9ea099bdedb4f1a5280eb1ee7e0fde5e67b35992",
@@ -6539,32 +6562,27 @@
    "price_date": "2026-11-02"
   },
   {
-   "id": "6f5214d5381005d7d8ba47f6166c30a8695acb4c",
+   "id": "40ede63617b7b9c5c4fe28eda65e2c58ec5fbbc7",
    "symbol": "SUNPHARMA",
    "company": "Sun Pharmaceutical Industries Limited",
    "category": "results",
    "tier": "critical",
-   "first_at": "2026-10-30T14:15:10+05:30",
+   "first_at": "2026-10-31T17:32:02+05:30",
    "last_at": "2026-10-31T17:32:02+05:30",
-   "headline": "Unaudited Financial Results for the quarter and half year ended 30 September 2026",
+   "headline": "Copy of Newspaper Publication",
    "summary": null,
    "results": null,
    "profile": null,
    "documents": [
-    {
-     "title": "Unaudited Financial Results for the quarter and half year ended 30 September 2026",
-     "url": "https://nsearchives.nseindia.com/corporate/SUNSEC_30102026141321_BMOutcomeFinancialoct26signed.pdf",
-     "filed_at": "2026-10-30T14:15:10+05:30"
-    },
     {
      "title": "Copy of Newspaper Publication",
      "url": "https://nsearchives.nseindia.com/corporate/SUNSEC_31102026173121_SEIntimationforFinancialResultsNewspaperadvertisement.pdf",
      "filed_at": "2026-10-31T17:32:02+05:30"
     }
    ],
-   "price_change_pct": 0.9,
-   "volume_multiple": 3.4,
-   "price_date": "2026-10-30"
+   "price_change_pct": -0.4,
+   "volume_multiple": 2.1,
+   "price_date": "2026-11-02"
   },
   {
    "id": "66ca87b864c74e1a75220e5e5b5528e943cb8db6",
@@ -6847,98 +6865,6 @@
      "title": "Appointment of Statutory Auditors Pursuant to Mandatory Auditor Rotation",
      "url": "https://nsearchives.nseindia.com/corporate/SUNSEC_30102026151827_BMOutcome30102026_Conclusion.pdf",
      "filed_at": "2026-10-30T15:18:46+05:30"
-    }
-   ],
-   "price_change_pct": 0.9,
-   "volume_multiple": 3.4,
-   "price_date": "2026-10-30"
-  },
-  {
-   "id": "4845f5beddd950d2b71a215413dffd27068674a5",
-   "symbol": "BAJFINANCE",
-   "company": "Bajaj Finance Limited",
-   "category": "fund_raise",
-   "tier": "notable",
-   "first_at": "2026-10-30T14:53:37+05:30",
-   "last_at": "2026-10-30T14:53:37+05:30",
-   "headline": "Allotment of 2,06,950 securities pursuant to Non Convertible Securities at its meeting held on October 30, 2026",
-   "summary": "Bajaj Finance allotted 206,950 Secured Redeemable Non-Convertible Debentures (NCDs) on Oct 30, 2026, at face value of Rs. 1 Lakh each…",
-   "results": null,
-   "profile": null,
-   "documents": [
-    {
-     "title": "Allotment of 2,06,950 securities pursuant to Non Convertible Securities at its meeting held on October 30, 2026",
-     "url": "https://nsearchives.nseindia.com/corporate/BAJFINANCE_30102026145301_REG30_Allotment_intimation.pdf",
-     "filed_at": "2026-10-30T14:53:37+05:30"
-    }
-   ],
-   "price_change_pct": 0.0,
-   "volume_multiple": 1.1,
-   "price_date": "2026-10-30"
-  },
-  {
-   "id": "8096055e3f062d0e3c7d7f2bcf2eafbc10b73117",
-   "symbol": "HDFCBANK",
-   "company": "HDFC Bank Limited",
-   "category": "unclassified",
-   "tier": "routine",
-   "first_at": "2026-10-30T13:24:25+05:30",
-   "last_at": "2026-10-30T13:24:25+05:30",
-   "headline": "Allotment of 4675598 Shares",
-   "summary": null,
-   "results": null,
-   "profile": null,
-   "documents": [
-    {
-     "title": "Allotment of 4675598 Shares",
-     "url": "https://nsearchives.nseindia.com/corporate/HDFCBANK_30102026132409_SELetterESOP30102026.pdf",
-     "filed_at": "2026-10-30T13:24:25+05:30"
-    }
-   ],
-   "price_change_pct": 1.4,
-   "volume_multiple": 0.7,
-   "price_date": "2026-10-30"
-  },
-  {
-   "id": "2940539705b43c908a2b7361bc0596b9ef81dbaf",
-   "symbol": "POLYCAB",
-   "company": "Polycab India Limited",
-   "category": "litigation",
-   "tier": "critical",
-   "first_at": "2026-10-30T12:20:09+05:30",
-   "last_at": "2026-10-30T12:20:09+05:30",
-   "headline": "The order passed by NCLAT setting aside the order of NCLT Ahmedabad bench dated October 07, 2026",
-   "summary": "NCLAT set aside NCLT Ahmedabad order dated Oct 7, 2026, allowing Polycab's appeal in the Asier Metals case.",
-   "results": null,
-   "profile": null,
-   "documents": [
-    {
-     "title": "The order passed by NCLAT setting aside the order of NCLT Ahmedabad bench dated October 07, 2026",
-     "url": "https://nsearchives.nseindia.com/corporate/POLYCAB_30102026121954_SECIRP30102026.pdf",
-     "filed_at": "2026-10-30T12:20:09+05:30"
-    }
-   ],
-   "price_change_pct": 0.5,
-   "volume_multiple": 0.7,
-   "price_date": "2026-10-30"
-  },
-  {
-   "id": "d3d6195bdd31b99fc604e7803d1e23c31e769b1a",
-   "symbol": "SUNPHARMA",
-   "company": "Sun Pharmaceutical Industries Limited",
-   "category": "press_release",
-   "tier": "notable",
-   "first_at": "2026-10-30T08:05:47+05:30",
-   "last_at": "2026-10-30T08:05:47+05:30",
-   "headline": "A press release dated October 30, 2026, titled \"ILUMYA® (tildrakizumab-asmn) approved in the U.S. for the Treatment of Adults with Active Psoriatic Arthritis",
-   "summary": "FDA approved ILUMYA (tildrakizumab-asmn) for active psoriatic arthritis in adults, expanding its use beyond plaque psoriasis; approval…",
-   "results": null,
-   "profile": null,
-   "documents": [
-    {
-     "title": "A press release dated October 30, 2026, titled \"ILUMYA® (tildrakizumab-asmn) approved in the U.S. for the Treatment of Adults with Active Psoriatic Arthritis",
-     "url": "https://nsearchives.nseindia.com/corporate/SUNSEC_30102026080437_SE_Intimation_of_Press_Release_ILUMYA_PsA_Approval.pdf",
-     "filed_at": "2026-10-30T08:05:47+05:30"
     }
    ],
    "price_change_pct": 0.9,

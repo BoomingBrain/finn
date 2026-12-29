@@ -1,6 +1,24 @@
 {
- "as_of": "2026-12-29T05:00:38.549603+05:30",
+ "as_of": "2026-12-29T15:14:52.534664+05:30",
  "announcements": [
+  {
+   "announcement": {
+    "id": "b5e33e5cf67f557cc21b128383d25273851c256e",
+    "symbol": "ASIANPAINT",
+    "company": "Asian Paints Limited",
+    "filed_at": "2026-12-29T13:41:11+05:30",
+    "subject": "An order has been passed under section 73 of the Central Goods and Services Act 2017 and Integrated Goods and Services Act, 2017, imposing penalty",
+    "body": "",
+    "attachment_url": "https://nsearchives.nseindia.in/corporate/ASIANPAINT_29122026134034_Reg30IntimationPenaltyOrderHaryana_Signed.pdf",
+    "raw_category": "Action(s) taken or orders passed",
+    "source": "nse"
+   },
+   "category": "litigation",
+   "tier": "critical",
+   "summary": "Deputy Excise and Taxation Commissioner imposed a demand of Rs.1,00,57,645 tax, Rs.77,37,496 interest, and Rs.10,05,765 penalty for FY…",
+   "results": null,
+   "profile": null
+  },
   {
    "announcement": {
     "id": "fe2b70ac3a7c57438645b97eb89a907ffaaf4423",
@@ -6298,96 +6316,6 @@
    "category": "unclassified",
    "tier": "routine",
    "summary": null,
-   "results": null,
-   "profile": null
-  },
-  {
-   "announcement": {
-    "id": "4845f5beddd950d2b71a215413dffd27068674a5",
-    "symbol": "BAJFINANCE",
-    "company": "Bajaj Finance Limited",
-    "filed_at": "2026-10-30T14:53:37+05:30",
-    "subject": "Bajaj Finance Limited has informed the Exchange regarding allotment of 2,06,950 securities pursuant to Non Convertible Securities at its meeting held on October 30, 2026",
-    "body": "",
-    "attachment_url": "https://nsearchives.nseindia.com/corporate/BAJFINANCE_30102026145301_REG30_Allotment_intimation.pdf",
-    "raw_category": "Allotment of Securities",
-    "source": "nse"
-   },
-   "category": "fund_raise",
-   "tier": "notable",
-   "summary": "Bajaj Finance allotted 206,950 Secured Redeemable Non-Convertible Debentures (NCDs) on Oct 30, 2026, at face value of Rs. 1 Lakh each…",
-   "results": null,
-   "profile": null
-  },
-  {
-   "announcement": {
-    "id": "6f5214d5381005d7d8ba47f6166c30a8695acb4c",
-    "symbol": "SUNPHARMA",
-    "company": "Sun Pharmaceutical Industries Limited",
-    "filed_at": "2026-10-30T14:15:10+05:30",
-    "subject": "Unaudited Financial Results for the quarter and half year ended 30 September 2026",
-    "body": "",
-    "attachment_url": "https://nsearchives.nseindia.com/corporate/SUNSEC_30102026141321_BMOutcomeFinancialoct26signed.pdf",
-    "raw_category": "Outcome of Board Meeting",
-    "source": "nse"
-   },
-   "category": "results",
-   "tier": "critical",
-   "summary": null,
-   "results": null,
-   "profile": null
-  },
-  {
-   "announcement": {
-    "id": "8096055e3f062d0e3c7d7f2bcf2eafbc10b73117",
-    "symbol": "HDFCBANK",
-    "company": "HDFC Bank Limited",
-    "filed_at": "2026-10-30T13:24:25+05:30",
-    "subject": "HDFC Bank Limited has informed the Exchange regarding Allotment of 4675598 Shares.",
-    "body": "",
-    "attachment_url": "https://nsearchives.nseindia.com/corporate/HDFCBANK_30102026132409_SELetterESOP30102026.pdf",
-    "raw_category": "ESOP/ESOS/ESPS",
-    "source": "nse"
-   },
-   "category": "unclassified",
-   "tier": "routine",
-   "summary": null,
-   "results": null,
-   "profile": null
-  },
-  {
-   "announcement": {
-    "id": "2940539705b43c908a2b7361bc0596b9ef81dbaf",
-    "symbol": "POLYCAB",
-    "company": "Polycab India Limited",
-    "filed_at": "2026-10-30T12:20:09+05:30",
-    "subject": "Polycab India Limited has informed the Exchange about the order passed by NCLAT setting aside the order of NCLT Ahmedabad bench dated October 07, 2026",
-    "body": "",
-    "attachment_url": "https://nsearchives.nseindia.com/corporate/POLYCAB_30102026121954_SECIRP30102026.pdf",
-    "raw_category": "Corporate Insolvency Resolution Process",
-    "source": "nse"
-   },
-   "category": "litigation",
-   "tier": "critical",
-   "summary": "NCLAT set aside NCLT Ahmedabad order dated Oct 7, 2026, allowing Polycab's appeal in the Asier Metals case.",
-   "results": null,
-   "profile": null
-  },
-  {
-   "announcement": {
-    "id": "d3d6195bdd31b99fc604e7803d1e23c31e769b1a",
-    "symbol": "SUNPHARMA",
-    "company": "Sun Pharmaceutical Industries Limited",
-    "filed_at": "2026-10-30T08:05:47+05:30",
-    "subject": "Sun Pharmaceutical Industries Limited has informed the Exchange regarding a press release dated October 30, 2026, titled \"ILUMYA® (tildrakizumab-asmn) approved in the U.S. for the Treatment of Adults with Active Psoriatic Arthritis\".",
-    "body": "",
-    "attachment_url": "https://nsearchives.nseindia.com/corporate/SUNSEC_30102026080437_SE_Intimation_of_Press_Release_ILUMYA_PsA_Approval.pdf",
-    "raw_category": "Press Release",
-    "source": "nse"
-   },
-   "category": "press_release",
-   "tier": "notable",
-   "summary": "FDA approved ILUMYA (tildrakizumab-asmn) for active psoriatic arthritis in adults, expanding its use beyond plaque psoriasis; approval…",
    "results": null,
    "profile": null
   }
