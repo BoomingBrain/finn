@@ -1,6 +1,78 @@
 {
- "as_of": "2026-12-29T18:16:51.381057+05:30",
+ "as_of": "2026-12-30T02:27:43.797226+05:30",
  "announcements": [
+  {
+   "announcement": {
+    "id": "2f4e352ba58b01a6dfd5b153b9def052f279458f",
+    "symbol": "DIXON",
+    "company": "Dixon Technologies (India) Limited",
+    "filed_at": "2026-12-29T19:16:29+05:30",
+    "subject": "Dixon Technologies (India) Limited has informed the Exchange regarding Cessation of proposed joint venture arrangement with HKC Overseas Limited.",
+    "body": "",
+    "attachment_url": "https://nsearchives.nseindia.in/corporate/DIXON_29122026191520_HKCAnnouncement.pdf",
+    "raw_category": "Updates",
+    "source": "nse"
+   },
+   "category": "M&A",
+   "tier": "critical",
+   "summary": "Dixon Technologies terminated the proposed joint venture with HKC Overseas Limited because conditions precedent were unfulfilled by the…",
+   "results": null,
+   "profile": null
+  },
+  {
+   "announcement": {
+    "id": "930d4718cd6050c9de3b0b3b380001aa48abc1b7",
+    "symbol": "BHARTIARTL",
+    "company": "Bharti Airtel Limited",
+    "filed_at": "2026-12-29T19:01:05+05:30",
+    "subject": "Bharti Airtel Limited has informed the Exchange about Action(s) taken or orders passed",
+    "body": "",
+    "attachment_url": "https://nsearchives.nseindia.in/corporate/BHARTIARTL_29122026190022_BhartiAirtelReg30discl.pdf",
+    "raw_category": "Action(s) taken or orders passed",
+    "source": "nse"
+   },
+   "category": "litigation",
+   "tier": "critical",
+   "summary": "Airtel received two penalty notices from DoT Kerala and Andhra Pradesh LSAs for alleged subscriber verification norm violations, totaling…",
+   "results": null,
+   "profile": null
+  },
+  {
+   "announcement": {
+    "id": "0c092cd971a14d642ac21fbb5e9a7ff80bbc2a46",
+    "symbol": "BHARTIARTL",
+    "company": "Bharti Airtel Limited",
+    "filed_at": "2026-12-29T18:59:23+05:30",
+    "subject": "Bharti Airtel Limited has informed the Exchange about Action(s) taken or orders passed",
+    "body": "",
+    "attachment_url": "https://nsearchives.nseindia.in/corporate/BHARTIARTL_29122026185910_BhartiAirtelReg30discl.pdf",
+    "raw_category": "Action(s) taken or orders passed",
+    "source": "nse"
+   },
+   "category": "litigation",
+   "tier": "critical",
+   "summary": "Airtel received two penalty notices from DoT Kerala and Andhra Pradesh LSAs for alleged subscriber verification norm violations, totaling…",
+   "results": null,
+   "profile": null
+  },
+  {
+   "announcement": {
+    "id": "f8541a93762e0dd1ff38ce6ef3183aafebe03776",
+    "symbol": "BHARTIARTL",
+    "company": "Bharti Airtel Limited",
+    "filed_at": "2026-12-29T18:58:22+05:30",
+    "subject": "Bharti Airtel Limited has informed the Exchange about Action(s) taken or orders passed",
+    "body": "",
+    "attachment_url": "https://nsearchives.nseindia.in/corporate/BHARTIARTL_29122026185810_BhartiAirtelReg30discl.pdf",
+    "raw_category": "Action(s) taken or orders passed",
+    "source": "nse"
+   },
+   "category": "litigation",
+   "tier": "critical",
+   "summary": "Airtel received two penalty notices from DoT Kerala and Andhra Pradesh LSAs for alleged subscriber verification norm violations, totaling…",
+   "results": null,
+   "profile": null
+  },
   {
    "announcement": {
     "id": "1f4d7ef324346bffb65f421481f3130d1a078e33",
@@ -6074,161 +6146,6 @@
    "category": "M&A",
    "tier": "critical",
    "summary": "The estimated completion date for the Business Transfer Agreement with Vyoma.AI and Share Purchase Agreement for L&T Network Services…",
-   "results": null,
-   "profile": null
-  },
-  {
-   "announcement": {
-    "id": "8ba6fd6a52be6ae09121c1652af822f3ae2d4180",
-    "symbol": "BHARTIARTL",
-    "company": "Bharti Airtel Limited",
-    "filed_at": "2026-10-30T22:40:24+05:30",
-    "subject": "Bharti Airtel Limited has informed the Exchange about Action(s) taken or orders passed",
-    "body": "",
-    "attachment_url": "https://nsearchives.nseindia.com/corporate/BHARTIARTL_30102026223927_BhartiAirtelSTXdisclosure.pdf",
-    "raw_category": "Action(s) taken or orders passed",
-    "source": "nse"
-   },
-   "category": "litigation",
-   "tier": "critical",
-   "summary": "TRAI levied a financial disincentive of INR 54.06 lakh on Bharti Airtel for alleged non-compliance with Telecom Commercial Communications…",
-   "results": null,
-   "profile": null
-  },
-  {
-   "announcement": {
-    "id": "3a3b30ab2988e07cb8fdbbfca35898cd4b0bfb2e",
-    "symbol": "DIXON",
-    "company": "Dixon Technologies (India) Limited",
-    "filed_at": "2026-10-30T20:32:52+05:30",
-    "subject": "Dixon Technologies (India) Limited has informed the Exchange about Link of Recording",
-    "body": "",
-    "attachment_url": "https://nsearchives.nseindia.com/corporate/DIXON_30102026203021_ConferenceCallRecordingIntimation30102026.pdf",
-    "raw_category": "Analysts/Institutional Investor Meet/Con. Call Updates",
-    "source": "nse"
-   },
-   "category": "earnings_call",
-   "tier": "routine",
-   "summary": null,
-   "results": null,
-   "profile": null
-  },
-  {
-   "announcement": {
-    "id": "887304552d1291b66607660441cd947e646f809c",
-    "symbol": "SUNPHARMA",
-    "company": "Sun Pharmaceutical Industries Limited",
-    "filed_at": "2026-10-30T20:13:58+05:30",
-    "subject": "Sun Pharmaceutical Industries Limited has informed the Exchange about Link of Recording",
-    "body": "",
-    "attachment_url": "https://nsearchives.nseindia.com/corporate/SUNPHARMA456_30102026201207_IntimationSE20261030_Q2FY27_Call_Recording_Signed.pdf",
-    "raw_category": "Analysts/Institutional Investor Meet/Con. Call Updates",
-    "source": "nse"
-   },
-   "category": "earnings_call",
-   "tier": "routine",
-   "summary": null,
-   "results": null,
-   "profile": null
-  },
-  {
-   "announcement": {
-    "id": "ad770b990b91b330132e6e90f859398dd932a425",
-    "symbol": "RELIANCE",
-    "company": "Reliance Industries Limited",
-    "filed_at": "2026-10-30T19:47:12+05:30",
-    "subject": "Reliance Industries Limited has informed the Exchange about Investor Presentation",
-    "body": "",
-    "attachment_url": "https://nsearchives.nseindia.com/corporate/kavinavora_30102026194557_SE_30102026_IP.pdf",
-    "raw_category": "Investor Presentation",
-    "source": "nse"
-   },
-   "category": "investor_meetings",
-   "tier": "routine",
-   "summary": null,
-   "results": null,
-   "profile": null
-  },
-  {
-   "announcement": {
-    "id": "1a5f81ec25cedb7c7b9ffba8196759ec0342bbec",
-    "symbol": "RELIANCE",
-    "company": "Reliance Industries Limited",
-    "filed_at": "2026-10-30T19:43:24+05:30",
-    "subject": "In continuation of our letter of today's date on the Unaudited Financial Results (Consolidated and Standalone) for the quarter and half year ended September 30, 2026, we attach a copy of media release being issued by the Company.",
-    "body": "",
-    "attachment_url": "https://nsearchives.nseindia.com/corporate/kavinavora_30102026194315_SE_30102026_MR.pdf",
-    "raw_category": "Press Release",
-    "source": "nse"
-   },
-   "category": "results",
-   "tier": "critical",
-   "summary": null,
-   "results": null,
-   "profile": null
-  },
-  {
-   "announcement": {
-    "id": "1cfa612756c84d0abf6f04b77566f531393a35d3",
-    "symbol": "RELIANCE",
-    "company": "Reliance Industries Limited",
-    "filed_at": "2026-10-30T19:40:11+05:30",
-    "subject": "In continuation of our letter dated October 27, 2026, we wish to inform you that the Board of Directors of the Company, at its meeting held today, has, inter alia:1. approved the unaudited Financial Results (Consolidated and Standalone) for the quarter and half year ended September 30, 2026; and2. passed an enabling resolution authorising the issuance of listed, secured / unsecured, redeemable non-convertible debentures up to Rs. 15,000 crore, in one or more tranches, on private placement basis.",
-    "body": "",
-    "attachment_url": "https://nsearchives.nseindia.com/corporate/kavinavora_30102026193952_SE_30102026_Results.pdf",
-    "raw_category": "Outcome of Board Meeting",
-    "source": "nse"
-   },
-   "category": "results",
-   "tier": "critical",
-   "summary": null,
-   "results": {
-    "status": "unreadable",
-    "layout": "corporate",
-    "basis": "consolidated",
-    "period_end": null,
-    "metrics": {},
-    "not_applicable": [],
-    "missing": [],
-    "verified": null,
-    "mismatches": [],
-    "unit": "₹ Cr"
-   },
-   "profile": null
-  },
-  {
-   "announcement": {
-    "id": "2aa8f1081d3cbf8c2ac606b963d0652faefb85c5",
-    "symbol": "INFY",
-    "company": "Infosys Limited",
-    "filed_at": "2026-10-30T18:50:50+05:30",
-    "subject": "Infosys Limited has informed the Exchange regarding 'Infosys Announces Expansion of Pocharam Development Center in Hyderabad'.",
-    "body": "",
-    "attachment_url": "https://nsearchives.nseindia.com/corporate/INFY_30102026185037_PR_30102026.pdf",
-    "raw_category": "Updates",
-    "source": "nse"
-   },
-   "category": "press_release",
-   "tier": "notable",
-   "summary": "Infosys inaugurated a new 1.1 million sq. ft. software development block at its Pocharam campus in Hyderabad, adding 10,000 seats to…",
-   "results": null,
-   "profile": null
-  },
-  {
-   "announcement": {
-    "id": "33e91d0abe3d376c3bac24895cad40b9dbbcdacd",
-    "symbol": "DEEPAKNTR",
-    "company": "Deepak Nitrite Limited",
-    "filed_at": "2026-10-30T18:46:15+05:30",
-    "subject": "Deepak Nitrite Limited has informed the Exchange about Link of Recording",
-    "body": "",
-    "attachment_url": "https://nsearchives.nseindia.com/corporate/DEEPAKNTR_30102026184526_NSE-CONCALL-AUDIO_RECORDING-882024.pdf",
-    "raw_category": "Analysts/Institutional Investor Meet/Con. Call Updates",
-    "source": "nse"
-   },
-   "category": "earnings_call",
-   "tier": "routine",
-   "summary": null,
    "results": null,
    "profile": null
   }
