@@ -1,6 +1,103 @@
 {
- "as_of": "2026-12-29T15:14:52.534664+05:30",
+ "as_of": "2026-12-29T18:16:51.381057+05:30",
  "events": [
+  {
+   "id": "1f4d7ef324346bffb65f421481f3130d1a078e33",
+   "symbol": "RELIANCE",
+   "company": "Reliance Industries Limited",
+   "category": "unclassified",
+   "tier": "routine",
+   "first_at": "2026-12-29T17:25:19+05:30",
+   "last_at": "2026-12-29T17:25:19+05:30",
+   "headline": "Newspaper clippings Special Window for transfer and dematerialisation (demat) of physical shares: The newspaper clippings of the advertisement on the captioned subject published today i.e., December 29, 2026 in the newspapers viz., The Indian Express (English), Financial Express (English), Loksatta (Marathi) and Jansatta (Hindi) are enclosed for information and records",
+   "summary": null,
+   "results": null,
+   "profile": null,
+   "documents": [
+    {
+     "title": "Newspaper clippings Special Window for transfer and dematerialisation (demat) of physical shares: The newspaper clippings of the advertisement on the captioned subject published today i.e., December 29, 2026 in the newspapers viz., The Indian Express (English), Financial Express (English), Loksatta (Marathi) and Jansatta (Hindi) are enclosed for information and records",
+     "url": "https://nsearchives.nseindia.in/corporate/PVIVINMA_29122026172424_RILADV.pdf",
+     "filed_at": "2026-12-29T17:25:19+05:30"
+    }
+   ],
+   "price_change_pct": null,
+   "volume_multiple": null,
+   "price_date": null
+  },
+  {
+   "id": "fe2b70ac3a7c57438645b97eb89a907ffaaf4423",
+   "symbol": "DMART",
+   "company": "Avenue Supermarts Limited",
+   "category": "fund_raise",
+   "tier": "notable",
+   "first_at": "2026-12-28T18:20:50+05:30",
+   "last_at": "2026-12-29T17:24:59+05:30",
+   "headline": "Allotment of Commercial Paper",
+   "summary": "Avenue Supermarts allotted unsecured Commercial Paper worth Rs. 300 crores on 28th December 2026, maturing on 26th March 2027 at 7.73%…",
+   "results": null,
+   "profile": null,
+   "documents": [
+    {
+     "title": "Allotment of Commercial Paper",
+     "url": "https://nsearchives.nseindia.in/corporate/DMART_28122026182029_CPAllotmentIntimation28122026.pdf",
+     "filed_at": "2026-12-28T18:20:50+05:30"
+    },
+    {
+     "title": "Repayment of Commercial Paper",
+     "url": "https://nsearchives.nseindia.in/corporate/DMART_29122026172438_RedemptionofCP_29122026.pdf",
+     "filed_at": "2026-12-29T17:24:59+05:30"
+    }
+   ],
+   "price_change_pct": -0.7,
+   "volume_multiple": 0.8,
+   "price_date": "2026-12-29"
+  },
+  {
+   "id": "0bc801cc628a61990b4fdddc86f6dbf0d6dbc9bf",
+   "symbol": "BAJFINANCE",
+   "company": "Bajaj Finance Limited",
+   "category": "unclassified",
+   "tier": "routine",
+   "first_at": "2026-12-29T16:37:48+05:30",
+   "last_at": "2026-12-29T16:37:48+05:30",
+   "headline": "The Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015",
+   "summary": null,
+   "results": null,
+   "profile": null,
+   "documents": [
+    {
+     "title": "The Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015",
+     "url": "https://nsearchives.nseindia.in/corporate/BAJFINANCE_29122026163405_TWC_Intimation.pdf",
+     "filed_at": "2026-12-29T16:37:48+05:30"
+    }
+   ],
+   "price_change_pct": null,
+   "volume_multiple": null,
+   "price_date": null
+  },
+  {
+   "id": "0231ba758c80bb9d9bab7ef20a557866cf9aaba3",
+   "symbol": "INFY",
+   "company": "Infosys Limited",
+   "category": "unclassified",
+   "tier": "routine",
+   "first_at": "2026-12-29T15:44:32+05:30",
+   "last_at": "2026-12-29T15:44:32+05:30",
+   "headline": "Copy of Newspaper Publication",
+   "summary": null,
+   "results": null,
+   "profile": null,
+   "documents": [
+    {
+     "title": "Copy of Newspaper Publication",
+     "url": "https://nsearchives.nseindia.in/corporate/Infosys_29122026154105_SE_29122026_Newspaperpublication.pdf",
+     "filed_at": "2026-12-29T15:44:32+05:30"
+    }
+   ],
+   "price_change_pct": null,
+   "volume_multiple": null,
+   "price_date": null
+  },
   {
    "id": "b5e33e5cf67f557cc21b128383d25273851c256e",
    "symbol": "ASIANPAINT",
@@ -20,32 +117,9 @@
      "filed_at": "2026-12-29T13:41:11+05:30"
     }
    ],
-   "price_change_pct": null,
-   "volume_multiple": null,
-   "price_date": null
-  },
-  {
-   "id": "fe2b70ac3a7c57438645b97eb89a907ffaaf4423",
-   "symbol": "DMART",
-   "company": "Avenue Supermarts Limited",
-   "category": "fund_raise",
-   "tier": "notable",
-   "first_at": "2026-12-28T18:20:50+05:30",
-   "last_at": "2026-12-28T18:20:50+05:30",
-   "headline": "Allotment of Commercial Paper",
-   "summary": "Avenue Supermarts allotted unsecured Commercial Paper worth Rs. 300 crores on 28th December 2026, maturing on 26th March 2027 at 7.73%…",
-   "results": null,
-   "profile": null,
-   "documents": [
-    {
-     "title": "Allotment of Commercial Paper",
-     "url": "https://nsearchives.nseindia.in/corporate/DMART_28122026182029_CPAllotmentIntimation28122026.pdf",
-     "filed_at": "2026-12-28T18:20:50+05:30"
-    }
-   ],
-   "price_change_pct": null,
-   "volume_multiple": null,
-   "price_date": null
+   "price_change_pct": -1.1,
+   "volume_multiple": 0.9,
+   "price_date": "2026-12-29"
   },
   {
    "id": "cf4d677ba0010fb6b771a19ad14a76e7f6e31c2d",
@@ -66,9 +140,9 @@
      "filed_at": "2026-12-28T18:17:57+05:30"
     }
    ],
-   "price_change_pct": null,
-   "volume_multiple": null,
-   "price_date": null
+   "price_change_pct": -0.7,
+   "volume_multiple": 0.8,
+   "price_date": "2026-12-29"
   },
   {
    "id": "f6888c8f472bd8fac84a954f845d6261e32c405c",
@@ -89,9 +163,9 @@
      "filed_at": "2026-12-28T17:36:15+05:30"
     }
    ],
-   "price_change_pct": null,
-   "volume_multiple": null,
-   "price_date": null
+   "price_change_pct": 0.4,
+   "volume_multiple": 0.7,
+   "price_date": "2026-12-29"
   },
   {
    "id": "619fb8e1c0a2b8f3ed063094312b5edf480e7bb2",
@@ -112,9 +186,9 @@
      "filed_at": "2026-12-28T16:49:29+05:30"
     }
    ],
-   "price_change_pct": null,
-   "volume_multiple": null,
-   "price_date": null
+   "price_change_pct": 0.3,
+   "volume_multiple": 0.9,
+   "price_date": "2026-12-29"
   },
   {
    "id": "2b0b698888b3e3192641278dd237ec35a819f3cb",
@@ -135,9 +209,9 @@
      "filed_at": "2026-12-28T16:33:59+05:30"
     }
    ],
-   "price_change_pct": null,
-   "volume_multiple": null,
-   "price_date": null
+   "price_change_pct": 0.7,
+   "volume_multiple": 1.2,
+   "price_date": "2026-12-29"
   },
   {
    "id": "20bd12cea79255608dca2d276798ba8377e6c586",
@@ -158,9 +232,9 @@
      "filed_at": "2026-12-28T16:19:31+05:30"
     }
    ],
-   "price_change_pct": null,
-   "volume_multiple": null,
-   "price_date": null
+   "price_change_pct": 1.6,
+   "volume_multiple": 0.7,
+   "price_date": "2026-12-29"
   },
   {
    "id": "750b2df2458c91e14c7fc46d2601b7eb476e1031",
@@ -181,9 +255,9 @@
      "filed_at": "2026-12-28T16:08:14+05:30"
     }
    ],
-   "price_change_pct": null,
-   "volume_multiple": null,
-   "price_date": null
+   "price_change_pct": 0.2,
+   "volume_multiple": 1.6,
+   "price_date": "2026-12-29"
   },
   {
    "id": "1fdc539016140d4d636a575e67c99629c7281832",
@@ -6420,63 +6494,18 @@
    "price_date": "2026-11-02"
   },
   {
-   "id": "4a6c482428935d272afc0ae85744915fd3db8cb5",
+   "id": "8278ae32c48c7377f8baf4ba4618a3e6c4793bf8",
    "symbol": "DIXON",
    "company": "Dixon Technologies (India) Limited",
    "category": "results",
    "tier": "critical",
-   "first_at": "2026-10-30T16:07:23+05:30",
+   "first_at": "2026-10-31T19:32:44+05:30",
    "last_at": "2026-10-31T19:32:44+05:30",
-   "headline": "The financial results for the period ended September 30, 2026",
+   "headline": "Copy of newspaper publication of Unaudited Financial Results (standalone & consolidated) of the Company for the quarter and half year ended 30th September, 2026",
    "summary": null,
-   "results": {
-    "status": "ok",
-    "layout": "corporate",
-    "basis": "consolidated",
-    "period_end": "2026-09-30",
-    "metrics": {
-     "Revenue": {
-      "current": 21793.64,
-      "prev_q": 15547.66,
-      "year_ago": 14855.04,
-      "qoq_pct": 40.2,
-      "yoy_pct": 46.7
-     },
-     "EBITDA": {
-      "current": 599.63,
-      "prev_q": 471.76,
-      "year_ago": 562.48,
-      "qoq_pct": 27.1,
-      "yoy_pct": 6.6
-     },
-     "PBT": {
-      "current": 532.35,
-      "prev_q": 868.98,
-      "year_ago": 923.59,
-      "qoq_pct": -38.7,
-      "yoy_pct": -42.4
-     },
-     "PAT": {
-      "current": 410.87,
-      "prev_q": 717.83,
-      "year_ago": 745.7,
-      "qoq_pct": -42.8,
-      "yoy_pct": -44.9
-     }
-    },
-    "not_applicable": [],
-    "missing": [],
-    "verified": true,
-    "mismatches": [],
-    "unit": "₹ Cr"
-   },
+   "results": null,
    "profile": null,
    "documents": [
-    {
-     "title": "The financial results for the period ended September 30, 2026",
-     "url": "https://nsearchives.nseindia.com/corporate/DIXON_30102026160547_Outcome30102026.pdf",
-     "filed_at": "2026-10-30T16:07:23+05:30"
-    },
     {
      "title": "Copy of newspaper publication of Unaudited Financial Results (standalone & consolidated) of the Company for the quarter and half year ended 30th September, 2026",
      "url": "https://nsearchives.nseindia.com/corporate/DIXON_31102026192630_NewspaperAdvertisement31101026.pdf",
@@ -6744,132 +6773,6 @@
    "price_change_pct": 0.8,
    "volume_multiple": 0.7,
    "price_date": "2026-11-02"
-  },
-  {
-   "id": "c9e88b5cb882660aa12428a27465c2f06c42a561",
-   "symbol": "DMART",
-   "company": "Avenue Supermarts Limited",
-   "category": "press_release",
-   "tier": "notable",
-   "first_at": "2026-10-30T18:03:05+05:30",
-   "last_at": "2026-10-30T18:03:05+05:30",
-   "headline": "Store Opening",
-   "summary": "Avenue Supermarts opened a new store at GHS Mall, Pune, taking its total store count to 519.",
-   "results": null,
-   "profile": null,
-   "documents": [
-    {
-     "title": "Store Opening",
-     "url": "https://nsearchives.nseindia.com/corporate/DMART_30102026180249_ASLInitmationStoreOpening30102026.pdf",
-     "filed_at": "2026-10-30T18:03:05+05:30"
-    }
-   ],
-   "price_change_pct": 1.0,
-   "volume_multiple": 0.2,
-   "price_date": "2026-11-02"
-  },
-  {
-   "id": "6882602ab501bf93fadaf996d5985a292ecf5f2a",
-   "symbol": "DIXON",
-   "company": "Dixon Technologies (India) Limited",
-   "category": "investor_meetings",
-   "tier": "routine",
-   "first_at": "2026-10-30T16:19:57+05:30",
-   "last_at": "2026-10-30T16:19:57+05:30",
-   "headline": "Investor Presentation",
-   "summary": null,
-   "results": null,
-   "profile": null,
-   "documents": [
-    {
-     "title": "Investor Presentation",
-     "url": "https://nsearchives.nseindia.com/corporate/DIXON_30102026161836_OutcomewithPPT30102026.pdf",
-     "filed_at": "2026-10-30T16:19:57+05:30"
-    }
-   ],
-   "price_change_pct": 12.0,
-   "volume_multiple": 6.0,
-   "price_date": "2026-11-02"
-  },
-  {
-   "id": "0c2fc9321ef807062c548e0ccecad64a7950b581",
-   "symbol": "DIXON",
-   "company": "Dixon Technologies (India) Limited",
-   "category": "management_change",
-   "tier": "critical",
-   "first_at": "2026-10-30T16:10:12+05:30",
-   "last_at": "2026-10-30T16:10:12+05:30",
-   "headline": "Change in Management",
-   "summary": null,
-   "results": null,
-   "profile": {
-    "name": "Mr. Prithvi Vachani",
-    "role": "Executive Director",
-    "change": "appointed",
-    "effective_date": "30th October, 2026",
-    "background": "Mr. Prithvi Vachani is currently serving as the Vice President at Dixon Technologies (India) Limited. A 2017 graduate of Bentley University, Mr. Prithvi quickly demonstrated his strategic acumen upon entering the professional arena. His exceptional foresight and leadership were…",
-    "prior_roles": [
-     "Vice President at Dixon Technologies (India) Limited",
-     "Key account manager for Jio and Xiaomi in Dixon's mobile division",
-     "Led establishment of state-of-the-art facility in Chennai"
-    ]
-   },
-   "documents": [
-    {
-     "title": "Change in Management",
-     "url": "https://nsearchives.nseindia.com/corporate/DIXON_30102026160939_Outcome30102026.pdf",
-     "filed_at": "2026-10-30T16:10:12+05:30"
-    }
-   ],
-   "price_change_pct": 12.0,
-   "volume_multiple": 6.0,
-   "price_date": "2026-11-02"
-  },
-  {
-   "id": "f4483914d38c3f92c11bc778f58bd5abcae64f14",
-   "symbol": "BHARTIARTL",
-   "company": "Bharti Airtel Limited",
-   "category": "unclassified",
-   "tier": "routine",
-   "first_at": "2026-10-30T15:23:54+05:30",
-   "last_at": "2026-10-30T15:23:54+05:30",
-   "headline": "Copy of Newspaper Publication",
-   "summary": null,
-   "results": null,
-   "profile": null,
-   "documents": [
-    {
-     "title": "Copy of Newspaper Publication",
-     "url": "https://nsearchives.nseindia.com/corporate/BHARTIARTL_30102026152337_STXintimationOctober302026.pdf",
-     "filed_at": "2026-10-30T15:23:54+05:30"
-    }
-   ],
-   "price_change_pct": 0.1,
-   "volume_multiple": 0.8,
-   "price_date": "2026-10-30"
-  },
-  {
-   "id": "477080f18a62a8cf3b23b1b8423e3d497d660777",
-   "symbol": "SUNPHARMA",
-   "company": "Sun Pharmaceutical Industries Limited",
-   "category": "unclassified",
-   "tier": "routine",
-   "first_at": "2026-10-30T15:18:46+05:30",
-   "last_at": "2026-10-30T15:18:46+05:30",
-   "headline": "Appointment of Statutory Auditors Pursuant to Mandatory Auditor Rotation",
-   "summary": null,
-   "results": null,
-   "profile": null,
-   "documents": [
-    {
-     "title": "Appointment of Statutory Auditors Pursuant to Mandatory Auditor Rotation",
-     "url": "https://nsearchives.nseindia.com/corporate/SUNSEC_30102026151827_BMOutcome30102026_Conclusion.pdf",
-     "filed_at": "2026-10-30T15:18:46+05:30"
-    }
-   ],
-   "price_change_pct": 0.9,
-   "volume_multiple": 3.4,
-   "price_date": "2026-10-30"
   }
  ]
 }
