@@ -1,6 +1,90 @@
 {
- "as_of": "2026-12-30T02:27:43.797226+05:30",
+ "as_of": "2026-12-30T16:26:54.037602+05:30",
  "events": [
+  {
+   "id": "b5e33e5cf67f557cc21b128383d25273851c256e",
+   "symbol": "ASIANPAINT",
+   "company": "Asian Paints Limited",
+   "category": "litigation",
+   "tier": "critical",
+   "first_at": "2026-12-29T13:41:11+05:30",
+   "last_at": "2026-12-30T16:00:24+05:30",
+   "headline": "An order has been passed under section 73 of the Central Goods and Services Act 2017 and Integrated Goods and Services Act, 2017, imposing penalty",
+   "summary": "Deputy Excise and Taxation Commissioner imposed a demand of Rs.1,00,57,645 tax, Rs.77,37,496 interest, and Rs.10,05,765 penalty for FY…",
+   "results": null,
+   "profile": null,
+   "documents": [
+    {
+     "title": "An order has been passed under section 73 of the Central Goods and Services Act 2017 and Integrated Goods and Services Act, 2017, imposing penalty",
+     "url": "https://nsearchives.nseindia.in/corporate/ASIANPAINT_29122026134034_Reg30IntimationPenaltyOrderHaryana_Signed.pdf",
+     "filed_at": "2026-12-29T13:41:11+05:30"
+    },
+    {
+     "title": "Find enclosed communication in this regard",
+     "url": "https://nsearchives.nseindia.in/corporate/ASIANPAINT_30122026155949_SE_Intimation_-_Reg_30_-_imposition_of_fine_-_Rajasthan_final_signed.pdf",
+     "filed_at": "2026-12-30T16:00:24+05:30"
+    }
+   ],
+   "price_change_pct": -1.1,
+   "volume_multiple": 0.9,
+   "price_date": "2026-12-29"
+  },
+  {
+   "id": "6ec28ee03cdb37d7430c611271c8e8f31c6543d0",
+   "symbol": "BAJFINANCE",
+   "company": "Bajaj Finance Limited",
+   "category": "fund_raise",
+   "tier": "notable",
+   "first_at": "2026-12-30T11:40:56+05:30",
+   "last_at": "2026-12-30T11:40:56+05:30",
+   "headline": "Allotment of 1,12,000 Secured Redeemable Non-Convertible Debentures, at its meeting held on December 30, 2026",
+   "summary": "Bajaj Finance allotted 112,000 Secured NCDs of Rs. 1 lakh each, aggregating Rs. 1,120 crore, with 8.80% p.a. interest and maturity on 28…",
+   "results": null,
+   "profile": null,
+   "documents": [
+    {
+     "title": "Allotment of 1,12,000 Secured Redeemable Non-Convertible Debentures, at its meeting held on December 30, 2026",
+     "url": "https://nsearchives.nseindia.in/corporate/BAJFINANCE_30122026113951_REG30_Allotment_intimation.pdf",
+     "filed_at": "2026-12-30T11:40:56+05:30"
+    }
+   ],
+   "price_change_pct": 2.3,
+   "volume_multiple": 2.3,
+   "price_date": "2026-12-30"
+  },
+  {
+   "id": "00ee1bb3304720038122414cbfc8ba8a7d18c171",
+   "symbol": "DIXON",
+   "company": "Dixon Technologies (India) Limited",
+   "category": "investor_meetings",
+   "tier": "routine",
+   "first_at": "2026-12-30T09:14:19+05:30",
+   "last_at": "2026-12-30T10:00:57+05:30",
+   "headline": "Schedule of meet",
+   "summary": null,
+   "results": null,
+   "profile": null,
+   "documents": [
+    {
+     "title": "Schedule of meet",
+     "url": "https://nsearchives.nseindia.in/corporate/DIXON_30122026091350_InvestorMeetIntimation301202026.pdf",
+     "filed_at": "2026-12-30T09:14:19+05:30"
+    },
+    {
+     "title": "Schedule of meet",
+     "url": "https://nsearchives.nseindia.in/corporate/DIXON_30122026091655_InvestorMeetIntimation301202026.pdf",
+     "filed_at": "2026-12-30T09:17:48+05:30"
+    },
+    {
+     "title": "Outcome of Analyst or Institutional Investor Meet",
+     "url": "https://nsearchives.nseindia.in/corporate/DIXON_30122026100016_InvestorMeetOutcome30122026.pdf",
+     "filed_at": "2026-12-30T10:00:57+05:30"
+    }
+   ],
+   "price_change_pct": -5.9,
+   "volume_multiple": 11.8,
+   "price_date": "2026-12-30"
+  },
   {
    "id": "2f4e352ba58b01a6dfd5b153b9def052f279458f",
    "symbol": "DIXON",
@@ -20,9 +104,9 @@
      "filed_at": "2026-12-29T19:16:29+05:30"
     }
    ],
-   "price_change_pct": null,
-   "volume_multiple": null,
-   "price_date": null
+   "price_change_pct": -5.9,
+   "volume_multiple": 11.8,
+   "price_date": "2026-12-30"
   },
   {
    "id": "f6888c8f472bd8fac84a954f845d6261e32c405c",
@@ -58,9 +142,9 @@
      "filed_at": "2026-12-29T19:01:05+05:30"
     }
    ],
-   "price_change_pct": null,
-   "volume_multiple": null,
-   "price_date": null
+   "price_change_pct": 0.4,
+   "volume_multiple": 0.6,
+   "price_date": "2026-12-29"
   },
   {
    "id": "1f4d7ef324346bffb65f421481f3130d1a078e33",
@@ -81,9 +165,9 @@
      "filed_at": "2026-12-29T17:25:19+05:30"
     }
    ],
-   "price_change_pct": null,
-   "volume_multiple": null,
-   "price_date": null
+   "price_change_pct": -0.0,
+   "volume_multiple": 1.4,
+   "price_date": "2026-12-30"
   },
   {
    "id": "fe2b70ac3a7c57438645b97eb89a907ffaaf4423",
@@ -109,9 +193,9 @@
      "filed_at": "2026-12-29T17:24:59+05:30"
     }
    ],
-   "price_change_pct": null,
-   "volume_multiple": null,
-   "price_date": null
+   "price_change_pct": -0.7,
+   "volume_multiple": 0.8,
+   "price_date": "2026-12-29"
   },
   {
    "id": "0bc801cc628a61990b4fdddc86f6dbf0d6dbc9bf",
@@ -132,9 +216,9 @@
      "filed_at": "2026-12-29T16:37:48+05:30"
     }
    ],
-   "price_change_pct": null,
-   "volume_multiple": null,
-   "price_date": null
+   "price_change_pct": 2.3,
+   "volume_multiple": 2.3,
+   "price_date": "2026-12-30"
   },
   {
    "id": "0231ba758c80bb9d9bab7ef20a557866cf9aaba3",
@@ -155,32 +239,9 @@
      "filed_at": "2026-12-29T15:44:32+05:30"
     }
    ],
-   "price_change_pct": null,
-   "volume_multiple": null,
-   "price_date": null
-  },
-  {
-   "id": "b5e33e5cf67f557cc21b128383d25273851c256e",
-   "symbol": "ASIANPAINT",
-   "company": "Asian Paints Limited",
-   "category": "litigation",
-   "tier": "critical",
-   "first_at": "2026-12-29T13:41:11+05:30",
-   "last_at": "2026-12-29T13:41:11+05:30",
-   "headline": "An order has been passed under section 73 of the Central Goods and Services Act 2017 and Integrated Goods and Services Act, 2017, imposing penalty",
-   "summary": "Deputy Excise and Taxation Commissioner imposed a demand of Rs.1,00,57,645 tax, Rs.77,37,496 interest, and Rs.10,05,765 penalty for FY…",
-   "results": null,
-   "profile": null,
-   "documents": [
-    {
-     "title": "An order has been passed under section 73 of the Central Goods and Services Act 2017 and Integrated Goods and Services Act, 2017, imposing penalty",
-     "url": "https://nsearchives.nseindia.in/corporate/ASIANPAINT_29122026134034_Reg30IntimationPenaltyOrderHaryana_Signed.pdf",
-     "filed_at": "2026-12-29T13:41:11+05:30"
-    }
-   ],
-   "price_change_pct": null,
-   "volume_multiple": null,
-   "price_date": null
+   "price_change_pct": -0.0,
+   "volume_multiple": 0.5,
+   "price_date": "2026-12-30"
   },
   {
    "id": "cf4d677ba0010fb6b771a19ad14a76e7f6e31c2d",
@@ -201,9 +262,9 @@
      "filed_at": "2026-12-28T18:17:57+05:30"
     }
    ],
-   "price_change_pct": null,
-   "volume_multiple": null,
-   "price_date": null
+   "price_change_pct": -0.7,
+   "volume_multiple": 0.8,
+   "price_date": "2026-12-29"
   },
   {
    "id": "619fb8e1c0a2b8f3ed063094312b5edf480e7bb2",
@@ -224,9 +285,9 @@
      "filed_at": "2026-12-28T16:49:29+05:30"
     }
    ],
-   "price_change_pct": null,
-   "volume_multiple": null,
-   "price_date": null
+   "price_change_pct": 0.3,
+   "volume_multiple": 0.9,
+   "price_date": "2026-12-29"
   },
   {
    "id": "2b0b698888b3e3192641278dd237ec35a819f3cb",
@@ -247,9 +308,9 @@
      "filed_at": "2026-12-28T16:33:59+05:30"
     }
    ],
-   "price_change_pct": null,
-   "volume_multiple": null,
-   "price_date": null
+   "price_change_pct": 0.7,
+   "volume_multiple": 1.2,
+   "price_date": "2026-12-29"
   },
   {
    "id": "20bd12cea79255608dca2d276798ba8377e6c586",
@@ -270,9 +331,9 @@
      "filed_at": "2026-12-28T16:19:31+05:30"
     }
    ],
-   "price_change_pct": null,
-   "volume_multiple": null,
-   "price_date": null
+   "price_change_pct": 1.6,
+   "volume_multiple": 0.7,
+   "price_date": "2026-12-29"
   },
   {
    "id": "750b2df2458c91e14c7fc46d2601b7eb476e1031",
@@ -293,9 +354,9 @@
      "filed_at": "2026-12-28T16:08:14+05:30"
     }
    ],
-   "price_change_pct": null,
-   "volume_multiple": null,
-   "price_date": null
+   "price_change_pct": 0.2,
+   "volume_multiple": 1.6,
+   "price_date": "2026-12-29"
   },
   {
    "id": "1fdc539016140d4d636a575e67c99629c7281832",
@@ -6610,29 +6671,6 @@
    ],
    "price_change_pct": -0.4,
    "volume_multiple": 2.1,
-   "price_date": "2026-11-02"
-  },
-  {
-   "id": "66ca87b864c74e1a75220e5e5b5528e943cb8db6",
-   "symbol": "LT",
-   "company": "Larsen & Toubro Limited",
-   "category": "M&A",
-   "tier": "critical",
-   "first_at": "2026-10-31T13:00:35+05:30",
-   "last_at": "2026-10-31T13:00:35+05:30",
-   "headline": "Updates on the Business Transfer Agreement with Vyoma.AI Limited (Vyoma), Wholly owned Subsidiary of the Company and Share Purchase Agreement towards sale of entire stake held in L&T Network Services Private Limited to Vyoma Extension of timeline of completion",
-   "summary": "The estimated completion date for the Business Transfer Agreement with Vyoma.AI and Share Purchase Agreement for L&T Network Services…",
-   "results": null,
-   "profile": null,
-   "documents": [
-    {
-     "title": "Updates on the Business Transfer Agreement with Vyoma.AI Limited (Vyoma), Wholly owned Subsidiary of the Company and Share Purchase Agreement towards sale of entire stake held in L&T Network Services Private Limited to Vyoma Extension of timeline of completion",
-     "url": "https://nsearchives.nseindia.com/corporate/AB_31102026130022_SEIntimation_ExtensionofBTAVyoma_31102026.pdf",
-     "filed_at": "2026-10-31T13:00:35+05:30"
-    }
-   ],
-   "price_change_pct": 1.8,
-   "volume_multiple": 1.0,
    "price_date": "2026-11-02"
   }
  ]
