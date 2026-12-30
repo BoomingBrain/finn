@@ -1,6 +1,75 @@
 {
- "as_of": "2026-12-30T17:29:14.043702+05:30",
+ "as_of": "2026-12-31T04:56:05.823833+05:30",
  "events": [
+  {
+   "id": "ea50bac6c98aa9c911b7a9d8b9140066a9854cab",
+   "symbol": "DEEPAKNTR",
+   "company": "Deepak Nitrite Limited",
+   "category": "unclassified",
+   "tier": "routine",
+   "first_at": "2026-12-30T18:13:22+05:30",
+   "last_at": "2026-12-30T18:13:22+05:30",
+   "headline": "General Updates",
+   "summary": null,
+   "results": null,
+   "profile": null,
+   "documents": [
+    {
+     "title": "General Updates",
+     "url": "https://nsearchives.nseindia.in/corporate/DEEPAKNTR_30122026181214_NSE-disclosure30-30-12-2026.pdf",
+     "filed_at": "2026-12-30T18:13:22+05:30"
+    }
+   ],
+   "price_change_pct": null,
+   "volume_multiple": null,
+   "price_date": null
+  },
+  {
+   "id": "c838f2425a5f20022e05c4bc8a7df1360453daaf",
+   "symbol": "DIXON",
+   "company": "Dixon Technologies (India) Limited",
+   "category": "unclassified",
+   "tier": "routine",
+   "first_at": "2026-12-30T18:03:00+05:30",
+   "last_at": "2026-12-30T18:03:00+05:30",
+   "headline": "The Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015",
+   "summary": null,
+   "results": null,
+   "profile": null,
+   "documents": [
+    {
+     "title": "The Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015",
+     "url": "https://nsearchives.nseindia.in/corporate/DIXON_30122026180017_TradingWindowClosureIntimation31122026.pdf",
+     "filed_at": "2026-12-30T18:03:00+05:30"
+    }
+   ],
+   "price_change_pct": null,
+   "volume_multiple": null,
+   "price_date": null
+  },
+  {
+   "id": "a9a6bbb1f16058b7ab7e4721ba784c4af5d98614",
+   "symbol": "DMART",
+   "company": "Avenue Supermarts Limited",
+   "category": "press_release",
+   "tier": "notable",
+   "first_at": "2026-12-30T17:49:34+05:30",
+   "last_at": "2026-12-30T17:49:34+05:30",
+   "headline": "Store Opening Intimation",
+   "summary": "Avenue Supermarts opened 3 new stores in Madurai, Gadag, and Udaipur, taking its total store count to 528.",
+   "results": null,
+   "profile": null,
+   "documents": [
+    {
+     "title": "Store Opening Intimation",
+     "url": "https://nsearchives.nseindia.in/corporate/DMART_30122026174915_ASLInitmationStoreOpening30122026.pdf",
+     "filed_at": "2026-12-30T17:49:34+05:30"
+    }
+   ],
+   "price_change_pct": null,
+   "volume_multiple": null,
+   "price_date": null
+  },
   {
    "id": "b5e33e5cf67f557cc21b128383d25273851c256e",
    "symbol": "ASIANPAINT",
@@ -53,9 +122,9 @@
      "filed_at": "2026-12-30T11:40:56+05:30"
     }
    ],
-   "price_change_pct": 2.3,
-   "volume_multiple": 2.3,
-   "price_date": "2026-12-30"
+   "price_change_pct": null,
+   "volume_multiple": null,
+   "price_date": null
   },
   {
    "id": "00ee1bb3304720038122414cbfc8ba8a7d18c171",
@@ -86,9 +155,9 @@
      "filed_at": "2026-12-30T10:00:57+05:30"
     }
    ],
-   "price_change_pct": -5.9,
-   "volume_multiple": 11.8,
-   "price_date": "2026-12-30"
+   "price_change_pct": null,
+   "volume_multiple": null,
+   "price_date": null
   },
   {
    "id": "2f4e352ba58b01a6dfd5b153b9def052f279458f",
@@ -109,9 +178,9 @@
      "filed_at": "2026-12-29T19:16:29+05:30"
     }
    ],
-   "price_change_pct": -5.9,
-   "volume_multiple": 11.8,
-   "price_date": "2026-12-30"
+   "price_change_pct": null,
+   "volume_multiple": null,
+   "price_date": null
   },
   {
    "id": "f6888c8f472bd8fac84a954f845d6261e32c405c",
@@ -170,9 +239,9 @@
      "filed_at": "2026-12-29T17:25:19+05:30"
     }
    ],
-   "price_change_pct": -0.0,
-   "volume_multiple": 1.4,
-   "price_date": "2026-12-30"
+   "price_change_pct": null,
+   "volume_multiple": null,
+   "price_date": null
   },
   {
    "id": "fe2b70ac3a7c57438645b97eb89a907ffaaf4423",
@@ -221,9 +290,9 @@
      "filed_at": "2026-12-29T16:37:48+05:30"
     }
    ],
-   "price_change_pct": 2.3,
-   "volume_multiple": 2.3,
-   "price_date": "2026-12-30"
+   "price_change_pct": null,
+   "volume_multiple": null,
+   "price_date": null
   },
   {
    "id": "0231ba758c80bb9d9bab7ef20a557866cf9aaba3",
@@ -244,9 +313,9 @@
      "filed_at": "2026-12-29T15:44:32+05:30"
     }
    ],
-   "price_change_pct": -0.0,
-   "volume_multiple": 0.5,
-   "price_date": "2026-12-30"
+   "price_change_pct": null,
+   "volume_multiple": null,
+   "price_date": null
   },
   {
    "id": "cf4d677ba0010fb6b771a19ad14a76e7f6e31c2d",
@@ -6520,23 +6589,18 @@
    "price_date": "2026-11-02"
   },
   {
-   "id": "dd09956338cc4c66d06f93118db4703c07de2655",
+   "id": "d68ca05bce32b7d7ec55d682281a36018600d172",
    "symbol": "RELIANCE",
    "company": "Reliance Industries Limited",
    "category": "results",
    "tier": "critical",
-   "first_at": "2026-10-31T17:34:03+05:30",
+   "first_at": "2026-11-01T23:09:22+05:30",
    "last_at": "2026-11-01T23:09:22+05:30",
-   "headline": "Audio recording of the discussion on the Unaudited Financial Results (Consolidated and Standalone) of the Company for the quarter and half year ended September 30, 2026, at the analyst meet held on October 30, 2026, is available on the website of the Company",
+   "headline": "Transcript of the discussion on the Unaudited Financial Results (Consolidated and Standalone) of the Company for the quarter and half year ended September 30, 2026, at the analyst meet held on October 30, 2026, is attached and also available on the website of the Company",
    "summary": null,
    "results": null,
    "profile": null,
    "documents": [
-    {
-     "title": "Audio recording of the discussion on the Unaudited Financial Results (Consolidated and Standalone) of the Company for the quarter and half year ended September 30, 2026, at the analyst meet held on October 30, 2026, is available on the website of the Company",
-     "url": "https://nsearchives.nseindia.com/corporate/kavinavora_31102026173331_SE_31102026_AR.pdf",
-     "filed_at": "2026-10-31T17:34:03+05:30"
-    },
     {
      "title": "Transcript of the discussion on the Unaudited Financial Results (Consolidated and Standalone) of the Company for the quarter and half year ended September 30, 2026, at the analyst meet held on October 30, 2026, is attached and also available on the website of the Company",
      "url": "https://nsearchives.nseindia.com/corporate/kavinavora_01112026230907_SE_01112026.pdf",
@@ -6545,137 +6609,6 @@
    ],
    "price_change_pct": 11.6,
    "volume_multiple": 5.8,
-   "price_date": "2026-11-02"
-  },
-  {
-   "id": "7e058b5443cf352d1cf521df7e530d3431fa8bab",
-   "symbol": "HDFCBANK",
-   "company": "HDFC Bank Limited",
-   "category": "management_change",
-   "tier": "critical",
-   "first_at": "2026-10-31T22:16:44+05:30",
-   "last_at": "2026-10-31T22:16:44+05:30",
-   "headline": "Change in Management",
-   "summary": null,
-   "results": null,
-   "profile": {
-    "name": "Sanjay D'Souza",
-    "role": "Group Head – Business Banking, Emerging & Micro Enterprises Group and a Senior Management Personnel",
-    "change": "resigned",
-    "effective_date": "October 31, 2026",
-    "background": "During his association with the Bank for nearly 27 years, Mr. Sanjay D'Souza was one of the key architects of the Bank's SME business, contributing significantly across both Credit and Business.",
-    "prior_roles": [
-     "Group Head – Business Banking, Emerging & Micro Enterprises Group"
-    ]
-   },
-   "documents": [
-    {
-     "title": "Change in Management",
-     "url": "https://nsearchives.nseindia.com/corporate/HDFCBANK3_31102026221631_SE_INTIMATION-_Sanjay_Dsouza.pdf",
-     "filed_at": "2026-10-31T22:16:44+05:30"
-    }
-   ],
-   "price_change_pct": 1.0,
-   "volume_multiple": 0.7,
-   "price_date": "2026-11-02"
-  },
-  {
-   "id": "ba3c4f6acdb0c2d79058ba29823d5e3e814ec6ce",
-   "symbol": "SUNPHARMA",
-   "company": "Sun Pharmaceutical Industries Limited",
-   "category": "postal_ballot",
-   "tier": "routine",
-   "first_at": "2026-10-31T20:14:24+05:30",
-   "last_at": "2026-10-31T20:14:24+05:30",
-   "headline": "Completion and Results of Postal Ballot dated 01 October 2026",
-   "summary": null,
-   "results": null,
-   "profile": null,
-   "documents": [
-    {
-     "title": "Completion and Results of Postal Ballot dated 01 October 2026",
-     "url": "https://nsearchives.nseindia.com/corporate/SUNSEC_31102026201341_SEIntimationforVR_-_31_October_2026.pdf",
-     "filed_at": "2026-10-31T20:14:24+05:30"
-    }
-   ],
-   "price_change_pct": -0.4,
-   "volume_multiple": 2.1,
-   "price_date": "2026-11-02"
-  },
-  {
-   "id": "8278ae32c48c7377f8baf4ba4618a3e6c4793bf8",
-   "symbol": "DIXON",
-   "company": "Dixon Technologies (India) Limited",
-   "category": "results",
-   "tier": "critical",
-   "first_at": "2026-10-31T19:32:44+05:30",
-   "last_at": "2026-10-31T19:32:44+05:30",
-   "headline": "Copy of newspaper publication of Unaudited Financial Results (standalone & consolidated) of the Company for the quarter and half year ended 30th September, 2026",
-   "summary": null,
-   "results": null,
-   "profile": null,
-   "documents": [
-    {
-     "title": "Copy of newspaper publication of Unaudited Financial Results (standalone & consolidated) of the Company for the quarter and half year ended 30th September, 2026",
-     "url": "https://nsearchives.nseindia.com/corporate/DIXON_31102026192630_NewspaperAdvertisement31101026.pdf",
-     "filed_at": "2026-10-31T19:32:44+05:30"
-    }
-   ],
-   "price_change_pct": 12.0,
-   "volume_multiple": 6.0,
-   "price_date": "2026-11-02"
-  },
-  {
-   "id": "d95a891272dc8189d3fd78f708cd6086e81b91f4",
-   "symbol": "KPITTECH",
-   "company": "KPIT Technologies Limited",
-   "category": "management_change",
-   "tier": "critical",
-   "first_at": "2026-10-31T18:25:33+05:30",
-   "last_at": "2026-10-31T18:25:33+05:30",
-   "headline": "Prof. Rajiv Lal (DIN: 09360601) completed his 2nd term as an Independent Director of the Company on October 31, 2026, and consequently he has ceased to be a Director of the Company w.e.f. the end of business hours of said date",
-   "summary": null,
-   "results": null,
-   "profile": {
-    "name": "Prof. Rajiv Lal",
-    "role": "Independent Director",
-    "change": "resigned",
-    "effective_date": "October 31, 2026, after the end of business hours",
-    "background": "",
-    "prior_roles": []
-   },
-   "documents": [
-    {
-     "title": "Prof. Rajiv Lal (DIN: 09360601) completed his 2nd term as an Independent Director of the Company on October 31, 2026, and consequently he has ceased to be a Director of the Company w.e.f. the end of business hours of said date",
-     "url": "https://nsearchives.nseindia.com/corporate/KPITTECH_31102026182503_KPIT_Rajiv_Lal_Completion_of_Tenure-S.pdf",
-     "filed_at": "2026-10-31T18:25:33+05:30"
-    }
-   ],
-   "price_change_pct": 0.3,
-   "volume_multiple": 0.4,
-   "price_date": "2026-11-02"
-  },
-  {
-   "id": "40ede63617b7b9c5c4fe28eda65e2c58ec5fbbc7",
-   "symbol": "SUNPHARMA",
-   "company": "Sun Pharmaceutical Industries Limited",
-   "category": "results",
-   "tier": "critical",
-   "first_at": "2026-10-31T17:32:02+05:30",
-   "last_at": "2026-10-31T17:32:02+05:30",
-   "headline": "Copy of Newspaper Publication",
-   "summary": null,
-   "results": null,
-   "profile": null,
-   "documents": [
-    {
-     "title": "Copy of Newspaper Publication",
-     "url": "https://nsearchives.nseindia.com/corporate/SUNSEC_31102026173121_SEIntimationforFinancialResultsNewspaperadvertisement.pdf",
-     "filed_at": "2026-10-31T17:32:02+05:30"
-    }
-   ],
-   "price_change_pct": -0.4,
-   "volume_multiple": 2.1,
    "price_date": "2026-11-02"
   }
  ]
