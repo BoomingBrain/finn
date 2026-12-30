@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-30T16:26:54.037602+05:30",
+ "as_of": "2026-12-30T17:29:14.043702+05:30",
  "events": [
   {
    "id": "b5e33e5cf67f557cc21b128383d25273851c256e",
@@ -8,7 +8,7 @@
    "category": "litigation",
    "tier": "critical",
    "first_at": "2026-12-29T13:41:11+05:30",
-   "last_at": "2026-12-30T16:00:24+05:30",
+   "last_at": "2026-12-30T17:09:31+05:30",
    "headline": "An order has been passed under section 73 of the Central Goods and Services Act 2017 and Integrated Goods and Services Act, 2017, imposing penalty",
    "summary": "Deputy Excise and Taxation Commissioner imposed a demand of Rs.1,00,57,645 tax, Rs.77,37,496 interest, and Rs.10,05,765 penalty for FY…",
    "results": null,
@@ -23,6 +23,11 @@
      "title": "Find enclosed communication in this regard",
      "url": "https://nsearchives.nseindia.in/corporate/ASIANPAINT_30122026155949_SE_Intimation_-_Reg_30_-_imposition_of_fine_-_Rajasthan_final_signed.pdf",
      "filed_at": "2026-12-30T16:00:24+05:30"
+    },
+    {
+     "title": "Find enclosed details with respect to Order dated 29th December 2026 passed by Additional Commissioner of Central Tax, Bengaluru, Karnataka imposing penalty",
+     "url": "https://nsearchives.nseindia.in/corporate/ASIANPAINT_30122026170906_SE_Intimation_-_Reg_30_-_imposition_of_fine_-_Karnataka-_final.pdf",
+     "filed_at": "2026-12-30T17:09:31+05:30"
     }
    ],
    "price_change_pct": -1.1,
