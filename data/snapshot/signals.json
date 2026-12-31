@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-31T12:20:42.300113+05:30",
+ "as_of": "2026-12-31T17:58:44.018292+05:30",
  "names": {
   "RELIANCE": "Reliance Industries",
   "HDFCBANK": "HDFC Bank",
@@ -22,12 +22,6 @@
  },
  "series": {
   "RELIANCE": [
-   {
-    "date": "2026-10-01",
-    "close": 1167.699951171875,
-    "change_pct": -1.63,
-    "volume_multiple": 1.38
-   },
    {
     "date": "2026-10-05",
     "close": 1186.4000244140625,
@@ -381,15 +375,15 @@
     "close": 1220.699951171875,
     "change_pct": -0.02,
     "volume_multiple": 1.4
+   },
+   {
+    "date": "2026-12-31",
+    "close": 1231.0,
+    "change_pct": 0.84,
+    "volume_multiple": 0.55
    }
   ],
   "HDFCBANK": [
-   {
-    "date": "2026-10-01",
-    "close": 721.2000122070312,
-    "change_pct": 1.76,
-    "volume_multiple": 1.26
-   },
    {
     "date": "2026-10-05",
     "close": 704.7999877929688,
@@ -743,15 +737,15 @@
     "close": 831.7999877929688,
     "change_pct": -2.23,
     "volume_multiple": 1.02
+   },
+   {
+    "date": "2026-12-31",
+    "close": 847.9000244140625,
+    "change_pct": 1.94,
+    "volume_multiple": 0.73
    }
   ],
   "INFY": [
-   {
-    "date": "2026-10-01",
-    "close": 1011.8217163085938,
-    "change_pct": 4.11,
-    "volume_multiple": 1.65
-   },
    {
     "date": "2026-10-05",
     "close": 997.6464233398438,
@@ -1105,15 +1099,15 @@
     "close": 1088.0,
     "change_pct": -0.05,
     "volume_multiple": 0.48
+   },
+   {
+    "date": "2026-12-31",
+    "close": 1086.4000244140625,
+    "change_pct": -0.15,
+    "volume_multiple": 0.75
    }
   ],
   "BHARTIARTL": [
-   {
-    "date": "2026-10-01",
-    "close": 1741.0999755859375,
-    "change_pct": -0.9,
-    "volume_multiple": 1.01
-   },
    {
     "date": "2026-10-05",
     "close": 1779.9000244140625,
@@ -1467,15 +1461,15 @@
     "close": 1957.0,
     "change_pct": 0.15,
     "volume_multiple": 0.72
+   },
+   {
+    "date": "2026-12-31",
+    "close": 1962.0,
+    "change_pct": 0.26,
+    "volume_multiple": 0.53
    }
   ],
   "ITC": [
-   {
-    "date": "2026-10-01",
-    "close": 255.89999389648438,
-    "change_pct": -2.61,
-    "volume_multiple": 1.44
-   },
    {
     "date": "2026-10-05",
     "close": 268.8999938964844,
@@ -1829,15 +1823,15 @@
     "close": 293.1000061035156,
     "change_pct": -1.66,
     "volume_multiple": 0.78
+   },
+   {
+    "date": "2026-12-31",
+    "close": 296.29998779296875,
+    "change_pct": 1.09,
+    "volume_multiple": 0.46
    }
   ],
   "LT": [
-   {
-    "date": "2026-10-01",
-    "close": 3693.39990234375,
-    "change_pct": -1.77,
-    "volume_multiple": 1.45
-   },
    {
     "date": "2026-10-05",
     "close": 3750.0,
@@ -2191,15 +2185,15 @@
     "close": 4187.5,
     "change_pct": 0.01,
     "volume_multiple": 0.86
+   },
+   {
+    "date": "2026-12-31",
+    "close": 4200.0,
+    "change_pct": 0.3,
+    "volume_multiple": 0.45
    }
   ],
   "SUNPHARMA": [
-   {
-    "date": "2026-10-01",
-    "close": 1801.0,
-    "change_pct": -0.86,
-    "volume_multiple": 1.51
-   },
    {
     "date": "2026-10-05",
     "close": 1779.699951171875,
@@ -2553,21 +2547,15 @@
     "close": 2206.199951171875,
     "change_pct": 1.79,
     "volume_multiple": 1.58
+   },
+   {
+    "date": "2026-12-31",
+    "close": 2136.0,
+    "change_pct": -3.18,
+    "volume_multiple": 0.95
    }
   ],
   "TITAN": [
-   {
-    "date": "2026-09-30",
-    "close": 4587.0,
-    "change_pct": -1.88,
-    "volume_multiple": 1.53
-   },
-   {
-    "date": "2026-10-01",
-    "close": 4515.7001953125,
-    "change_pct": -1.55,
-    "volume_multiple": 1.1
-   },
    {
     "date": "2026-10-05",
     "close": 4580.0,
@@ -2915,15 +2903,21 @@
     "close": 4772.0,
     "change_pct": -0.42,
     "volume_multiple": 0.4
+   },
+   {
+    "date": "2026-12-30",
+    "close": 4795.2001953125,
+    "change_pct": 0.49,
+    "volume_multiple": 0.81
+   },
+   {
+    "date": "2026-12-31",
+    "close": 4721.0,
+    "change_pct": -1.55,
+    "volume_multiple": 0.57
    }
   ],
   "BAJFINANCE": [
-   {
-    "date": "2026-10-01",
-    "close": 948.2999877929688,
-    "change_pct": -1.16,
-    "volume_multiple": 0.9
-   },
    {
     "date": "2026-10-05",
     "close": 970.0,
@@ -3277,15 +3271,15 @@
     "close": 1115.4000244140625,
     "change_pct": 2.3,
     "volume_multiple": 2.33
+   },
+   {
+    "date": "2026-12-31",
+    "close": 1104.0999755859375,
+    "change_pct": -1.01,
+    "volume_multiple": 0.87
    }
   ],
   "ASIANPAINT": [
-   {
-    "date": "2026-10-01",
-    "close": 2401.32275390625,
-    "change_pct": 0.18,
-    "volume_multiple": 1.88
-   },
    {
     "date": "2026-10-05",
     "close": 2360.41943359375,
@@ -3639,21 +3633,15 @@
     "close": 2419.89990234375,
     "change_pct": -1.23,
     "volume_multiple": 2.09
+   },
+   {
+    "date": "2026-12-31",
+    "close": 2451.10009765625,
+    "change_pct": 1.29,
+    "volume_multiple": 0.74
    }
   ],
   "DMART": [
-   {
-    "date": "2026-09-30",
-    "close": 3801.39990234375,
-    "change_pct": 1.37,
-    "volume_multiple": 1.45
-   },
-   {
-    "date": "2026-10-01",
-    "close": 3813.0,
-    "change_pct": 0.31,
-    "volume_multiple": 1.49
-   },
    {
     "date": "2026-10-05",
     "close": 3567.0,
@@ -4001,15 +3989,21 @@
     "close": 3409.5,
     "change_pct": -0.66,
     "volume_multiple": 0.81
+   },
+   {
+    "date": "2026-12-30",
+    "close": 3520.0,
+    "change_pct": 3.24,
+    "volume_multiple": 1.94
+   },
+   {
+    "date": "2026-12-31",
+    "close": 3480.0,
+    "change_pct": -1.14,
+    "volume_multiple": 0.53
    }
   ],
   "POLYCAB": [
-   {
-    "date": "2026-10-01",
-    "close": 7990.0,
-    "change_pct": -0.45,
-    "volume_multiple": 1.02
-   },
    {
     "date": "2026-10-05",
     "close": 8080.0,
@@ -4363,15 +4357,15 @@
     "close": 6749.5,
     "change_pct": -5.1,
     "volume_multiple": 3.82
+   },
+   {
+    "date": "2026-12-31",
+    "close": 7300.0,
+    "change_pct": 8.16,
+    "volume_multiple": 9.23
    }
   ],
   "DIXON": [
-   {
-    "date": "2026-10-01",
-    "close": 12700.0,
-    "change_pct": -3.05,
-    "volume_multiple": 0.77
-   },
    {
     "date": "2026-10-05",
     "close": 12748.0,
@@ -4725,15 +4719,15 @@
     "close": 11400.0,
     "change_pct": -5.94,
     "volume_multiple": 11.81
+   },
+   {
+    "date": "2026-12-31",
+    "close": 11699.0,
+    "change_pct": 2.62,
+    "volume_multiple": 1.08
    }
   ],
   "PERSISTENT": [
-   {
-    "date": "2026-10-01",
-    "close": 5367.0,
-    "change_pct": 1.67,
-    "volume_multiple": 1.18
-   },
    {
     "date": "2026-10-05",
     "close": 5530.0,
@@ -5087,15 +5081,15 @@
     "close": 6139.0,
     "change_pct": 0.51,
     "volume_multiple": 2.64
+   },
+   {
+    "date": "2026-12-31",
+    "close": 6136.0,
+    "change_pct": -0.05,
+    "volume_multiple": 0.55
    }
   ],
   "TRENT": [
-   {
-    "date": "2026-10-01",
-    "close": 2580.0,
-    "change_pct": -1.59,
-    "volume_multiple": 1.22
-   },
    {
     "date": "2026-10-05",
     "close": 2580.0,
@@ -5449,15 +5443,15 @@
     "close": 3309.5,
     "change_pct": 1.39,
     "volume_multiple": 1.31
+   },
+   {
+    "date": "2026-12-31",
+    "close": 3378.0,
+    "change_pct": 2.07,
+    "volume_multiple": 0.7
    }
   ],
   "IRCTC": [
-   {
-    "date": "2026-10-01",
-    "close": 454.1000061035156,
-    "change_pct": -0.29,
-    "volume_multiple": 2.25
-   },
    {
     "date": "2026-10-05",
     "close": 452.79998779296875,
@@ -5811,21 +5805,15 @@
     "close": 428.79998779296875,
     "change_pct": 0.5,
     "volume_multiple": 1.24
+   },
+   {
+    "date": "2026-12-31",
+    "close": 431.79998779296875,
+    "change_pct": 0.7,
+    "volume_multiple": 1.11
    }
   ],
   "DEEPAKNTR": [
-   {
-    "date": "2026-09-30",
-    "close": 1529.800048828125,
-    "change_pct": 0.05,
-    "volume_multiple": 0.5
-   },
-   {
-    "date": "2026-10-01",
-    "close": 1492.800048828125,
-    "change_pct": -2.42,
-    "volume_multiple": 0.66
-   },
    {
     "date": "2026-10-05",
     "close": 1497.0,
@@ -6173,15 +6161,21 @@
     "close": 1582.199951171875,
     "change_pct": 1.64,
     "volume_multiple": 0.68
+   },
+   {
+    "date": "2026-12-30",
+    "close": 1559.800048828125,
+    "change_pct": -1.42,
+    "volume_multiple": 0.67
+   },
+   {
+    "date": "2026-12-31",
+    "close": 1597.5,
+    "change_pct": 2.42,
+    "volume_multiple": 0.87
    }
   ],
   "KPITTECH": [
-   {
-    "date": "2026-10-01",
-    "close": 492.0,
-    "change_pct": -1.42,
-    "volume_multiple": 1.26
-   },
    {
     "date": "2026-10-05",
     "close": 489.5,
@@ -6535,6 +6529,12 @@
     "close": 531.8499755859375,
     "change_pct": -1.44,
     "volume_multiple": 0.69
+   },
+   {
+    "date": "2026-12-31",
+    "close": 528.0,
+    "change_pct": -0.72,
+    "volume_multiple": 0.35
    }
   ]
  }

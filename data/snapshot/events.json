@@ -1,6 +1,172 @@
 {
- "as_of": "2026-12-31T12:20:42.300113+05:30",
+ "as_of": "2026-12-31T17:58:44.018292+05:30",
  "events": [
+  {
+   "id": "77a312f1b1fc63693b05d82dd43612fc46982881",
+   "symbol": "ASIANPAINT",
+   "company": "Asian Paints Limited",
+   "category": "investor_meetings",
+   "tier": "routine",
+   "first_at": "2026-12-31T17:47:30+05:30",
+   "last_at": "2026-12-31T17:47:30+05:30",
+   "headline": "Find enclosed communication with respect to the investor conference to be held on 19th January 2027, wherein the management will brief the investors on the performance of the Company for the quarter and nine months period ending 31st December 2026",
+   "summary": null,
+   "results": null,
+   "profile": null,
+   "documents": [
+    {
+     "title": "Find enclosed communication with respect to the investor conference to be held on 19th January 2027, wherein the management will brief the investors on the performance of the Company for the quarter and nine months period ending 31st December 2026",
+     "url": "https://nsearchives.nseindia.in/corporate/ASIANPAINT_31122026174649_Investor_conference_Q3_2026-27.pdf",
+     "filed_at": "2026-12-31T17:47:30+05:30"
+    }
+   ],
+   "price_change_pct": null,
+   "volume_multiple": null,
+   "price_date": null
+  },
+  {
+   "id": "ea380738cdb3877ae791512535cbfc553b58979a",
+   "symbol": "LT",
+   "company": "Larsen & Toubro Limited",
+   "category": "M&A",
+   "tier": "critical",
+   "first_at": "2026-12-31T17:06:59+05:30",
+   "last_at": "2026-12-31T17:06:59+05:30",
+   "headline": "Completion of Business Transfer Agreement with Vyoma.AI Limited (Vyoma), Wholly owned Subsidiary of the Company and Share Purchase Agreement towards sale of entire stake held in L&T Network Services Private Limited (LTNSPL) to Vyoma",
+   "summary": "L&T transferred its Data Center and Cloud Services business and sold its entire stake in L&T Network Services Private Limited to…",
+   "results": null,
+   "profile": null,
+   "documents": [
+    {
+     "title": "Completion of Business Transfer Agreement with Vyoma.AI Limited (Vyoma), Wholly owned Subsidiary of the Company and Share Purchase Agreement towards sale of entire stake held in L&T Network Services Private Limited (LTNSPL) to Vyoma",
+     "url": "https://nsearchives.nseindia.in/corporate/PAM_31122026170608_Intimation311226.pdf",
+     "filed_at": "2026-12-31T17:06:59+05:30"
+    }
+   ],
+   "price_change_pct": null,
+   "volume_multiple": null,
+   "price_date": null
+  },
+  {
+   "id": "26a86ddedd7ff97c1faa303fa80b29abb21984e0",
+   "symbol": "RELIANCE",
+   "company": "Reliance Industries Limited",
+   "category": "unclassified",
+   "tier": "routine",
+   "first_at": "2026-12-31T16:45:42+05:30",
+   "last_at": "2026-12-31T16:45:42+05:30",
+   "headline": "The Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015",
+   "summary": null,
+   "results": null,
+   "profile": null,
+   "documents": [
+    {
+     "title": "The Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015",
+     "url": "https://nsearchives.nseindia.in/corporate/Bparekh_31122026164454_SE_TWC_311226.pdf",
+     "filed_at": "2026-12-31T16:45:42+05:30"
+    }
+   ],
+   "price_change_pct": null,
+   "volume_multiple": null,
+   "price_date": null
+  },
+  {
+   "id": "41d4ec358fcda5e3f4e560d373f012705e7d233e",
+   "symbol": "ASIANPAINT",
+   "company": "Asian Paints Limited",
+   "category": "unclassified",
+   "tier": "routine",
+   "first_at": "2026-12-31T16:27:59+05:30",
+   "last_at": "2026-12-31T16:27:59+05:30",
+   "headline": "Pursuant to Regulation 30 read with Para A Part A of Schedule III of the Listing Regulations, please find enclosed copies of notice given to the shareholders regarding transfer of equity shares to the IEPF Authority",
+   "summary": null,
+   "results": null,
+   "profile": null,
+   "documents": [
+    {
+     "title": "Pursuant to Regulation 30 read with Para A Part A of Schedule III of the Listing Regulations, please find enclosed copies of notice given to the shareholders regarding transfer of equity shares to the IEPF Authority",
+     "url": "https://nsearchives.nseindia.in/corporate/ASIANPAINT_31122026162626_SEIntimationIEPFNewspaperAdvertisementsigned.pdf",
+     "filed_at": "2026-12-31T16:27:59+05:30"
+    }
+   ],
+   "price_change_pct": null,
+   "volume_multiple": null,
+   "price_date": null
+  },
+  {
+   "id": "3f101766a0eee6e148de90464a6eaa0b2cde0695",
+   "symbol": "IRCTC",
+   "company": "Indian Railway Catering And Tourism Corporation Limited",
+   "category": "unclassified",
+   "tier": "routine",
+   "first_at": "2026-12-31T15:59:24+05:30",
+   "last_at": "2026-12-31T15:59:24+05:30",
+   "headline": "Disclosure of ESG rating by NSE Sustainability Ratings & Analytics Limited",
+   "summary": null,
+   "results": null,
+   "profile": null,
+   "documents": [
+    {
+     "title": "Disclosure of ESG rating by NSE Sustainability Ratings & Analytics Limited",
+     "url": "https://nsearchives.nseindia.in/corporate/IRCTC_31122026155903_NSESustainabilityRatingsandAnalyticsLimited.pdf",
+     "filed_at": "2026-12-31T15:59:24+05:30"
+    }
+   ],
+   "price_change_pct": null,
+   "volume_multiple": null,
+   "price_date": null
+  },
+  {
+   "id": "c45315c78a74b2c145e989edad75331b8d9d2a42",
+   "symbol": "BHARTIARTL",
+   "company": "Bharti Airtel Limited",
+   "category": "litigation",
+   "tier": "critical",
+   "first_at": "2026-12-31T15:50:10+05:30",
+   "last_at": "2026-12-31T15:50:10+05:30",
+   "headline": "Action(s) taken or orders passed",
+   "summary": "Airtel received two DoT penalty notices: Rs.5.48 lakh for Assam LSA subscriber verification violation and Rs.2.09 lakh for Madhya Pradesh…",
+   "results": null,
+   "profile": null,
+   "documents": [
+    {
+     "title": "Action(s) taken or orders passed",
+     "url": "https://nsearchives.nseindia.in/corporate/BHARTIARTL_31122026154456_BhartiAirtelReg30disclosure.pdf",
+     "filed_at": "2026-12-31T15:50:10+05:30"
+    }
+   ],
+   "price_change_pct": null,
+   "volume_multiple": null,
+   "price_date": null
+  },
+  {
+   "id": "c838f2425a5f20022e05c4bc8a7df1360453daaf",
+   "symbol": "DIXON",
+   "company": "Dixon Technologies (India) Limited",
+   "category": "unclassified",
+   "tier": "routine",
+   "first_at": "2026-12-30T18:03:00+05:30",
+   "last_at": "2026-12-31T12:41:28+05:30",
+   "headline": "The Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015",
+   "summary": null,
+   "results": null,
+   "profile": null,
+   "documents": [
+    {
+     "title": "The Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015",
+     "url": "https://nsearchives.nseindia.in/corporate/DIXON_30122026180017_TradingWindowClosureIntimation31122026.pdf",
+     "filed_at": "2026-12-30T18:03:00+05:30"
+    },
+    {
+     "title": "ESG Rating assigned by NSE Sustainability Ratings & Analytics Limited for FY 2026",
+     "url": "https://nsearchives.nseindia.in/corporate/DIXON_31122026124044_ESGRating-_NSE30122026.pdf",
+     "filed_at": "2026-12-31T12:41:28+05:30"
+    }
+   ],
+   "price_change_pct": 2.6,
+   "volume_multiple": 1.1,
+   "price_date": "2026-12-31"
+  },
   {
    "id": "ea50bac6c98aa9c911b7a9d8b9140066a9854cab",
    "symbol": "DEEPAKNTR",
@@ -20,32 +186,9 @@
      "filed_at": "2026-12-30T18:13:22+05:30"
     }
    ],
-   "price_change_pct": null,
-   "volume_multiple": null,
-   "price_date": null
-  },
-  {
-   "id": "c838f2425a5f20022e05c4bc8a7df1360453daaf",
-   "symbol": "DIXON",
-   "company": "Dixon Technologies (India) Limited",
-   "category": "unclassified",
-   "tier": "routine",
-   "first_at": "2026-12-30T18:03:00+05:30",
-   "last_at": "2026-12-30T18:03:00+05:30",
-   "headline": "The Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015",
-   "summary": null,
-   "results": null,
-   "profile": null,
-   "documents": [
-    {
-     "title": "The Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015",
-     "url": "https://nsearchives.nseindia.in/corporate/DIXON_30122026180017_TradingWindowClosureIntimation31122026.pdf",
-     "filed_at": "2026-12-30T18:03:00+05:30"
-    }
-   ],
-   "price_change_pct": null,
-   "volume_multiple": null,
-   "price_date": null
+   "price_change_pct": 2.4,
+   "volume_multiple": 0.9,
+   "price_date": "2026-12-31"
   },
   {
    "id": "a9a6bbb1f16058b7ab7e4721ba784c4af5d98614",
@@ -66,9 +209,9 @@
      "filed_at": "2026-12-30T17:49:34+05:30"
     }
    ],
-   "price_change_pct": null,
-   "volume_multiple": null,
-   "price_date": null
+   "price_change_pct": -1.1,
+   "volume_multiple": 0.5,
+   "price_date": "2026-12-31"
   },
   {
    "id": "b5e33e5cf67f557cc21b128383d25273851c256e",

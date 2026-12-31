@@ -1,6 +1,132 @@
 {
- "as_of": "2026-12-31T12:20:42.300113+05:30",
+ "as_of": "2026-12-31T17:58:44.018292+05:30",
  "announcements": [
+  {
+   "announcement": {
+    "id": "77a312f1b1fc63693b05d82dd43612fc46982881",
+    "symbol": "ASIANPAINT",
+    "company": "Asian Paints Limited",
+    "filed_at": "2026-12-31T17:47:30+05:30",
+    "subject": "Find enclosed communication with respect to the investor conference to be held on 19th January 2027, wherein the management will brief the investors on the performance of the Company for the quarter and nine months period ending 31st December 2026",
+    "body": "",
+    "attachment_url": "https://nsearchives.nseindia.in/corporate/ASIANPAINT_31122026174649_Investor_conference_Q3_2026-27.pdf",
+    "raw_category": "Analysts/Institutional Investor Meet/Con. Call Updates",
+    "source": "nse"
+   },
+   "category": "investor_meetings",
+   "tier": "routine",
+   "summary": null,
+   "results": null,
+   "profile": null
+  },
+  {
+   "announcement": {
+    "id": "ea380738cdb3877ae791512535cbfc553b58979a",
+    "symbol": "LT",
+    "company": "Larsen & Toubro Limited",
+    "filed_at": "2026-12-31T17:06:59+05:30",
+    "subject": "Larsen & Toubro Limited has informed the Exchange about Completion of Business Transfer Agreement with Vyoma.AI Limited (Vyoma), Wholly owned Subsidiary of the Company and Share Purchase Agreement towards sale of entire stake held in L&T Network Services Private Limited (LTNSPL) to Vyoma",
+    "body": "",
+    "attachment_url": "https://nsearchives.nseindia.in/corporate/PAM_31122026170608_Intimation311226.pdf",
+    "raw_category": "General Updates",
+    "source": "nse"
+   },
+   "category": "M&A",
+   "tier": "critical",
+   "summary": "L&T transferred its Data Center and Cloud Services business and sold its entire stake in L&T Network Services Private Limited to…",
+   "results": null,
+   "profile": null
+  },
+  {
+   "announcement": {
+    "id": "26a86ddedd7ff97c1faa303fa80b29abb21984e0",
+    "symbol": "RELIANCE",
+    "company": "Reliance Industries Limited",
+    "filed_at": "2026-12-31T16:45:42+05:30",
+    "subject": "Reliance Industries Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015",
+    "body": "",
+    "attachment_url": "https://nsearchives.nseindia.in/corporate/Bparekh_31122026164454_SE_TWC_311226.pdf",
+    "raw_category": "Trading Window",
+    "source": "nse"
+   },
+   "category": "unclassified",
+   "tier": "routine",
+   "summary": null,
+   "results": null,
+   "profile": null
+  },
+  {
+   "announcement": {
+    "id": "41d4ec358fcda5e3f4e560d373f012705e7d233e",
+    "symbol": "ASIANPAINT",
+    "company": "Asian Paints Limited",
+    "filed_at": "2026-12-31T16:27:59+05:30",
+    "subject": "Pursuant to Regulation 30 read with Para A Part A of Schedule III of the Listing Regulations, please find enclosed copies of notice given to the shareholders regarding transfer of equity shares to the IEPF Authority.",
+    "body": "",
+    "attachment_url": "https://nsearchives.nseindia.in/corporate/ASIANPAINT_31122026162626_SEIntimationIEPFNewspaperAdvertisementsigned.pdf",
+    "raw_category": "Copy of Newspaper Publication",
+    "source": "nse"
+   },
+   "category": "unclassified",
+   "tier": "routine",
+   "summary": null,
+   "results": null,
+   "profile": null
+  },
+  {
+   "announcement": {
+    "id": "3f101766a0eee6e148de90464a6eaa0b2cde0695",
+    "symbol": "IRCTC",
+    "company": "Indian Railway Catering And Tourism Corporation Limited",
+    "filed_at": "2026-12-31T15:59:24+05:30",
+    "subject": "Indian Railway Catering And Tourism Corporation Limited has informed the Exchange about disclosure of ESG rating by NSE Sustainability Ratings & Analytics Limited.",
+    "body": "",
+    "attachment_url": "https://nsearchives.nseindia.in/corporate/IRCTC_31122026155903_NSESustainabilityRatingsandAnalyticsLimited.pdf",
+    "raw_category": "General Updates",
+    "source": "nse"
+   },
+   "category": "unclassified",
+   "tier": "routine",
+   "summary": null,
+   "results": null,
+   "profile": null
+  },
+  {
+   "announcement": {
+    "id": "c45315c78a74b2c145e989edad75331b8d9d2a42",
+    "symbol": "BHARTIARTL",
+    "company": "Bharti Airtel Limited",
+    "filed_at": "2026-12-31T15:50:10+05:30",
+    "subject": "Bharti Airtel Limited has informed the Exchange about Action(s) taken or orders passed",
+    "body": "",
+    "attachment_url": "https://nsearchives.nseindia.in/corporate/BHARTIARTL_31122026154456_BhartiAirtelReg30disclosure.pdf",
+    "raw_category": "Action(s) taken or orders passed",
+    "source": "nse"
+   },
+   "category": "litigation",
+   "tier": "critical",
+   "summary": "Airtel received two DoT penalty notices: Rs.5.48 lakh for Assam LSA subscriber verification violation and Rs.2.09 lakh for Madhya Pradesh…",
+   "results": null,
+   "profile": null
+  },
+  {
+   "announcement": {
+    "id": "09e7c6f4d1cf39906c70cdb4892b664316c312b3",
+    "symbol": "DIXON",
+    "company": "Dixon Technologies (India) Limited",
+    "filed_at": "2026-12-31T12:41:28+05:30",
+    "subject": "Dixon Technologies (India) Limited has informed the Exchange regarding 'ESG Rating assigned by NSE Sustainability Ratings & Analytics Limited for FY 2026'.",
+    "body": "",
+    "attachment_url": "https://nsearchives.nseindia.in/corporate/DIXON_31122026124044_ESGRating-_NSE30122026.pdf",
+    "raw_category": "Updates",
+    "source": "nse"
+   },
+   "category": "unclassified",
+   "tier": "routine",
+   "summary": null,
+   "results": null,
+   "profile": null
+  },
   {
    "announcement": {
     "id": "ea50bac6c98aa9c911b7a9d8b9140066a9854cab",
