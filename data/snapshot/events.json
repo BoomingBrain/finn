@@ -1,6 +1,69 @@
 {
- "as_of": "2026-12-31T17:58:44.018292+05:30",
+ "as_of": "2027-01-01T02:11:39.419335+05:30",
  "events": [
+  {
+   "id": "a374f89c857492474ad72af8ea2fd97b3f5e3a95",
+   "symbol": "HDFCBANK",
+   "company": "HDFC Bank Limited",
+   "category": "management_change",
+   "tier": "critical",
+   "first_at": "2026-12-31T18:53:56+05:30",
+   "last_at": "2026-12-31T20:25:56+05:30",
+   "headline": "Change in Management",
+   "summary": null,
+   "results": null,
+   "profile": {
+    "name": "Mr. Gourab Roy",
+    "role": "Group Head – Operations, ATM and Administration",
+    "change": "resigned",
+    "effective_date": "December 31, 2026",
+    "background": "Mr. Roy was responsible for overseeing the Bank’s Liability and Asset Operations, encompassing various payment systems, cheque clearing, Cash Management Services (CMS), Currency Chest, ATMs, Gold Loans, Trade Finance and Treasury Operations.",
+    "prior_roles": []
+   },
+   "documents": [
+    {
+     "title": "Change in Management",
+     "url": "https://nsearchives.nseindia.in/corporate/HDFCBANK3_31122026185319_SE_Intimation_Gourab_Roy.pdf",
+     "filed_at": "2026-12-31T18:53:56+05:30"
+    },
+    {
+     "title": "Cessation of Mr Kaizad Bharucha as Executive Director of the company w.e.f. December 31, 2026",
+     "url": "https://nsearchives.nseindia.in/corporate/HDFCBANK3_31122026202447_SE_Intimation_-_KB.pdf",
+     "filed_at": "2026-12-31T20:25:56+05:30"
+    }
+   ],
+   "price_change_pct": null,
+   "volume_multiple": null,
+   "price_date": null
+  },
+  {
+   "id": "a9a6bbb1f16058b7ab7e4721ba784c4af5d98614",
+   "symbol": "DMART",
+   "company": "Avenue Supermarts Limited",
+   "category": "press_release",
+   "tier": "notable",
+   "first_at": "2026-12-30T17:49:34+05:30",
+   "last_at": "2026-12-31T18:11:27+05:30",
+   "headline": "Store Opening Intimation",
+   "summary": "Avenue Supermarts opened 3 new stores in Madurai, Gadag, and Udaipur, taking its total store count to 528.",
+   "results": null,
+   "profile": null,
+   "documents": [
+    {
+     "title": "Store Opening Intimation",
+     "url": "https://nsearchives.nseindia.in/corporate/DMART_30122026174915_ASLInitmationStoreOpening30122026.pdf",
+     "filed_at": "2026-12-30T17:49:34+05:30"
+    },
+    {
+     "title": "Store Opening",
+     "url": "https://nsearchives.nseindia.in/corporate/DMART_31122026181103_ASLInitmationStoreOpening31122026.pdf",
+     "filed_at": "2026-12-31T18:11:27+05:30"
+    }
+   ],
+   "price_change_pct": null,
+   "volume_multiple": null,
+   "price_date": null
+  },
   {
    "id": "77a312f1b1fc63693b05d82dd43612fc46982881",
    "symbol": "ASIANPAINT",
@@ -163,9 +226,9 @@
      "filed_at": "2026-12-31T12:41:28+05:30"
     }
    ],
-   "price_change_pct": 2.6,
-   "volume_multiple": 1.1,
-   "price_date": "2026-12-31"
+   "price_change_pct": null,
+   "volume_multiple": null,
+   "price_date": null
   },
   {
    "id": "ea50bac6c98aa9c911b7a9d8b9140066a9854cab",
@@ -186,32 +249,9 @@
      "filed_at": "2026-12-30T18:13:22+05:30"
     }
    ],
-   "price_change_pct": 2.4,
-   "volume_multiple": 0.9,
-   "price_date": "2026-12-31"
-  },
-  {
-   "id": "a9a6bbb1f16058b7ab7e4721ba784c4af5d98614",
-   "symbol": "DMART",
-   "company": "Avenue Supermarts Limited",
-   "category": "press_release",
-   "tier": "notable",
-   "first_at": "2026-12-30T17:49:34+05:30",
-   "last_at": "2026-12-30T17:49:34+05:30",
-   "headline": "Store Opening Intimation",
-   "summary": "Avenue Supermarts opened 3 new stores in Madurai, Gadag, and Udaipur, taking its total store count to 528.",
-   "results": null,
-   "profile": null,
-   "documents": [
-    {
-     "title": "Store Opening Intimation",
-     "url": "https://nsearchives.nseindia.in/corporate/DMART_30122026174915_ASLInitmationStoreOpening30122026.pdf",
-     "filed_at": "2026-12-30T17:49:34+05:30"
-    }
-   ],
-   "price_change_pct": -1.1,
-   "volume_multiple": 0.5,
-   "price_date": "2026-12-31"
+   "price_change_pct": null,
+   "volume_multiple": null,
+   "price_date": null
   },
   {
    "id": "b5e33e5cf67f557cc21b128383d25273851c256e",
@@ -6729,29 +6769,6 @@
    ],
    "price_change_pct": 1.8,
    "volume_multiple": 1.0,
-   "price_date": "2026-11-02"
-  },
-  {
-   "id": "d68ca05bce32b7d7ec55d682281a36018600d172",
-   "symbol": "RELIANCE",
-   "company": "Reliance Industries Limited",
-   "category": "results",
-   "tier": "critical",
-   "first_at": "2026-11-01T23:09:22+05:30",
-   "last_at": "2026-11-01T23:09:22+05:30",
-   "headline": "Transcript of the discussion on the Unaudited Financial Results (Consolidated and Standalone) of the Company for the quarter and half year ended September 30, 2026, at the analyst meet held on October 30, 2026, is attached and also available on the website of the Company",
-   "summary": null,
-   "results": null,
-   "profile": null,
-   "documents": [
-    {
-     "title": "Transcript of the discussion on the Unaudited Financial Results (Consolidated and Standalone) of the Company for the quarter and half year ended September 30, 2026, at the analyst meet held on October 30, 2026, is attached and also available on the website of the Company",
-     "url": "https://nsearchives.nseindia.com/corporate/kavinavora_01112026230907_SE_01112026.pdf",
-     "filed_at": "2026-11-01T23:09:22+05:30"
-    }
-   ],
-   "price_change_pct": 11.6,
-   "volume_multiple": 5.8,
    "price_date": "2026-11-02"
   }
  ]

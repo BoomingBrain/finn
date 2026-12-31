@@ -1,6 +1,76 @@
 {
- "as_of": "2026-12-31T17:58:44.018292+05:30",
+ "as_of": "2027-01-01T02:11:39.419335+05:30",
  "announcements": [
+  {
+   "announcement": {
+    "id": "194155c2a2ec2f2f84aee430ced30e2b4f880e04",
+    "symbol": "HDFCBANK",
+    "company": "HDFC Bank Limited",
+    "filed_at": "2026-12-31T20:25:56+05:30",
+    "subject": "HDFC Bank Limited has informed the Exchange regarding Cessation of Mr Kaizad Bharucha as Executive Director of the company w.e.f. December 31, 2026.",
+    "body": "",
+    "attachment_url": "https://nsearchives.nseindia.in/corporate/HDFCBANK3_31122026202447_SE_Intimation_-_KB.pdf",
+    "raw_category": "Cessation",
+    "source": "nse"
+   },
+   "category": "management_change",
+   "tier": "critical",
+   "summary": null,
+   "results": null,
+   "profile": {
+    "name": "Mr. Kaizad Bharucha",
+    "role": "Deputy Managing Director",
+    "change": "resigned",
+    "effective_date": "December 31, 2026",
+    "background": "Mr. Kaizad Bharucha has played a pivotal role in driving the Bank's sustained growth and strengthening its operational foundations through the establishment of robust credit and risk management frameworks.",
+    "prior_roles": [
+     "Deputy Managing Director"
+    ]
+   }
+  },
+  {
+   "announcement": {
+    "id": "a374f89c857492474ad72af8ea2fd97b3f5e3a95",
+    "symbol": "HDFCBANK",
+    "company": "HDFC Bank Limited",
+    "filed_at": "2026-12-31T18:53:56+05:30",
+    "subject": "HDFC Bank Limited has informed the Exchange about change in Management",
+    "body": "",
+    "attachment_url": "https://nsearchives.nseindia.in/corporate/HDFCBANK3_31122026185319_SE_Intimation_Gourab_Roy.pdf",
+    "raw_category": "Change in Management",
+    "source": "nse"
+   },
+   "category": "management_change",
+   "tier": "critical",
+   "summary": null,
+   "results": null,
+   "profile": {
+    "name": "Mr. Gourab Roy",
+    "role": "Group Head – Operations, ATM and Administration",
+    "change": "resigned",
+    "effective_date": "December 31, 2026",
+    "background": "Mr. Roy was responsible for overseeing the Bank’s Liability and Asset Operations, encompassing various payment systems, cheque clearing, Cash Management Services (CMS), Currency Chest, ATMs, Gold Loans, Trade Finance and Treasury Operations.",
+    "prior_roles": []
+   }
+  },
+  {
+   "announcement": {
+    "id": "ddb03c79f2ac436a6300942132e4382999bd2a07",
+    "symbol": "DMART",
+    "company": "Avenue Supermarts Limited",
+    "filed_at": "2026-12-31T18:11:27+05:30",
+    "subject": "Avenue Supermarts Limited has informed the Exchange regarding 'Store Opening '.",
+    "body": "",
+    "attachment_url": "https://nsearchives.nseindia.in/corporate/DMART_31122026181103_ASLInitmationStoreOpening31122026.pdf",
+    "raw_category": "Updates",
+    "source": "nse"
+   },
+   "category": "press_release",
+   "tier": "notable",
+   "summary": "Avenue Supermarts opened 2 new stores in Palakollu (Andhra Pradesh) and Uttarahalli (Bengaluru), taking the total store count to 530.",
+   "results": null,
+   "profile": null
+  },
   {
    "announcement": {
     "id": "77a312f1b1fc63693b05d82dd43612fc46982881",
@@ -6274,24 +6344,6 @@
    "category": "press_release",
    "tier": "notable",
    "summary": "L&T's RCF business secured orders for 18 residential towers in Mumbai and Bengaluru, and a 5-basement, 22-floor commercial tower in…",
-   "results": null,
-   "profile": null
-  },
-  {
-   "announcement": {
-    "id": "d68ca05bce32b7d7ec55d682281a36018600d172",
-    "symbol": "RELIANCE",
-    "company": "Reliance Industries Limited",
-    "filed_at": "2026-11-01T23:09:22+05:30",
-    "subject": "Transcript of the discussion on the Unaudited Financial Results (Consolidated and Standalone) of the Company for the quarter and half year ended September 30, 2026, at the analyst meet held on October 30, 2026, is attached and also available on the website of the Company.",
-    "body": "",
-    "attachment_url": "https://nsearchives.nseindia.com/corporate/kavinavora_01112026230907_SE_01112026.pdf",
-    "raw_category": "Analysts/Institutional Investor Meet/Con. Call Updates",
-    "source": "nse"
-   },
-   "category": "results",
-   "tier": "critical",
-   "summary": null,
    "results": null,
    "profile": null
   }
