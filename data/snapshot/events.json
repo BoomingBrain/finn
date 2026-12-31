@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-31T04:56:05.823833+05:30",
+ "as_of": "2026-12-31T12:20:42.300113+05:30",
  "events": [
   {
    "id": "ea50bac6c98aa9c911b7a9d8b9140066a9854cab",
@@ -122,9 +122,9 @@
      "filed_at": "2026-12-30T11:40:56+05:30"
     }
    ],
-   "price_change_pct": null,
-   "volume_multiple": null,
-   "price_date": null
+   "price_change_pct": 2.3,
+   "volume_multiple": 2.3,
+   "price_date": "2026-12-30"
   },
   {
    "id": "00ee1bb3304720038122414cbfc8ba8a7d18c171",
@@ -155,9 +155,9 @@
      "filed_at": "2026-12-30T10:00:57+05:30"
     }
    ],
-   "price_change_pct": null,
-   "volume_multiple": null,
-   "price_date": null
+   "price_change_pct": -5.9,
+   "volume_multiple": 11.8,
+   "price_date": "2026-12-30"
   },
   {
    "id": "2f4e352ba58b01a6dfd5b153b9def052f279458f",
@@ -178,9 +178,9 @@
      "filed_at": "2026-12-29T19:16:29+05:30"
     }
    ],
-   "price_change_pct": null,
-   "volume_multiple": null,
-   "price_date": null
+   "price_change_pct": -5.9,
+   "volume_multiple": 11.8,
+   "price_date": "2026-12-30"
   },
   {
    "id": "f6888c8f472bd8fac84a954f845d6261e32c405c",
@@ -239,9 +239,9 @@
      "filed_at": "2026-12-29T17:25:19+05:30"
     }
    ],
-   "price_change_pct": null,
-   "volume_multiple": null,
-   "price_date": null
+   "price_change_pct": -0.0,
+   "volume_multiple": 1.4,
+   "price_date": "2026-12-30"
   },
   {
    "id": "fe2b70ac3a7c57438645b97eb89a907ffaaf4423",
@@ -290,9 +290,9 @@
      "filed_at": "2026-12-29T16:37:48+05:30"
     }
    ],
-   "price_change_pct": null,
-   "volume_multiple": null,
-   "price_date": null
+   "price_change_pct": 2.3,
+   "volume_multiple": 2.3,
+   "price_date": "2026-12-30"
   },
   {
    "id": "0231ba758c80bb9d9bab7ef20a557866cf9aaba3",
@@ -313,9 +313,9 @@
      "filed_at": "2026-12-29T15:44:32+05:30"
     }
    ],
-   "price_change_pct": null,
-   "volume_multiple": null,
-   "price_date": null
+   "price_change_pct": -0.0,
+   "volume_multiple": 0.5,
+   "price_date": "2026-12-30"
   },
   {
    "id": "cf4d677ba0010fb6b771a19ad14a76e7f6e31c2d",
