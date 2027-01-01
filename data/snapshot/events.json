@@ -1,6 +1,36 @@
 {
- "as_of": "2027-01-01T02:11:39.419335+05:30",
+ "as_of": "2027-01-01T15:25:35.380351+05:30",
  "events": [
+  {
+   "id": "5eda34529cf248346d1b436ff8b03465f5d1aea5",
+   "symbol": "TITAN",
+   "company": "Titan Company Limited",
+   "category": "management_change",
+   "tier": "critical",
+   "first_at": "2027-01-01T11:19:33+05:30",
+   "last_at": "2027-01-01T11:19:33+05:30",
+   "headline": "Change in Management",
+   "summary": null,
+   "results": null,
+   "profile": {
+    "name": "Mr. N E Sridhar",
+    "role": "Chief Sustainability Officer",
+    "change": "resigned",
+    "effective_date": "1st January 2027",
+    "background": "",
+    "prior_roles": []
+   },
+   "documents": [
+    {
+     "title": "Change in Management",
+     "url": "https://nsearchives.nseindia.in/corporate/Titan002_01012027111917_NESretiresd.pdf",
+     "filed_at": "2027-01-01T11:19:33+05:30"
+    }
+   ],
+   "price_change_pct": null,
+   "volume_multiple": null,
+   "price_date": null
+  },
   {
    "id": "a374f89c857492474ad72af8ea2fd97b3f5e3a95",
    "symbol": "HDFCBANK",
@@ -60,9 +90,9 @@
      "filed_at": "2026-12-31T18:11:27+05:30"
     }
    ],
-   "price_change_pct": null,
-   "volume_multiple": null,
-   "price_date": null
+   "price_change_pct": -1.1,
+   "volume_multiple": 0.5,
+   "price_date": "2026-12-31"
   },
   {
    "id": "77a312f1b1fc63693b05d82dd43612fc46982881",
@@ -226,9 +256,9 @@
      "filed_at": "2026-12-31T12:41:28+05:30"
     }
    ],
-   "price_change_pct": null,
-   "volume_multiple": null,
-   "price_date": null
+   "price_change_pct": 2.6,
+   "volume_multiple": 1.1,
+   "price_date": "2026-12-31"
   },
   {
    "id": "ea50bac6c98aa9c911b7a9d8b9140066a9854cab",
@@ -249,9 +279,9 @@
      "filed_at": "2026-12-30T18:13:22+05:30"
     }
    ],
-   "price_change_pct": null,
-   "volume_multiple": null,
-   "price_date": null
+   "price_change_pct": 2.4,
+   "volume_multiple": 0.9,
+   "price_date": "2026-12-31"
   },
   {
    "id": "b5e33e5cf67f557cc21b128383d25273851c256e",
@@ -6578,32 +6608,27 @@
    "price_date": "2026-11-03"
   },
   {
-   "id": "78ed91a061a42207d1c529adb7d320f55849c0d2",
+   "id": "9cbfe72ba54d495d20cf605356482d75c5e3f531",
    "symbol": "SUNPHARMA",
    "company": "Sun Pharmaceutical Industries Limited",
    "category": "press_release",
    "tier": "notable",
-   "first_at": "2026-11-02T14:18:39+05:30",
+   "first_at": "2026-11-02T20:58:22+05:30",
    "last_at": "2026-11-02T20:58:22+05:30",
-   "headline": "The Exchange has sought clarification from Sun Pharmaceutical Industries Limited with respect to recent news item captioned India orders Sun Pharma to halt eye-care drug production at plant after quality lapses. The response from the Company is awaited",
+   "headline": "Clarification regarding news report relating to the Company s Assam facility",
    "summary": "The company clarified that a news report about halting production at its Assam facility relates to events in August 2026, not new…",
    "results": null,
    "profile": null,
    "documents": [
-    {
-     "title": "The Exchange has sought clarification from Sun Pharmaceutical Industries Limited with respect to recent news item captioned India orders Sun Pharma to halt eye-care drug production at plant after quality lapses. The response from the Company is awaited",
-     "url": null,
-     "filed_at": "2026-11-02T14:18:39+05:30"
-    },
     {
      "title": "Clarification regarding news report relating to the Company s Assam facility",
      "url": "https://nsearchives.nseindia.com/corporate/SUNSEC_02112026205719_Reply_to_SEs_-_Rumour_Verification02112026.pdf",
      "filed_at": "2026-11-02T20:58:22+05:30"
     }
    ],
-   "price_change_pct": -0.4,
-   "volume_multiple": 2.1,
-   "price_date": "2026-11-02"
+   "price_change_pct": -0.0,
+   "volume_multiple": 1.6,
+   "price_date": "2026-11-03"
   },
   {
    "id": "39e41aee4cedae98257b8802fbe457fccc295094",
@@ -6724,52 +6749,6 @@
    "price_change_pct": 0.2,
    "volume_multiple": 1.0,
    "price_date": "2026-11-03"
-  },
-  {
-   "id": "f9ff68ff8258514b9845b1f7cd6d88572e392008",
-   "symbol": "TRENT",
-   "company": "Trent Limited",
-   "category": "results",
-   "tier": "critical",
-   "first_at": "2026-11-02T13:26:56+05:30",
-   "last_at": "2026-11-02T13:26:56+05:30",
-   "headline": "Newspaper Publication on Unaudited Financial Results (Standalone and Consolidated) for the second quarter and half-year ended 30th September 2026",
-   "summary": null,
-   "results": null,
-   "profile": null,
-   "documents": [
-    {
-     "title": "Newspaper Publication on Unaudited Financial Results (Standalone and Consolidated) for the second quarter and half-year ended 30th September 2026",
-     "url": "https://nsearchives.nseindia.com/corporate/TRENT_02112026132637_Q2FY27_Financial_Results_-_Newspaper_Publication.pdf",
-     "filed_at": "2026-11-02T13:26:56+05:30"
-    }
-   ],
-   "price_change_pct": 1.0,
-   "volume_multiple": 0.7,
-   "price_date": "2026-11-02"
-  },
-  {
-   "id": "6cd2304f2af35862a7f06fa6c1879b377313e073",
-   "symbol": "LT",
-   "company": "Larsen & Toubro Limited",
-   "category": "press_release",
-   "tier": "notable",
-   "first_at": "2026-11-02T10:18:49+05:30",
-   "last_at": "2026-11-02T10:18:49+05:30",
-   "headline": "Bagging/Receiving of orders/contracts",
-   "summary": "L&T's RCF business secured orders for 18 residential towers in Mumbai and Bengaluru, and a 5-basement, 22-floor commercial tower in…",
-   "results": null,
-   "profile": null,
-   "documents": [
-    {
-     "title": "Bagging/Receiving of orders/contracts",
-     "url": "https://nsearchives.nseindia.com/corporate/PAM_02112026101835_PressRelease02112026.pdf",
-     "filed_at": "2026-11-02T10:18:49+05:30"
-    }
-   ],
-   "price_change_pct": 1.8,
-   "volume_multiple": 1.0,
-   "price_date": "2026-11-02"
   }
  ]
 }
