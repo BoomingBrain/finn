@@ -1,5 +1,5 @@
 {
- "as_of": "2027-01-01T18:26:26.895185+05:30",
+ "as_of": "2027-01-02T02:30:18.322439+05:30",
  "events": [
   {
    "id": "5eda34529cf248346d1b436ff8b03465f5d1aea5",
@@ -27,9 +27,9 @@
      "filed_at": "2027-01-01T11:19:33+05:30"
     }
    ],
-   "price_change_pct": 0.6,
-   "volume_multiple": 0.3,
-   "price_date": "2027-01-01"
+   "price_change_pct": null,
+   "volume_multiple": null,
+   "price_date": null
   },
   {
    "id": "a374f89c857492474ad72af8ea2fd97b3f5e3a95",
@@ -62,9 +62,9 @@
      "filed_at": "2026-12-31T20:25:56+05:30"
     }
    ],
-   "price_change_pct": -0.6,
-   "volume_multiple": 0.3,
-   "price_date": "2027-01-01"
+   "price_change_pct": null,
+   "volume_multiple": null,
+   "price_date": null
   },
   {
    "id": "a9a6bbb1f16058b7ab7e4721ba784c4af5d98614",
@@ -113,9 +113,9 @@
      "filed_at": "2026-12-31T17:47:30+05:30"
     }
    ],
-   "price_change_pct": -0.0,
-   "volume_multiple": 0.3,
-   "price_date": "2027-01-01"
+   "price_change_pct": null,
+   "volume_multiple": null,
+   "price_date": null
   },
   {
    "id": "ea380738cdb3877ae791512535cbfc553b58979a",
@@ -136,9 +136,9 @@
      "filed_at": "2026-12-31T17:06:59+05:30"
     }
    ],
-   "price_change_pct": -0.2,
-   "volume_multiple": 0.4,
-   "price_date": "2027-01-01"
+   "price_change_pct": null,
+   "volume_multiple": null,
+   "price_date": null
   },
   {
    "id": "26a86ddedd7ff97c1faa303fa80b29abb21984e0",
@@ -159,9 +159,9 @@
      "filed_at": "2026-12-31T16:45:42+05:30"
     }
    ],
-   "price_change_pct": -0.0,
-   "volume_multiple": 0.4,
-   "price_date": "2027-01-01"
+   "price_change_pct": null,
+   "volume_multiple": null,
+   "price_date": null
   },
   {
    "id": "41d4ec358fcda5e3f4e560d373f012705e7d233e",
@@ -182,9 +182,9 @@
      "filed_at": "2026-12-31T16:27:59+05:30"
     }
    ],
-   "price_change_pct": -0.0,
-   "volume_multiple": 0.3,
-   "price_date": "2027-01-01"
+   "price_change_pct": null,
+   "volume_multiple": null,
+   "price_date": null
   },
   {
    "id": "3f101766a0eee6e148de90464a6eaa0b2cde0695",
@@ -205,9 +205,9 @@
      "filed_at": "2026-12-31T15:59:24+05:30"
     }
    ],
-   "price_change_pct": 0.3,
-   "volume_multiple": 0.6,
-   "price_date": "2027-01-01"
+   "price_change_pct": null,
+   "volume_multiple": null,
+   "price_date": null
   },
   {
    "id": "c45315c78a74b2c145e989edad75331b8d9d2a42",
@@ -228,9 +228,9 @@
      "filed_at": "2026-12-31T15:50:10+05:30"
     }
    ],
-   "price_change_pct": 0.1,
-   "volume_multiple": 0.3,
-   "price_date": "2027-01-01"
+   "price_change_pct": null,
+   "volume_multiple": null,
+   "price_date": null
   },
   {
    "id": "c838f2425a5f20022e05c4bc8a7df1360453daaf",
@@ -6605,98 +6605,6 @@
    ],
    "price_change_pct": -0.4,
    "volume_multiple": 1.5,
-   "price_date": "2026-11-03"
-  },
-  {
-   "id": "9cbfe72ba54d495d20cf605356482d75c5e3f531",
-   "symbol": "SUNPHARMA",
-   "company": "Sun Pharmaceutical Industries Limited",
-   "category": "press_release",
-   "tier": "notable",
-   "first_at": "2026-11-02T20:58:22+05:30",
-   "last_at": "2026-11-02T20:58:22+05:30",
-   "headline": "Clarification regarding news report relating to the Company s Assam facility",
-   "summary": "The company clarified that a news report about halting production at its Assam facility relates to events in August 2026, not new…",
-   "results": null,
-   "profile": null,
-   "documents": [
-    {
-     "title": "Clarification regarding news report relating to the Company s Assam facility",
-     "url": "https://nsearchives.nseindia.com/corporate/SUNSEC_02112026205719_Reply_to_SEs_-_Rumour_Verification02112026.pdf",
-     "filed_at": "2026-11-02T20:58:22+05:30"
-    }
-   ],
-   "price_change_pct": -0.0,
-   "volume_multiple": 1.6,
-   "price_date": "2026-11-03"
-  },
-  {
-   "id": "39e41aee4cedae98257b8802fbe457fccc295094",
-   "symbol": "BAJFINANCE",
-   "company": "Bajaj Finance Limited",
-   "category": "agm_egm",
-   "tier": "routine",
-   "first_at": "2026-11-02T19:31:06+05:30",
-   "last_at": "2026-11-02T19:31:06+05:30",
-   "headline": "Proceedings of Extraordinary General Meeting held on November 02, 2026",
-   "summary": null,
-   "results": null,
-   "profile": null,
-   "documents": [
-    {
-     "title": "Proceedings of Extraordinary General Meeting held on November 02, 2026",
-     "url": "https://nsearchives.nseindia.com/corporate/BAJFINANCE_02112026193032_BFLEGMProceedings.pdf",
-     "filed_at": "2026-11-02T19:31:06+05:30"
-    }
-   ],
-   "price_change_pct": 1.1,
-   "volume_multiple": 0.9,
-   "price_date": "2026-11-03"
-  },
-  {
-   "id": "0267dcd7c58ebdaa90e64b0b31ad12f3cf007118",
-   "symbol": "ITC",
-   "company": "ITC Limited",
-   "category": "M&A",
-   "tier": "critical",
-   "first_at": "2026-11-02T18:45:24+05:30",
-   "last_at": "2026-11-02T18:45:24+05:30",
-   "headline": "Amalgamation/Merger",
-   "summary": "Board approved Scheme of Amalgamation of Sproutlife Foods Private Limited, a wholly owned subsidiary, with ITC effective 1st April 2026…",
-   "results": null,
-   "profile": null,
-   "documents": [
-    {
-     "title": "Amalgamation/Merger",
-     "url": "https://nsearchives.nseindia.com/corporate/ITC_02112026184512_SE_Sproutlife_.pdf",
-     "filed_at": "2026-11-02T18:45:24+05:30"
-    }
-   ],
-   "price_change_pct": 2.8,
-   "volume_multiple": 1.4,
-   "price_date": "2026-11-03"
-  },
-  {
-   "id": "e0b136d33d00121891697ee2b6508fa0aa9732d6",
-   "symbol": "ITC",
-   "company": "ITC Limited",
-   "category": "press_release",
-   "tier": "notable",
-   "first_at": "2026-11-02T18:32:13+05:30",
-   "last_at": "2026-11-02T18:32:13+05:30",
-   "headline": "Media Statement and Presentation",
-   "summary": "ITC reported 19% consolidated revenue growth YoY (23% ex-Atta) for Q2 FY27, with FMCG revenue at a 14-quarter high and Paper segment…",
-   "results": null,
-   "profile": null,
-   "documents": [
-    {
-     "title": "Media Statement and Presentation",
-     "url": "https://nsearchives.nseindia.com/corporate/ITC_02112026183159_SE_Media_.pdf",
-     "filed_at": "2026-11-02T18:32:13+05:30"
-    }
-   ],
-   "price_change_pct": 2.8,
-   "volume_multiple": 1.4,
    "price_date": "2026-11-03"
   }
  ]
