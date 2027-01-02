@@ -1,6 +1,59 @@
 {
- "as_of": "2027-01-02T02:30:18.322439+05:30",
+ "as_of": "2027-01-02T22:58:08.484077+05:30",
  "events": [
+  {
+   "id": "0b07681926a9461166677e175b5fbca9a7bbb58e",
+   "symbol": "DEEPAKNTR",
+   "company": "Deepak Nitrite Limited",
+   "category": "M&A",
+   "tier": "critical",
+   "first_at": "2027-01-02T12:28:14+05:30",
+   "last_at": "2027-01-02T12:28:14+05:30",
+   "headline": "General Updates - Change of Name of Wholly owned subsidiary of the Company",
+   "summary": "Deepak PMC Limited, a wholly owned subsidiary of Deepak Nitrite Limited, changed its name to Deepak Mobility Solutions Limited effective…",
+   "results": null,
+   "profile": null,
+   "documents": [
+    {
+     "title": "General Updates - Change of Name of Wholly owned subsidiary of the Company",
+     "url": "https://nsearchives.nseindia.in/corporate/DEEPAKNTR_02012027122749_NSE-DNL-Change_name_WOS.pdf",
+     "filed_at": "2027-01-02T12:28:14+05:30"
+    }
+   ],
+   "price_change_pct": null,
+   "volume_multiple": null,
+   "price_date": null
+  },
+  {
+   "id": "c6e4238949e9977e2591549a988ee927d5983520",
+   "symbol": "LT",
+   "company": "Larsen & Toubro Limited",
+   "category": "management_change",
+   "tier": "critical",
+   "first_at": "2027-01-02T11:43:38+05:30",
+   "last_at": "2027-01-02T11:43:38+05:30",
+   "headline": "Change in Management",
+   "summary": null,
+   "results": null,
+   "profile": {
+    "name": "Mr. R. Ganesan",
+    "role": "Senior Vice President – L&T Construction",
+    "change": "retired",
+    "effective_date": "December 31, 2026",
+    "background": "",
+    "prior_roles": []
+   },
+   "documents": [
+    {
+     "title": "Change in Management",
+     "url": "https://nsearchives.nseindia.in/corporate/PAM_02012027114257_IntimationCessationSMRGanesan020127.pdf",
+     "filed_at": "2027-01-02T11:43:38+05:30"
+    }
+   ],
+   "price_change_pct": null,
+   "volume_multiple": null,
+   "price_date": null
+  },
   {
    "id": "5eda34529cf248346d1b436ff8b03465f5d1aea5",
    "symbol": "TITAN",
@@ -27,9 +80,9 @@
      "filed_at": "2027-01-01T11:19:33+05:30"
     }
    ],
-   "price_change_pct": null,
-   "volume_multiple": null,
-   "price_date": null
+   "price_change_pct": 0.6,
+   "volume_multiple": 0.3,
+   "price_date": "2027-01-01"
   },
   {
    "id": "a374f89c857492474ad72af8ea2fd97b3f5e3a95",
@@ -62,9 +115,9 @@
      "filed_at": "2026-12-31T20:25:56+05:30"
     }
    ],
-   "price_change_pct": null,
-   "volume_multiple": null,
-   "price_date": null
+   "price_change_pct": -0.6,
+   "volume_multiple": 0.3,
+   "price_date": "2027-01-01"
   },
   {
    "id": "a9a6bbb1f16058b7ab7e4721ba784c4af5d98614",
@@ -113,9 +166,9 @@
      "filed_at": "2026-12-31T17:47:30+05:30"
     }
    ],
-   "price_change_pct": null,
-   "volume_multiple": null,
-   "price_date": null
+   "price_change_pct": -0.0,
+   "volume_multiple": 0.3,
+   "price_date": "2027-01-01"
   },
   {
    "id": "ea380738cdb3877ae791512535cbfc553b58979a",
@@ -136,9 +189,9 @@
      "filed_at": "2026-12-31T17:06:59+05:30"
     }
    ],
-   "price_change_pct": null,
-   "volume_multiple": null,
-   "price_date": null
+   "price_change_pct": -0.2,
+   "volume_multiple": 0.4,
+   "price_date": "2027-01-01"
   },
   {
    "id": "26a86ddedd7ff97c1faa303fa80b29abb21984e0",
@@ -159,9 +212,9 @@
      "filed_at": "2026-12-31T16:45:42+05:30"
     }
    ],
-   "price_change_pct": null,
-   "volume_multiple": null,
-   "price_date": null
+   "price_change_pct": -0.0,
+   "volume_multiple": 0.4,
+   "price_date": "2027-01-01"
   },
   {
    "id": "41d4ec358fcda5e3f4e560d373f012705e7d233e",
@@ -182,9 +235,9 @@
      "filed_at": "2026-12-31T16:27:59+05:30"
     }
    ],
-   "price_change_pct": null,
-   "volume_multiple": null,
-   "price_date": null
+   "price_change_pct": -0.0,
+   "volume_multiple": 0.3,
+   "price_date": "2027-01-01"
   },
   {
    "id": "3f101766a0eee6e148de90464a6eaa0b2cde0695",
@@ -205,9 +258,9 @@
      "filed_at": "2026-12-31T15:59:24+05:30"
     }
    ],
-   "price_change_pct": null,
-   "volume_multiple": null,
-   "price_date": null
+   "price_change_pct": 0.3,
+   "volume_multiple": 0.6,
+   "price_date": "2027-01-01"
   },
   {
    "id": "c45315c78a74b2c145e989edad75331b8d9d2a42",
@@ -228,9 +281,9 @@
      "filed_at": "2026-12-31T15:50:10+05:30"
     }
    ],
-   "price_change_pct": null,
-   "volume_multiple": null,
-   "price_date": null
+   "price_change_pct": 0.1,
+   "volume_multiple": 0.3,
+   "price_date": "2027-01-01"
   },
   {
    "id": "c838f2425a5f20022e05c4bc8a7df1360453daaf",
@@ -6184,32 +6237,27 @@
    "price_date": "2026-11-05"
   },
   {
-   "id": "e5079d23710b88e8d76922292b1099e69cbe0ca2",
+   "id": "9cdecb7fb17d1edf0262298e1412db4e692f108f",
    "symbol": "BHARTIARTL",
    "company": "Bharti Airtel Limited",
    "category": "postal_ballot",
    "tier": "routine",
-   "first_at": "2026-11-03T22:33:13+05:30",
+   "first_at": "2026-11-04T21:59:47+05:30",
    "last_at": "2026-11-04T21:59:47+05:30",
-   "headline": "Second Reminder Notice for Payment of First and Final Call on partly paid-up equity shares of Bharti Airtel Limited ( Company )",
+   "headline": "Notice of Postal Ballot",
    "summary": null,
    "results": null,
    "profile": null,
    "documents": [
-    {
-     "title": "Second Reminder Notice for Payment of First and Final Call on partly paid-up equity shares of Bharti Airtel Limited ( Company )",
-     "url": "https://nsearchives.nseindia.com/corporate/BHARTIARTL_03112026222840_Airtelstx.pdf",
-     "filed_at": "2026-11-03T22:33:13+05:30"
-    },
     {
      "title": "Notice of Postal Ballot",
      "url": "https://nsearchives.nseindia.com/corporate/BHARTIARTL_04112026214407_STXIntimationPostalBallotNotice.pdf",
      "filed_at": "2026-11-04T21:59:47+05:30"
     }
    ],
-   "price_change_pct": 0.1,
-   "volume_multiple": 1.2,
-   "price_date": "2026-11-04"
+   "price_change_pct": -0.5,
+   "volume_multiple": 1.0,
+   "price_date": "2026-11-05"
   },
   {
    "id": "1425855cc31234948941e4d98ab50c0ea60a3506",
@@ -6445,167 +6493,6 @@
    "price_change_pct": 0.2,
    "volume_multiple": 2.8,
    "price_date": "2026-11-04"
-  },
-  {
-   "id": "b20084f35d15e09553e9484b597d970ec312fb4b",
-   "symbol": "KPITTECH",
-   "company": "KPIT Technologies Limited",
-   "category": "unclassified",
-   "tier": "routine",
-   "first_at": "2026-11-03T22:39:48+05:30",
-   "last_at": "2026-11-03T22:39:48+05:30",
-   "headline": "Change in the address of the Corporate Office of the KFin Technologies Limited, Registrar and Share Transfer Agent with effect from December 1, 2026",
-   "summary": null,
-   "results": null,
-   "profile": null,
-   "documents": [
-    {
-     "title": "Change in the address of the Corporate Office of the KFin Technologies Limited, Registrar and Share Transfer Agent with effect from December 1, 2026",
-     "url": "https://nsearchives.nseindia.com/corporate/KPITTECH_03112026223157_KPIT_RTA_change_in_Corporate_office_S.pdf",
-     "filed_at": "2026-11-03T22:39:48+05:30"
-    }
-   ],
-   "price_change_pct": 0.0,
-   "volume_multiple": 0.6,
-   "price_date": "2026-11-04"
-  },
-  {
-   "id": "2d181fc791806bfbd74cbc3257d44704eab3a06f",
-   "symbol": "KPITTECH",
-   "company": "KPIT Technologies Limited",
-   "category": "earnings_call",
-   "tier": "routine",
-   "first_at": "2026-11-03T22:07:58+05:30",
-   "last_at": "2026-11-03T22:07:58+05:30",
-   "headline": "Transcript of the Post Earnings Conference call for the quarter ended September 30, 2026, conducted on October 28, 2026",
-   "summary": null,
-   "results": null,
-   "profile": null,
-   "documents": [
-    {
-     "title": "Transcript of the Post Earnings Conference call for the quarter ended September 30, 2026, conducted on October 28, 2026",
-     "url": "https://nsearchives.nseindia.com/corporate/KPITTECH_03112026220723_KPIT_Q2FY27_Transcript_Signed.pdf",
-     "filed_at": "2026-11-03T22:07:58+05:30"
-    }
-   ],
-   "price_change_pct": 0.0,
-   "volume_multiple": 0.6,
-   "price_date": "2026-11-04"
-  },
-  {
-   "id": "e7fadfd2092b30b0db95d2f00a3e178efe43dd96",
-   "symbol": "ASIANPAINT",
-   "company": "Asian Paints Limited",
-   "category": "investor_meetings",
-   "tier": "routine",
-   "first_at": "2026-11-03T18:24:12+05:30",
-   "last_at": "2026-11-03T18:24:12+05:30",
-   "headline": "Transcript of the investor conference call held on 29th October 2026 on the performance of the Company for the quarter and half year ended 30th September 2026",
-   "summary": null,
-   "results": null,
-   "profile": null,
-   "documents": [
-    {
-     "title": "Transcript of the investor conference call held on 29th October 2026 on the performance of the Company for the quarter and half year ended 30th September 2026",
-     "url": "https://nsearchives.nseindia.com/corporate/ASIANPAINT_03112026182217_Stock_exchange_intimation_Transcript_Q2FY26.pdf",
-     "filed_at": "2026-11-03T18:24:12+05:30"
-    }
-   ],
-   "price_change_pct": -0.6,
-   "volume_multiple": 1.6,
-   "price_date": "2026-11-04"
-  },
-  {
-   "id": "6a04fa195164c10542637e23f7028182eec1ae2c",
-   "symbol": "DMART",
-   "company": "Avenue Supermarts Limited",
-   "category": "press_release",
-   "tier": "notable",
-   "first_at": "2026-11-03T17:36:03+05:30",
-   "last_at": "2026-11-03T17:36:03+05:30",
-   "headline": "Store Opening Intimation",
-   "summary": "Avenue Supermarts opened a new store in Kiwale, Pune, taking its total store count to 520.",
-   "results": null,
-   "profile": null,
-   "documents": [
-    {
-     "title": "Store Opening Intimation",
-     "url": "https://nsearchives.nseindia.com/corporate/DMART_03112026173548_ASLInitmationStoreOpening03112026.pdf",
-     "filed_at": "2026-11-03T17:36:03+05:30"
-    }
-   ],
-   "price_change_pct": 1.6,
-   "volume_multiple": 1.5,
-   "price_date": "2026-11-04"
-  },
-  {
-   "id": "33b6ce032b4b624fc993e8319413e41ac45e4396",
-   "symbol": "DIXON",
-   "company": "Dixon Technologies (India) Limited",
-   "category": "press_release",
-   "tier": "notable",
-   "first_at": "2026-11-03T17:30:12+05:30",
-   "last_at": "2026-11-03T17:30:12+05:30",
-   "headline": "Change in Corporate Office Address of RTA with effect from 01st December 2026",
-   "summary": "KFin Technologies Limited shifted its corporate office from Selenium Tower B, Gachibowli, Hyderabad-500032 to 6-25th Floor, South Tower…",
-   "results": null,
-   "profile": null,
-   "documents": [
-    {
-     "title": "Change in Corporate Office Address of RTA with effect from 01st December 2026",
-     "url": "https://nsearchives.nseindia.com/corporate/DIXON_03112026172946_Regulation30DisclosureRTAAddress.pdf",
-     "filed_at": "2026-11-03T17:30:12+05:30"
-    }
-   ],
-   "price_change_pct": 0.2,
-   "volume_multiple": 0.7,
-   "price_date": "2026-11-04"
-  },
-  {
-   "id": "9a668aa12b9e3e4fc8fa6233acd5268db19a12fb",
-   "symbol": "POLYCAB",
-   "company": "Polycab India Limited",
-   "category": "unclassified",
-   "tier": "routine",
-   "first_at": "2026-11-03T16:01:15+05:30",
-   "last_at": "2026-11-03T16:01:15+05:30",
-   "headline": "Allotment of 3403 Shares",
-   "summary": null,
-   "results": null,
-   "profile": null,
-   "documents": [
-    {
-     "title": "Allotment of 3403 Shares",
-     "url": "https://nsearchives.nseindia.com/corporate/POLYCAB_03112026160106_IntimationtoStockexchange.pdf",
-     "filed_at": "2026-11-03T16:01:15+05:30"
-    }
-   ],
-   "price_change_pct": 1.2,
-   "volume_multiple": 0.3,
-   "price_date": "2026-11-04"
-  },
-  {
-   "id": "14cef83a2645b141133029e97dbfd8aeec8d897d",
-   "symbol": "DIXON",
-   "company": "Dixon Technologies (India) Limited",
-   "category": "investor_meetings",
-   "tier": "routine",
-   "first_at": "2026-11-03T11:24:09+05:30",
-   "last_at": "2026-11-03T11:24:09+05:30",
-   "headline": "Outcome of Analyst or Institutional Investor Meet",
-   "summary": null,
-   "results": null,
-   "profile": null,
-   "documents": [
-    {
-     "title": "Outcome of Analyst or Institutional Investor Meet",
-     "url": "https://nsearchives.nseindia.com/corporate/DIXON_03112026112356_InvestorMeetOutcome031102026.pdf",
-     "filed_at": "2026-11-03T11:24:09+05:30"
-    }
-   ],
-   "price_change_pct": -0.4,
-   "volume_multiple": 1.5,
-   "price_date": "2026-11-03"
   }
  ]
 }
