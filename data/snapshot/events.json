@@ -1,6 +1,29 @@
 {
- "as_of": "2027-01-02T22:58:08.484077+05:30",
+ "as_of": "2027-01-03T00:37:30.831428+05:30",
  "events": [
+  {
+   "id": "218bd337ebb5248f7210bb56373023ae81200ec3",
+   "symbol": "BAJFINANCE",
+   "company": "Bajaj Finance Limited",
+   "category": "press_release",
+   "tier": "notable",
+   "first_at": "2027-01-02T23:14:54+05:30",
+   "last_at": "2027-01-02T23:14:54+05:30",
+   "headline": "Information under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulation, 2015 r/w Schedule A of Regulation 8 of SEBI (Prohibition of Insider Trading) Regulations, 2015",
+   "summary": "Customer franchise grew to 133.51 million from 115.40 million; AUM increased 29% to ₹627,150 crore as of 31 December 2026.",
+   "results": null,
+   "profile": null,
+   "documents": [
+    {
+     "title": "Information under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulation, 2015 r/w Schedule A of Regulation 8 of SEBI (Prohibition of Insider Trading) Regulations, 2015",
+     "url": "https://nsearchives.nseindia.in/corporate/BAJFINANCE_02012027231406_BFL_Pre-results_earning_intimation_Q3FY2027.pdf",
+     "filed_at": "2027-01-02T23:14:54+05:30"
+    }
+   ],
+   "price_change_pct": null,
+   "volume_multiple": null,
+   "price_date": null
+  },
   {
    "id": "0b07681926a9461166677e175b5fbca9a7bbb58e",
    "symbol": "DEEPAKNTR",
